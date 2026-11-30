@@ -1,45 +1,6 @@
 {
-  "updatedAt": "2026-11-29T17:41:16.227Z",
+  "updatedAt": "2026-11-29T23:59:13.751Z",
   "schedule": [
-    {
-      "competition": "Ligue 1",
-      "homeTeam": "リヨン",
-      "awayTeam": "ASモナコ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-11-29T19:45:00.000Z",
-      "clubJP": "オリンピック・リヨン",
-      "players": [
-        "中村 敬斗"
-      ]
-    },
-    {
-      "competition": "Ligue 1",
-      "homeTeam": "リヨン",
-      "awayTeam": "ASモナコ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-11-29T19:45:00.000Z",
-      "clubJP": "ASモナコ",
-      "players": [
-        "南野 拓実"
-      ]
-    },
-    {
-      "competition": "Primera Division",
-      "homeTeam": "レアル・ソシエダード",
-      "awayTeam": "セビージャ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-11-29T20:00:00.000Z",
-      "clubJP": "レアル・ソシエダード",
-      "players": [
-        "久保 建英"
-      ]
-    },
     {
       "competition": "Serie A",
       "homeTeam": "カリアリ",
@@ -534,9 +495,100 @@
       "players": [
         "渡辺 剛"
       ]
+    },
+    {
+      "competition": "Championship",
+      "homeTeam": "QPR",
+      "awayTeam": "ウルヴァーハンプトン",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "SCHEDULED",
+      "utcDate": "2026-12-08T19:45:00.000Z",
+      "clubJP": "VfLヴォルフスブルク",
+      "players": [
+        "塩貝 健人"
+      ]
+    },
+    {
+      "competition": "UEFA Champions League",
+      "homeTeam": "アストン・ヴィラ",
+      "awayTeam": "パリ・サンジェルマン",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-08T20:00:00.000Z",
+      "clubJP": "アストン・ヴィラ",
+      "players": [
+        "鈴木 彩艶"
+      ]
+    },
+    {
+      "competition": "UEFA Champions League",
+      "homeTeam": "リヴァプール",
+      "awayTeam": "FC Porto",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-09T20:00:00.000Z",
+      "clubJP": "リバプールFC",
+      "players": [
+        "遠藤 航"
+      ]
     }
   ],
   "results": [
+    {
+      "competition": "Primera Division",
+      "homeTeam": "レアル・ソシエダード",
+      "awayTeam": "セビージャ",
+      "homeScore": 2,
+      "awayScore": 4,
+      "status": "FINISHED",
+      "utcDate": "2026-11-29T20:00:00.000Z",
+      "clubJP": "レアル・ソシエダード",
+      "players": [
+        "久保 建英"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "homeTeam": "リヨン",
+      "awayTeam": "ASモナコ",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FINISHED",
+      "utcDate": "2026-11-29T19:45:00.000Z",
+      "clubJP": "オリンピック・リヨン",
+      "players": [
+        "中村 敬斗"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "homeTeam": "リヨン",
+      "awayTeam": "ASモナコ",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FINISHED",
+      "utcDate": "2026-11-29T19:45:00.000Z",
+      "clubJP": "ASモナコ",
+      "players": [
+        "南野 拓実"
+      ]
+    },
+    {
+      "competition": "Bundesliga",
+      "homeTeam": "ホッフェンハイム",
+      "awayTeam": "アウクスブルク",
+      "homeScore": 0,
+      "awayScore": 4,
+      "status": "FINISHED",
+      "utcDate": "2026-11-29T16:30:00.000Z",
+      "clubJP": "ホッフェンハイム",
+      "players": [
+        "町田 浩樹"
+      ]
+    },
     {
       "competition": "Bundesliga",
       "homeTeam": "SC Freiburg",
