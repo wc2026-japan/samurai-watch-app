@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-11-30T07:55:41.395Z",
+  "updatedAt": "2026-11-30T22:21:31.447Z",
   "schedule": [
-    {
-      "competition": "Serie A",
-      "homeTeam": "カリアリ",
-      "awayTeam": "ACミラン",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-11-30T19:45:00.000Z",
-      "clubJP": "カリアリ",
-      "players": [
-        "菅原 由勢"
-      ]
-    },
     {
       "competition": "Premier League",
       "homeTeam": "コヴェントリー・シティ",
@@ -534,9 +521,35 @@
       "players": [
         "遠藤 航"
       ]
+    },
+    {
+      "competition": "Championship",
+      "homeTeam": "Southampton FC",
+      "awayTeam": "バーンリー",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "SCHEDULED",
+      "utcDate": "2026-12-09T20:00:00.000Z",
+      "clubJP": "バーンリー",
+      "players": [
+        "旗手 怜央"
+      ]
     }
   ],
   "results": [
+    {
+      "competition": "Serie A",
+      "homeTeam": "カリアリ",
+      "awayTeam": "ACミラン",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2026-11-30T19:45:00.000Z",
+      "clubJP": "カリアリ",
+      "players": [
+        "菅原 由勢"
+      ]
+    },
     {
       "competition": "Primera Division",
       "homeTeam": "レアル・ソシエダード",
