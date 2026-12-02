@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-01T15:45:25.040Z",
+  "updatedAt": "2026-12-02T15:03:55.487Z",
   "schedule": [
-    {
-      "competition": "Premier League",
-      "homeTeam": "コヴェントリー・シティ",
-      "awayTeam": "イプスウィッチ・タウン",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-01T20:00:00.000Z",
-      "clubJP": "イプスウィッチ・タウン",
-      "players": [
-        "前田 大然"
-      ]
-    },
     {
       "competition": "Primera Division",
       "homeTeam": "レアル・ソシエダード",
@@ -534,9 +521,35 @@
       "players": [
         "旗手 怜央"
       ]
+    },
+    {
+      "competition": "UEFA Champions League",
+      "homeTeam": "VfBシュトゥットガルト",
+      "awayTeam": "Lille OSC",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-09T20:00:00.000Z",
+      "clubJP": "リール",
+      "players": [
+        "上田 綺世"
+      ]
     }
   ],
   "results": [
+    {
+      "competition": "Premier League",
+      "homeTeam": "コヴェントリー・シティ",
+      "awayTeam": "イプスウィッチ・タウン",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-12-01T20:00:00.000Z",
+      "clubJP": "イプスウィッチ・タウン",
+      "players": [
+        "前田 大然"
+      ]
+    },
     {
       "competition": "Serie A",
       "homeTeam": "カリアリ",
@@ -909,58 +922,6 @@
       "clubJP": "バーンリー",
       "players": [
         "旗手 怜央"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "フェイエノールト",
-      "awayTeam": "FC Porto",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-11-24T20:00:00.000Z",
-      "clubJP": "フェイエノールト",
-      "players": [
-        "渡辺 剛"
-      ]
-    },
-    {
-      "competition": "Championship",
-      "homeTeam": "ウルヴァーハンプトン",
-      "awayTeam": "ダービー・カウンティ",
-      "homeScore": 3,
-      "awayScore": 0,
-      "status": "FINISHED",
-      "utcDate": "2026-11-24T20:00:00.000Z",
-      "clubJP": "VfLヴォルフスブルク",
-      "players": [
-        "塩貝 健人"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "レアル・マドリード",
-      "awayTeam": "PSVアイントホーフェン",
-      "homeScore": 5,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-11-24T20:00:00.000Z",
-      "clubJP": "PSVアイントホーフェン",
-      "players": [
-        "佐野 航大"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "Galatasaray SK",
-      "awayTeam": "アストン・ヴィラ",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "FINISHED",
-      "utcDate": "2026-11-24T17:45:00.000Z",
-      "clubJP": "アストン・ヴィラ",
-      "players": [
-        "鈴木 彩艶"
       ]
     }
   ],
