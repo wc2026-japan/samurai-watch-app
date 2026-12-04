@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-04T10:38:47.034Z",
+  "updatedAt": "2026-12-04T20:42:45.669Z",
   "schedule": [
-    {
-      "competition": "Serie A",
-      "homeTeam": "ボローニャ",
-      "awayTeam": "ASローマ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-04T19:45:00.000Z",
-      "clubJP": "ボルトン・ワンダラーズ",
-      "players": [
-        "伊藤 敦樹"
-      ]
-    },
     {
       "competition": "Premier League",
       "homeTeam": "チェルシー",
@@ -532,6 +519,20 @@
       "clubJP": "バイエルン・ミュンヘン",
       "players": [
         "伊藤 洋輝"
+      ]
+    },
+    {
+      "competition": "Bundesliga",
+      "homeTeam": "ボルシアMG",
+      "awayTeam": "アイントラハト・フランクフルト",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-12T17:30:00.000Z",
+      "clubJP": "アイントラハト・フランクフルト",
+      "players": [
+        "小杉 啓太",
+        "堂安 律"
       ]
     }
   ],
