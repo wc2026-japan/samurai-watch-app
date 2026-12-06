@@ -1,45 +1,6 @@
 {
-  "updatedAt": "2026-12-06T11:43:55.119Z",
+  "updatedAt": "2026-12-06T20:20:26.253Z",
   "schedule": [
-    {
-      "competition": "Championship",
-      "homeTeam": "バーンリー",
-      "awayTeam": "プレストン・ノースエンド",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "SCHEDULED",
-      "utcDate": "2026-12-06T12:00:00.000Z",
-      "clubJP": "バーンリー",
-      "players": [
-        "旗手 怜央"
-      ]
-    },
-    {
-      "competition": "Ligue 1",
-      "homeTeam": "ES Troyes AC",
-      "awayTeam": "リヨン",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-06T14:00:00.000Z",
-      "clubJP": "オリンピック・リヨン",
-      "players": [
-        "中村 敬斗"
-      ]
-    },
-    {
-      "competition": "Primera Division",
-      "homeTeam": "ヘタフェ",
-      "awayTeam": "バレンシアCF",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-06T17:30:00.000Z",
-      "clubJP": "バレンシアCF",
-      "players": [
-        "佐藤 龍之介"
-      ]
-    },
     {
       "competition": "Serie A",
       "homeTeam": "フィオレンティーナ",
@@ -532,9 +493,87 @@
       "players": [
         "守田 英正"
       ]
+    },
+    {
+      "competition": "Championship",
+      "homeTeam": "バーンリー",
+      "awayTeam": "ストーク・シティ",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "SCHEDULED",
+      "utcDate": "2026-12-19T15:00:00.000Z",
+      "clubJP": "バーンリー",
+      "players": [
+        "旗手 怜央"
+      ]
+    },
+    {
+      "competition": "Championship",
+      "homeTeam": "ノリッジ・シティ",
+      "awayTeam": "ウルヴァーハンプトン",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "SCHEDULED",
+      "utcDate": "2026-12-19T15:00:00.000Z",
+      "clubJP": "VfLヴォルフスブルク",
+      "players": [
+        "塩貝 健人"
+      ]
+    },
+    {
+      "competition": "Primera Division",
+      "homeTeam": "バレンシアCF",
+      "awayTeam": "エスパニョール",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-19T15:15:00.000Z",
+      "clubJP": "バレンシアCF",
+      "players": [
+        "佐藤 龍之介"
+      ]
     }
   ],
   "results": [
+    {
+      "competition": "Primera Division",
+      "homeTeam": "ヘタフェ",
+      "awayTeam": "バレンシアCF",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FINISHED",
+      "utcDate": "2026-12-06T17:30:00.000Z",
+      "clubJP": "バレンシアCF",
+      "players": [
+        "佐藤 龍之介"
+      ]
+    },
+    {
+      "competition": "Ligue 1",
+      "homeTeam": "ES Troyes AC",
+      "awayTeam": "リヨン",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FINISHED",
+      "utcDate": "2026-12-06T14:00:00.000Z",
+      "clubJP": "オリンピック・リヨン",
+      "players": [
+        "中村 敬斗"
+      ]
+    },
+    {
+      "competition": "Championship",
+      "homeTeam": "バーンリー",
+      "awayTeam": "プレストン・ノースエンド",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2026-12-06T12:00:00.000Z",
+      "clubJP": "バーンリー",
+      "players": [
+        "旗手 怜央"
+      ]
+    },
     {
       "competition": "Ligue 1",
       "homeTeam": "Racing Club de Lens",
@@ -1030,46 +1069,6 @@
         "鈴木 唯人",
         "山本 理仁",
         "後藤 啓介"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "クリスタル・パレス",
-      "awayTeam": "ハル・シティ",
-      "homeScore": 2,
-      "awayScore": 3,
-      "status": "FINISHED",
-      "utcDate": "2026-11-29T14:05:00.000Z",
-      "clubJP": "クリスタル・パレス",
-      "players": [
-        "冨安 健洋",
-        "鎌田 大地"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "クリスタル・パレス",
-      "awayTeam": "ハル・シティ",
-      "homeScore": 2,
-      "awayScore": 3,
-      "status": "FINISHED",
-      "utcDate": "2026-11-29T14:05:00.000Z",
-      "clubJP": "ハル・シティ",
-      "players": [
-        "守田 英正"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "ブライトン",
-      "awayTeam": "ニューカッスル・ユナイテッド",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-11-29T14:05:00.000Z",
-      "clubJP": "ブライトン",
-      "players": [
-        "三笘 薫"
       ]
     }
   ],
