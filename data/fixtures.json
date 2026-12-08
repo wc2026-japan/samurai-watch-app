@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-08T04:14:51.534Z",
+  "updatedAt": "2026-12-08T18:05:25.446Z",
   "schedule": [
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "Viking FK",
-      "awayTeam": "フェイエノールト",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-08T17:45:00.000Z",
-      "clubJP": "フェイエノールト",
-      "players": [
-        "渡辺 剛"
-      ]
-    },
     {
       "competition": "Championship",
       "homeTeam": "QPR",
@@ -531,6 +518,19 @@
       "clubJP": "リバプールFC",
       "players": [
         "遠藤 航"
+      ]
+    },
+    {
+      "competition": "Primera Division",
+      "homeTeam": "バルセロナ",
+      "awayTeam": "レアル・ソシエダード",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-19T20:00:00.000Z",
+      "clubJP": "レアル・ソシエダード",
+      "players": [
+        "久保 建英"
       ]
     }
   ],
