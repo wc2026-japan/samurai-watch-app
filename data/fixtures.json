@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-11T23:16:39.080Z",
+  "updatedAt": "2026-12-12T14:37:12.418Z",
   "schedule": [
-    {
-      "competition": "Serie A",
-      "homeTeam": "カリアリ",
-      "awayTeam": "Venezia FC",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-12T14:00:00.000Z",
-      "clubJP": "カリアリ",
-      "players": [
-        "菅原 由勢"
-      ]
-    },
     {
       "competition": "Premier League",
       "homeTeam": "リヴァプール",
@@ -533,6 +520,21 @@
       "players": [
         "三笘 薫"
       ]
+    },
+    {
+      "competition": "Bundesliga",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "VfBシュトゥットガルト",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-20T14:30:00.000Z",
+      "clubJP": "SCフライブルク",
+      "players": [
+        "鈴木 唯人",
+        "山本 理仁",
+        "後藤 啓介"
+      ]
     }
   ],
   "results": [
@@ -947,19 +949,6 @@
       "clubJP": "リバプールFC",
       "players": [
         "遠藤 航"
-      ]
-    },
-    {
-      "competition": "Serie A",
-      "homeTeam": "ボローニャ",
-      "awayTeam": "ASローマ",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "FINISHED",
-      "utcDate": "2026-12-04T19:45:00.000Z",
-      "clubJP": "ボルトン・ワンダラーズ",
-      "players": [
-        "伊藤 敦樹"
       ]
     }
   ],
