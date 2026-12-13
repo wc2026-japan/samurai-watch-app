@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T05:58:31.820Z",
+  "updatedAt": "2026-12-13T21:20:07.584Z",
   "players": {
     "鈴木 唯人": {
-      "goals": 5,
+      "goals": 6,
       "assists": null,
       "competition": "ブンデスリーガ",
       "club": "SC Freiburg"
     },
     "上田 綺世": {
-      "goals": 3,
-      "assists": 1,
-      "competition": "エールディビジ",
-      "club": "フェイエノールト"
+      "goals": 4,
+      "assists": null,
+      "competition": "リーグ・アン",
+      "club": "Lille OSC"
     }
   }
 }
