@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:00:00.618Z",
+  "updatedAt": "2026-12-16T05:54:55.715Z",
   "schedule": [
     {
       "competition": "Bundesliga",
@@ -493,6 +493,49 @@
       "players": [
         "塩貝 健人"
       ]
+    },
+    {
+      "competition": "Premier League",
+      "homeTeam": "クリスタル・パレス",
+      "awayTeam": "ボーンマス",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-30T19:30:00.000Z",
+      "clubJP": "クリスタル・パレス",
+      "players": [
+        "冨安 健洋",
+        "鎌田 大地"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "homeTeam": "アストン・ヴィラ",
+      "awayTeam": "リヴァプール",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-30T20:15:00.000Z",
+      "clubJP": "アストン・ヴィラ",
+      "players": [
+        "鈴木 彩艶"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "homeTeam": "イプスウィッチ・タウン",
+      "awayTeam": "チェルシー",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2026-12-30T20:15:00.000Z",
+      "clubJP": "ボルシアMG",
+      "players": [
+        "板倉 滉",
+        "宇野 禅斗",
+        "橋岡 大樹",
+        "町野 修斗"
+      ]
     }
   ],
   "results": [
@@ -881,45 +924,6 @@
       "clubJP": "PSVアイントホーフェン",
       "players": [
         "佐野 航大"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "アストン・ヴィラ",
-      "awayTeam": "パリ・サンジェルマン",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-12-08T20:00:00.000Z",
-      "clubJP": "アストン・ヴィラ",
-      "players": [
-        "鈴木 彩艶"
-      ]
-    },
-    {
-      "competition": "Championship",
-      "homeTeam": "QPR",
-      "awayTeam": "ウルヴァーハンプトン",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-12-08T19:45:00.000Z",
-      "clubJP": "VfLヴォルフスブルク",
-      "players": [
-        "塩貝 健人"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "Viking FK",
-      "awayTeam": "フェイエノールト",
-      "homeScore": 3,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "utcDate": "2026-12-08T17:45:00.000Z",
-      "clubJP": "フェイエノールト",
-      "players": [
-        "渡辺 剛"
       ]
     }
   ],
