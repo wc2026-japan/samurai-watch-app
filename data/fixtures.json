@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:59:27.800Z",
+  "updatedAt": "2026-12-17T05:40:31.965Z",
   "schedule": [
     {
       "competition": "Bundesliga",
@@ -872,58 +872,6 @@
       "clubJP": "カリアリ",
       "players": [
         "菅原 由勢"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "リヴァプール",
-      "awayTeam": "FC Porto",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FINISHED",
-      "utcDate": "2026-12-09T20:00:00.000Z",
-      "clubJP": "リバプールFC",
-      "players": [
-        "遠藤 航"
-      ]
-    },
-    {
-      "competition": "Championship",
-      "homeTeam": "Southampton FC",
-      "awayTeam": "バーンリー",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-12-09T20:00:00.000Z",
-      "clubJP": "バーンリー",
-      "players": [
-        "旗手 怜央"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "VfBシュトゥットガルト",
-      "awayTeam": "Lille OSC",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-12-09T20:00:00.000Z",
-      "clubJP": "リール",
-      "players": [
-        "上田 綺世"
-      ]
-    },
-    {
-      "competition": "UEFA Champions League",
-      "homeTeam": "PSVアイントホーフェン",
-      "awayTeam": "アトレティコ・マドリード",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-12-09T20:00:00.000Z",
-      "clubJP": "PSVアイントホーフェン",
-      "players": [
-        "佐野 航大"
       ]
     }
   ],
