@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-20T04:43:01.053Z",
+  "updatedAt": "2026-12-20T11:58:58.017Z",
   "schedule": [
-    {
-      "competition": "Serie A",
-      "homeTeam": "フィオレンティーナ",
-      "awayTeam": "ボローニャ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-20T11:30:00.000Z",
-      "clubJP": "ボルトン・ワンダラーズ",
-      "players": [
-        "伊藤 敦樹"
-      ]
-    },
     {
       "competition": "Eredivisie",
       "homeTeam": "フェイエノールト",
@@ -534,6 +521,19 @@
       "players": [
         "冨安 健洋",
         "鎌田 大地"
+      ]
+    },
+    {
+      "competition": "Premier League",
+      "homeTeam": "リヴァプール",
+      "awayTeam": "コヴェントリー・シティ",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-02T15:00:00.000Z",
+      "clubJP": "リバプールFC",
+      "players": [
+        "遠藤 航"
       ]
     }
   ],
