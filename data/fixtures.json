@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:11:25.113Z",
+  "updatedAt": "2026-12-20T21:27:33.869Z",
   "schedule": [
-    {
-      "competition": "Eredivisie",
-      "homeTeam": "PSVアイントホーフェン",
-      "awayTeam": "PECズウォレ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-20T19:00:00.000Z",
-      "clubJP": "PSVアイントホーフェン",
-      "players": [
-        "佐野 航大"
-      ]
-    },
     {
       "competition": "Premier League",
       "homeTeam": "チェルシー",
@@ -535,9 +522,48 @@
         "橋岡 大樹",
         "町野 修斗"
       ]
+    },
+    {
+      "competition": "Premier League",
+      "homeTeam": "チェルシー",
+      "awayTeam": "ニューカッスル・ユナイテッド",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-03T14:00:00.000Z",
+      "clubJP": "バイエルン・ミュンヘン",
+      "players": [
+        "伊藤 洋輝"
+      ]
     }
   ],
   "results": [
+    {
+      "competition": "Eredivisie",
+      "homeTeam": "PSVアイントホーフェン",
+      "awayTeam": "PECズウォレ",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-12-20T19:00:00.000Z",
+      "clubJP": "PSVアイントホーフェン",
+      "players": [
+        "佐野 航大"
+      ]
+    },
+    {
+      "competition": "Bundesliga",
+      "homeTeam": "ウニオン・ベルリン",
+      "awayTeam": "ホッフェンハイム",
+      "homeScore": 1,
+      "awayScore": 5,
+      "status": "FINISHED",
+      "utcDate": "2026-12-20T16:30:00.000Z",
+      "clubJP": "ホッフェンハイム",
+      "players": [
+        "町田 浩樹"
+      ]
+    },
     {
       "competition": "Bundesliga",
       "homeTeam": "SC Freiburg",
