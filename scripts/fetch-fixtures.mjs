@@ -220,14 +220,16 @@ async function apiGet(pathname) {
 // IDs means promotions/relegations between seasons don't silently break
 // the mapping.
 async function buildTeamIdLookup() {
-  const lookup = []; // [{ id, names: [name, shortName, tla] }]
+  const lookup = []; // [{ id, crest, names: [name, shortName, tla] }]
   for (const code of FREE_COMPETITIONS) {
     try {
       const data = await apiGet(`/competitions/${code}/teams`);
       for (const team of data.teams || []) {
         lookup.push({
           id: team.id,
+          crest: team.crest || null,
           names: [team.name, team.shortName, team.tla].filter(Boolean).map((n) => n.toLowerCase()),
+          fullNames: [team.name, team.shortName].filter(Boolean),
         });
       }
     } catch (err) {
@@ -238,10 +240,57 @@ async function buildTeamIdLookup() {
   return lookup;
 }
 
+// Normalizes a team name into lowercase ASCII word tokens, e.g.
+// "Borussia Mönchengladbach" -> ["borussia","monchengladbach"].
+function nameTokens(name) {
+  return String(name || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean);
+}
+
+// Strict matching. The old version used substring matching in both
+// directions, so e.g. "monchengladbach" matched Chelsea's TLA "che" and
+// "wolfsburg" matched Wolves' TLA "wol". Now:
+//   1. exact (normalized) equality with name/shortName/tla wins;
+//   2. otherwise every word of the search name must be a word-prefix of a
+//      word in the team's full name or short name (never the TLA).
+// Among the candidates, the one with the fewest extra words wins.
+function findTeam(lookup, searchName) {
+  const needle = nameTokens(searchName);
+  if (needle.length === 0) return null;
+  const needleKey = needle.join(" ");
+  const exact = lookup.find((t) => t.names.some((n) => nameTokens(n).join(" ") === needleKey));
+  if (exact) return exact;
+  let best = null;
+  let bestExtra = Infinity;
+  for (const team of lookup) {
+    for (const full of team.fullNames || []) {
+      const tokens = nameTokens(full);
+      const ok = needle.every((w) => tokens.some((t) => t.startsWith(w)));
+      if (!ok) continue;
+      const extra = tokens.length - needle.length;
+      if (extra < bestExtra) {
+        best = team;
+        bestExtra = extra;
+      }
+    }
+  }
+  return best;
+}
+
 function findTeamId(lookup, searchName) {
-  const needle = searchName.toLowerCase();
-  const match = lookup.find((team) => team.names.some((n) => n.includes(needle) || needle.includes(n)));
-  return match ? match.id : null;
+  const t = findTeam(lookup, searchName);
+  return t ? t.id : null;
+}
+
+function findTeamCrest(lookup, searchName) {
+  const t = findTeam(lookup, searchName);
+  return t ? t.crest : null;
 }
 
 function toJstIso(dateStr) {
@@ -331,16 +380,39 @@ function toJa(englishName) {
 
 function mapMatch(match, clubNameJP, players) {
   return {
+    id: match.id ?? null,
     competition: match.competition?.name || "",
     homeTeam: toJa(match.homeTeam?.name || ""),
     awayTeam: toJa(match.awayTeam?.name || ""),
+    homeCrest: match.homeTeam?.crest || null,
+    awayCrest: match.awayTeam?.crest || null,
     homeScore: match.score?.fullTime?.home ?? null,
     awayScore: match.score?.fullTime?.away ?? null,
     status: match.status,
     utcDate: toJstIso(match.utcDate),
     clubJP: clubNameJP,
     players,
+    groups: [{ club: clubNameJP, players }],
   };
+}
+
+// A match between two tracked clubs is returned once per club by the API.
+// Merge those into a single entry listing the players of both clubs.
+function mergeMatches(list) {
+  const byKey = new Map();
+  for (const m of list) {
+    const key = m.id != null ? `id:${m.id}` : `k:${m.homeTeam}|${m.awayTeam}|${m.utcDate}`;
+    const prev = byKey.get(key);
+    if (!prev) {
+      byKey.set(key, { ...m, groups: m.groups.map((g) => ({ ...g, players: [...g.players] })) });
+      continue;
+    }
+    for (const g of m.groups) {
+      if (!prev.groups.some((x) => x.club === g.club)) prev.groups.push({ ...g, players: [...g.players] });
+    }
+    prev.players = prev.groups.flatMap((g) => g.players);
+  }
+  return [...byKey.values()];
 }
 
 function readExisting(fileName) {
@@ -352,16 +424,62 @@ function readExisting(fileName) {
   }
 }
 
+
+// Standings for every free-tier competition. Rows whose team is one of the
+// tracked clubs carry the Japanese players' names so the app can highlight
+// them.
+function mapStandings(code, data, teamIdToPlayers) {
+  const total = (data.standings || []).find((s) => s.type === "TOTAL") || (data.standings || [])[0];
+  if (!total) return null;
+  return {
+    code,
+    label: COMPETITION_LABELS[code] || code,
+    name: data.competition?.name || code,
+    table: (total.table || []).map((r) => ({
+      position: r.position,
+      teamId: r.team?.id ?? null,
+      team: toJa(r.team?.name || ""),
+      crest: r.team?.crest || null,
+      playedGames: r.playedGames ?? 0,
+      won: r.won ?? 0,
+      draw: r.draw ?? 0,
+      lost: r.lost ?? 0,
+      goalDifference: r.goalDifference ?? 0,
+      points: r.points ?? 0,
+      jpPlayers: teamIdToPlayers.get(r.team?.id) || [],
+    })),
+  };
+}
+
+async function fetchStandings(teamIdToPlayers) {
+  const competitions = [];
+  for (const code of FREE_COMPETITIONS) {
+    try {
+      const data = await apiGet(`/competitions/${code}/standings`);
+      const mapped = mapStandings(code, data, teamIdToPlayers);
+      if (mapped && mapped.table.length) competitions.push(mapped);
+    } catch (err) {
+      console.error(`Failed to fetch standings for ${code}: ${err.message}`);
+    }
+    await sleep(6500);
+  }
+  return competitions;
+}
+
 async function main() {
   if (!API_KEY) {
     console.log("FOOTBALL_DATA_API_KEY is not set — skipping fixture fetch (this is expected until the secret is configured).");
     const existingFixtures = readExisting("fixtures.json");
-    const outFixtures = existingFixtures || { updatedAt: new Date().toISOString(), schedule: [], results: [], unsupportedNote: "" };
+    const outFixtures = existingFixtures || { updatedAt: new Date().toISOString(), schedule: [], results: [], crests: {}, unsupportedNote: "" };
     fs.writeFileSync(path.join(dataDir, "fixtures.json"), JSON.stringify(outFixtures, null, 2) + "\n");
 
     const existingStats = readExisting("stats.json");
     const outStats = existingStats || { updatedAt: new Date().toISOString(), players: {} };
     fs.writeFileSync(path.join(dataDir, "stats.json"), JSON.stringify(outStats, null, 2) + "\n");
+
+    const existingStandings = readExisting("standings.json");
+    const outStandings = existingStandings || { updatedAt: new Date().toISOString(), competitions: [] };
+    fs.writeFileSync(path.join(dataDir, "standings.json"), JSON.stringify(outStandings, null, 2) + "\n");
     return;
   }
 
@@ -374,6 +492,8 @@ async function main() {
 
   const schedule = [];
   const results = [];
+  const crests = {};
+  const teamIdToPlayers = new Map();
 
   for (const clubJP of clubNames) {
     const searchName = CLUB_NAME_MAP[clubJP];
@@ -382,6 +502,9 @@ async function main() {
       console.log(`No football-data.org match found for ${clubJP} (${searchName}) — skipping.`);
       continue;
     }
+    teamIdToPlayers.set(teamId, [...(teamIdToPlayers.get(teamId) || []), ...trackedClubs[clubJP]]);
+    const crest = findTeamCrest(teamLookup, searchName);
+    if (crest) crests[clubJP] = crest;
     try {
       const matches = await fetchClubMatches(teamId);
       for (const m of matches) {
@@ -395,6 +518,11 @@ async function main() {
     await sleep(6500); // stay under 10 req/min
   }
 
+  const mergedSchedule = mergeMatches(schedule);
+  const mergedResults = mergeMatches(results);
+  schedule.length = 0; schedule.push(...mergedSchedule);
+  results.length = 0; results.push(...mergedResults);
+
   schedule.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
   results.sort((a, b) => new Date(b.utcDate) - new Date(a.utcDate));
 
@@ -402,11 +530,20 @@ async function main() {
     updatedAt: new Date().toISOString(),
     schedule: schedule.slice(0, 40),
     results: results.slice(0, 40),
+    crests,
     unsupportedNote: "ベルギー1部リーグ・デンマークスーペルリーガ・スコティッシュプレミアシップ所属選手の試合は、現在のデータソースでは対応していません。",
   };
 
   fs.writeFileSync(path.join(dataDir, "fixtures.json"), JSON.stringify(out, null, 2) + "\n");
-  console.log(`Wrote ${out.schedule.length} upcoming and ${out.results.length} recent matches.`);
+  console.log(`Wrote ${out.schedule.length} upcoming and ${out.results.length} recent matches, and ${Object.keys(crests).length} club crest(s).`);
+
+  const standingsCompetitions = await fetchStandings(teamIdToPlayers);
+  const existingStandings = readExisting("standings.json");
+  const standingsOut = standingsCompetitions.length
+    ? { updatedAt: new Date().toISOString(), competitions: standingsCompetitions }
+    : (existingStandings || { updatedAt: new Date().toISOString(), competitions: [] });
+  fs.writeFileSync(path.join(dataDir, "standings.json"), JSON.stringify(standingsOut, null, 2) + "\n");
+  console.log(`Wrote standings for ${standingsOut.competitions.length} competition(s).`);
 
   const statsPlayerNames = listAllPlayerNames(playersData);
   const playerStats = await buildPlayerStats(statsPlayerNames);
@@ -415,7 +552,11 @@ async function main() {
   console.log(`Wrote stats for ${Object.keys(playerStats).length} player(s) who rank among their league's top scorers.`);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+export { findTeam, findTeamId, mapMatch, mergeMatches, nameTokens, mapStandings };
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
