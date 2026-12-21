@@ -271,6 +271,40 @@ function writeWithFailsafe(fileName, freshItems, now) {
   return out;
 }
 
+
+// Keeps a long-lived archive of every scores/transfers item ever fetched,
+// so the ARCHIVE page can show older months even though scores.json /
+// transfers.json only hold the latest few dozen items.
+const ARCHIVE_MAX_DAYS = 400;
+const ARCHIVE_MAX_ITEMS = 5000;
+
+function mergeArchive(existingItems, freshByKind, nowIso) {
+  const byLink = new Map();
+  for (const item of existingItems || []) {
+    if (item && item.link) byLink.set(item.link, item);
+  }
+  for (const [kind, items] of Object.entries(freshByKind)) {
+    for (const item of items || []) {
+      if (!item || !item.link || byLink.has(item.link)) continue;
+      byLink.set(item.link, {
+        title: item.title || "",
+        link: item.link,
+        source: item.source || "",
+        pubDate: item.pubDate || nowIso,
+        kind,
+      });
+    }
+  }
+  const cutoff = new Date(nowIso).getTime() - ARCHIVE_MAX_DAYS * 24 * 60 * 60 * 1000;
+  return [...byLink.values()]
+    .filter((i) => {
+      const t = new Date(i.pubDate).getTime();
+      return isNaN(t) || t >= cutoff;
+    })
+    .sort((a, b) => (new Date(b.pubDate).getTime() || 0) - (new Date(a.pubDate).getTime() || 0))
+    .slice(0, ARCHIVE_MAX_ITEMS);
+}
+
 async function main() {
   const config = readConfig();
   const playerNames = readOverseasPlayerNames();
@@ -307,6 +341,14 @@ async function main() {
   const transfersOut = writeWithFailsafe("transfers.json", transfers, now);
   const articlesOut = writeWithFailsafe("articles.json", articles, now);
 
+  const archiveExisting = readExisting("archive.json");
+  const archiveItems = mergeArchive(archiveExisting && archiveExisting.items, {
+    scores: scoresOut.items,
+    transfers: transfersOut.items,
+  }, now);
+  fs.writeFileSync(path.join(dataDir, "archive.json"), JSON.stringify({ updatedAt: now, items: archiveItems }) + "\n");
+  console.log(`archive: ${archiveItems.length} item(s) total`);
+
   console.log(`scores: ${scores.length} fresh item(s) fetched (kept ${scoresOut.items.length})`);
   console.log(`transfers: ${transfers.length} fresh item(s) fetched (kept ${transfersOut.items.length})`);
   console.log(`articles: ${articles.length} fresh item(s) fetched (kept ${articlesOut.items.length})`);
@@ -323,7 +365,9 @@ async function main() {
   }
 }
 
-main().catch((err) => {
+export { mergeArchive };
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) main().catch((err) => {
   console.error(err);
   if (process.env.GITHUB_OUTPUT) {
     fs.appendFileSync(process.env.GITHUB_OUTPUT, `error_message=${String(err.message || err).slice(0, 500)}\n`);
