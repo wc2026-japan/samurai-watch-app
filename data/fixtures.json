@@ -1,91 +1,75 @@
 {
-  "updatedAt": "2026-12-21T14:54:36.732Z",
+  "updatedAt": "2026-12-21T22:31:53.510Z",
   "schedule": [
     {
-      "competition": "Premier League",
-      "homeTeam": "チェルシー",
-      "awayTeam": "アストン・ヴィラ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-21T20:00:00.000Z",
-      "clubJP": "アストン・ヴィラ",
-      "players": [
-        "鈴木 彩艶"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "チェルシー",
-      "awayTeam": "アストン・ヴィラ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-21T20:00:00.000Z",
-      "clubJP": "ボルシアMG",
-      "players": [
-        "板倉 滉",
-        "宇野 禅斗",
-        "橋岡 大樹",
-        "町野 修斗"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "チェルシー",
-      "awayTeam": "アストン・ヴィラ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-21T20:00:00.000Z",
-      "clubJP": "バイエルン・ミュンヘン",
-      "players": [
-        "伊藤 洋輝"
-      ]
-    },
-    {
+      "id": 560702,
       "competition": "Premier League",
       "homeTeam": "アストン・ヴィラ",
       "awayTeam": "リーズ・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/58.png",
+      "awayCrest": "https://crests.football-data.org/341.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
       "utcDate": "2026-12-26T12:30:00.000Z",
       "clubJP": "アストン・ヴィラ",
       "players": [
-        "鈴木 彩艶"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "アストン・ヴィラ",
-      "awayTeam": "リーズ・ユナイテッド",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-26T12:30:00.000Z",
-      "clubJP": "リーズ・ユナイテッド",
-      "players": [
+        "鈴木 彩艶",
         "田中 碧"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        },
+        {
+          "club": "リーズ・ユナイテッド",
+          "players": [
+            "田中 碧"
+          ]
+        }
       ]
     },
     {
+      "id": 562025,
       "competition": "Championship",
       "homeTeam": "Bolton Wanderers FC",
       "awayTeam": "バーンリー",
+      "homeCrest": "https://crests.football-data.org/60.png",
+      "awayCrest": "https://crests.football-data.org/328.png",
       "homeScore": null,
       "awayScore": null,
       "status": "SCHEDULED",
       "utcDate": "2026-12-26T12:30:00.000Z",
       "clubJP": "バーンリー",
       "players": [
-        "旗手 怜央"
+        "旗手 怜央",
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        },
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
       ]
     },
     {
+      "id": 560711,
       "competition": "Premier League",
       "homeTeam": "イプスウィッチ・タウン",
       "awayTeam": "ブレントフォード",
+      "homeCrest": "https://crests.football-data.org/349.png",
+      "awayCrest": "https://crests.football-data.org/402.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -93,25 +77,23 @@
       "clubJP": "イプスウィッチ・タウン",
       "players": [
         "前田 大然"
+      ],
+      "groups": [
+        {
+          "club": "イプスウィッチ・タウン",
+          "players": [
+            "前田 大然"
+          ]
+        }
       ]
     },
     {
-      "competition": "Championship",
-      "homeTeam": "ウルヴァーハンプトン",
-      "awayTeam": "スウォンジー・シティ",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "SCHEDULED",
-      "utcDate": "2026-12-26T15:00:00.000Z",
-      "clubJP": "VfLヴォルフスブルク",
-      "players": [
-        "塩貝 健人"
-      ]
-    },
-    {
+      "id": 560708,
       "competition": "Premier League",
       "homeTeam": "フラム",
       "awayTeam": "ブライトン",
+      "homeCrest": "https://crests.football-data.org/63.png",
+      "awayCrest": "https://crests.football-data.org/397.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -119,67 +101,54 @@
       "clubJP": "ブライトン",
       "players": [
         "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
       ]
     },
     {
+      "id": 560710,
       "competition": "Premier League",
       "homeTeam": "ハル・シティ",
       "awayTeam": "リヴァプール",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/64.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
       "utcDate": "2026-12-26T17:30:00.000Z",
       "clubJP": "リバプールFC",
       "players": [
-        "遠藤 航"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "ハル・シティ",
-      "awayTeam": "リヴァプール",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-26T17:30:00.000Z",
-      "clubJP": "ハル・シティ",
-      "players": [
+        "遠藤 航",
         "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        },
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
       ]
     },
     {
-      "competition": "Premier League",
-      "homeTeam": "コヴェントリー・シティ",
-      "awayTeam": "チェルシー",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-27T14:00:00.000Z",
-      "clubJP": "ボルシアMG",
-      "players": [
-        "板倉 滉",
-        "宇野 禅斗",
-        "橋岡 大樹",
-        "町野 修斗"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "コヴェントリー・シティ",
-      "awayTeam": "チェルシー",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-27T14:00:00.000Z",
-      "clubJP": "バイエルン・ミュンヘン",
-      "players": [
-        "伊藤 洋輝"
-      ]
-    },
-    {
+      "id": 560704,
       "competition": "Premier League",
       "homeTeam": "クリスタル・パレス",
       "awayTeam": "アーセナル",
+      "homeCrest": "https://crests.football-data.org/354.png",
+      "awayCrest": "https://crests.football-data.org/57.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -188,38 +157,55 @@
       "players": [
         "冨安 健洋",
         "鎌田 大地"
+      ],
+      "groups": [
+        {
+          "club": "クリスタル・パレス",
+          "players": [
+            "冨安 健洋",
+            "鎌田 大地"
+          ]
+        }
       ]
     },
     {
+      "id": 560716,
       "competition": "Premier League",
       "homeTeam": "ハル・シティ",
       "awayTeam": "リーズ・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/341.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
       "utcDate": "2026-12-29T19:30:00.000Z",
       "clubJP": "リーズ・ユナイテッド",
       "players": [
-        "田中 碧"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "ハル・シティ",
-      "awayTeam": "リーズ・ユナイテッド",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-29T19:30:00.000Z",
-      "clubJP": "ハル・シティ",
-      "players": [
+        "田中 碧",
         "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "リーズ・ユナイテッド",
+          "players": [
+            "田中 碧"
+          ]
+        },
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
       ]
     },
     {
+      "id": 560719,
       "competition": "Premier League",
       "homeTeam": "トッテナム・ホットスパー",
       "awayTeam": "ブライトン",
+      "homeCrest": "https://crests.football-data.org/73.png",
+      "awayCrest": "https://crests.football-data.org/397.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -227,12 +213,23 @@
       "clubJP": "ブライトン",
       "players": [
         "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
       ]
     },
     {
+      "id": 562043,
       "competition": "Championship",
       "homeTeam": "バーンリー",
       "awayTeam": "Lincoln City FC",
+      "homeCrest": "https://crests.football-data.org/328.png",
+      "awayCrest": "https://crests.football-data.org/1126.png",
       "homeScore": null,
       "awayScore": null,
       "status": "SCHEDULED",
@@ -240,25 +237,47 @@
       "clubJP": "バーンリー",
       "players": [
         "旗手 怜央"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        }
       ]
     },
     {
+      "id": 562046,
       "competition": "Championship",
-      "homeTeam": "ワトフォード",
-      "awayTeam": "ウルヴァーハンプトン",
+      "homeTeam": "ミドルズブラ",
+      "awayTeam": "Bolton Wanderers FC",
+      "homeCrest": "https://crests.football-data.org/343.png",
+      "awayCrest": "https://crests.football-data.org/60.png",
       "homeScore": null,
       "awayScore": null,
       "status": "SCHEDULED",
       "utcDate": "2026-12-29T19:45:00.000Z",
-      "clubJP": "VfLヴォルフスブルク",
+      "clubJP": "ボルトン・ワンダラーズ",
       "players": [
-        "塩貝 健人"
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
       ]
     },
     {
+      "id": 560721,
       "competition": "Premier League",
       "homeTeam": "クリスタル・パレス",
       "awayTeam": "ボーンマス",
+      "homeCrest": "https://crests.football-data.org/354.png",
+      "awayCrest": "https://crests.football-data.org/bournemouth.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -267,67 +286,55 @@
       "players": [
         "冨安 健洋",
         "鎌田 大地"
+      ],
+      "groups": [
+        {
+          "club": "クリスタル・パレス",
+          "players": [
+            "冨安 健洋",
+            "鎌田 大地"
+          ]
+        }
       ]
     },
     {
+      "id": 560714,
       "competition": "Premier League",
       "homeTeam": "アストン・ヴィラ",
       "awayTeam": "リヴァプール",
+      "homeCrest": "https://crests.football-data.org/58.png",
+      "awayCrest": "https://crests.football-data.org/64.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
       "utcDate": "2026-12-30T20:15:00.000Z",
       "clubJP": "アストン・ヴィラ",
       "players": [
-        "鈴木 彩艶"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "イプスウィッチ・タウン",
-      "awayTeam": "チェルシー",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-30T20:15:00.000Z",
-      "clubJP": "ボルシアMG",
-      "players": [
-        "板倉 滉",
-        "宇野 禅斗",
-        "橋岡 大樹",
-        "町野 修斗"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "イプスウィッチ・タウン",
-      "awayTeam": "チェルシー",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-30T20:15:00.000Z",
-      "clubJP": "バイエルン・ミュンヘン",
-      "players": [
-        "伊藤 洋輝"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "アストン・ヴィラ",
-      "awayTeam": "リヴァプール",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-30T20:15:00.000Z",
-      "clubJP": "リバプールFC",
-      "players": [
+        "鈴木 彩艶",
         "遠藤 航"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        },
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        }
       ]
     },
     {
+      "id": 560718,
       "competition": "Premier League",
       "homeTeam": "イプスウィッチ・タウン",
       "awayTeam": "チェルシー",
+      "homeCrest": "https://crests.football-data.org/349.png",
+      "awayCrest": "https://crests.football-data.org/61.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -335,25 +342,47 @@
       "clubJP": "イプスウィッチ・タウン",
       "players": [
         "前田 大然"
+      ],
+      "groups": [
+        {
+          "club": "イプスウィッチ・タウン",
+          "players": [
+            "前田 大然"
+          ]
+        }
       ]
     },
     {
+      "id": 562058,
       "competition": "Championship",
-      "homeTeam": "ミルウォール",
-      "awayTeam": "ウルヴァーハンプトン",
+      "homeTeam": "Wrexham AFC",
+      "awayTeam": "Bolton Wanderers FC",
+      "homeCrest": "https://crests.football-data.org/404.png",
+      "awayCrest": "https://crests.football-data.org/60.png",
       "homeScore": null,
       "awayScore": null,
       "status": "SCHEDULED",
-      "utcDate": "2027-01-01T12:30:00.000Z",
-      "clubJP": "VfLヴォルフスブルク",
+      "utcDate": "2027-01-01T15:00:00.000Z",
+      "clubJP": "ボルトン・ワンダラーズ",
       "players": [
-        "塩貝 健人"
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
       ]
     },
     {
+      "id": 562052,
       "competition": "Championship",
       "homeTeam": "バーンリー",
       "awayTeam": "シェフィールド・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/328.png",
+      "awayCrest": "https://crests.football-data.org/356.png",
       "homeScore": null,
       "awayScore": null,
       "status": "SCHEDULED",
@@ -361,12 +390,23 @@
       "clubJP": "バーンリー",
       "players": [
         "旗手 怜央"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        }
       ]
     },
     {
+      "id": 560724,
       "competition": "Premier League",
       "homeTeam": "リーズ・ユナイテッド",
       "awayTeam": "エヴァートン",
+      "homeCrest": "https://crests.football-data.org/341.png",
+      "awayCrest": "https://crests.football-data.org/62.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -374,12 +414,23 @@
       "clubJP": "リーズ・ユナイテッド",
       "players": [
         "田中 碧"
+      ],
+      "groups": [
+        {
+          "club": "リーズ・ユナイテッド",
+          "players": [
+            "田中 碧"
+          ]
+        }
       ]
     },
     {
+      "id": 558473,
       "competition": "Serie A",
       "homeTeam": "カリアリ",
       "awayTeam": "ジェノア",
+      "homeCrest": "https://crests.football-data.org/104.png",
+      "awayCrest": "https://crests.football-data.org/107.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -387,12 +438,23 @@
       "clubJP": "カリアリ",
       "players": [
         "菅原 由勢"
+      ],
+      "groups": [
+        {
+          "club": "カリアリ",
+          "players": [
+            "菅原 由勢"
+          ]
+        }
       ]
     },
     {
+      "id": 560730,
       "competition": "Premier League",
       "homeTeam": "ブライトン",
       "awayTeam": "マンチェスター・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/397.png",
+      "awayCrest": "https://crests.football-data.org/66.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -400,12 +462,23 @@
       "clubJP": "ブライトン",
       "players": [
         "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
       ]
     },
     {
+      "id": 560723,
       "competition": "Premier League",
       "homeTeam": "ブレントフォード",
       "awayTeam": "クリスタル・パレス",
+      "homeCrest": "https://crests.football-data.org/402.png",
+      "awayCrest": "https://crests.football-data.org/354.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -414,12 +487,24 @@
       "players": [
         "冨安 健洋",
         "鎌田 大地"
+      ],
+      "groups": [
+        {
+          "club": "クリスタル・パレス",
+          "players": [
+            "冨安 健洋",
+            "鎌田 大地"
+          ]
+        }
       ]
     },
     {
+      "id": 560727,
       "competition": "Premier League",
       "homeTeam": "リヴァプール",
       "awayTeam": "コヴェントリー・シティ",
+      "homeCrest": "https://crests.football-data.org/64.png",
+      "awayCrest": "https://crests.football-data.org/1076.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -427,12 +512,23 @@
       "clubJP": "リバプールFC",
       "players": [
         "遠藤 航"
+      ],
+      "groups": [
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        }
       ]
     },
     {
+      "id": 560726,
       "competition": "Premier League",
       "homeTeam": "サンダーランド",
       "awayTeam": "ハル・シティ",
+      "homeCrest": "https://crests.football-data.org/71.png",
+      "awayCrest": "https://crests.football-data.org/322.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -440,12 +536,23 @@
       "clubJP": "ハル・シティ",
       "players": [
         "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
       ]
     },
     {
+      "id": 560725,
       "competition": "Premier League",
       "homeTeam": "アーセナル",
       "awayTeam": "イプスウィッチ・タウン",
+      "homeCrest": "https://crests.football-data.org/57.png",
+      "awayCrest": "https://crests.football-data.org/349.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -453,12 +560,23 @@
       "clubJP": "イプスウィッチ・タウン",
       "players": [
         "前田 大然"
+      ],
+      "groups": [
+        {
+          "club": "イプスウィッチ・タウン",
+          "players": [
+            "前田 大然"
+          ]
+        }
       ]
     },
     {
+      "id": 564800,
       "competition": "Primera Division",
       "homeTeam": "レバンテ",
       "awayTeam": "バレンシアCF",
+      "homeCrest": "https://crests.football-data.org/88.png",
+      "awayCrest": "https://crests.football-data.org/95.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -466,12 +584,23 @@
       "clubJP": "バレンシアCF",
       "players": [
         "佐藤 龍之介"
+      ],
+      "groups": [
+        {
+          "club": "バレンシアCF",
+          "players": [
+            "佐藤 龍之介"
+          ]
+        }
       ]
     },
     {
+      "id": 560722,
       "competition": "Premier League",
       "homeTeam": "ボーンマス",
       "awayTeam": "アストン・ヴィラ",
+      "homeCrest": "https://crests.football-data.org/bournemouth.png",
+      "awayCrest": "https://crests.football-data.org/58.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -479,12 +608,23 @@
       "clubJP": "アストン・ヴィラ",
       "players": [
         "鈴木 彩艶"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        }
       ]
     },
     {
+      "id": 564799,
       "competition": "Primera Division",
       "homeTeam": "レアル・ソシエダード",
       "awayTeam": "オサスナ",
+      "homeCrest": "https://crests.football-data.org/92.png",
+      "awayCrest": "https://crests.football-data.org/79.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -492,12 +632,23 @@
       "clubJP": "レアル・ソシエダード",
       "players": [
         "久保 建英"
+      ],
+      "groups": [
+        {
+          "club": "レアル・ソシエダード",
+          "players": [
+            "久保 建英"
+          ]
+        }
       ]
     },
     {
+      "id": 559590,
       "competition": "Ligue 1",
       "homeTeam": "ASモナコ",
       "awayTeam": "ニース",
+      "homeCrest": "https://crests.football-data.org/548.png",
+      "awayCrest": "https://crests.football-data.org/522.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
@@ -505,43 +656,125 @@
       "clubJP": "ASモナコ",
       "players": [
         "南野 拓実"
+      ],
+      "groups": [
+        {
+          "club": "ASモナコ",
+          "players": [
+            "南野 拓実"
+          ]
+        }
       ]
     },
     {
-      "competition": "Premier League",
-      "homeTeam": "チェルシー",
-      "awayTeam": "ニューカッスル・ユナイテッド",
+      "id": 559586,
+      "competition": "Ligue 1",
+      "homeTeam": "Le Mans FC",
+      "awayTeam": "リヨン",
+      "homeCrest": "https://crests.football-data.org/535.png",
+      "awayCrest": "https://crests.football-data.org/523.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
       "utcDate": "2027-01-03T14:00:00.000Z",
-      "clubJP": "ボルシアMG",
+      "clubJP": "オリンピック・リヨン",
       "players": [
-        "板倉 滉",
-        "宇野 禅斗",
-        "橋岡 大樹",
-        "町野 修斗"
+        "中村 敬斗"
+      ],
+      "groups": [
+        {
+          "club": "オリンピック・リヨン",
+          "players": [
+            "中村 敬斗"
+          ]
+        }
       ]
     },
     {
-      "competition": "Premier League",
-      "homeTeam": "チェルシー",
-      "awayTeam": "ニューカッスル・ユナイテッド",
+      "id": 559591,
+      "competition": "Ligue 1",
+      "homeTeam": "パリFC",
+      "awayTeam": "ル・アーヴルAC",
+      "homeCrest": "https://crests.football-data.org/1045.png",
+      "awayCrest": "https://crests.football-data.org/533.png",
       "homeScore": null,
       "awayScore": null,
       "status": "TIMED",
-      "utcDate": "2027-01-03T14:00:00.000Z",
-      "clubJP": "バイエルン・ミュンヘン",
+      "utcDate": "2027-01-03T16:15:00.000Z",
+      "clubJP": "ル・アーヴルAC",
       "players": [
-        "伊藤 洋輝"
+        "瀬古 歩夢",
+        "水多 海斗",
+        "中村 草太"
+      ],
+      "groups": [
+        {
+          "club": "ル・アーヴルAC",
+          "players": [
+            "瀬古 歩夢",
+            "水多 海斗",
+            "中村 草太"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 559593,
+      "competition": "Ligue 1",
+      "homeTeam": "Lille OSC",
+      "awayTeam": "ストラスブール",
+      "homeCrest": "https://crests.football-data.org/521.png",
+      "awayCrest": "https://crests.football-data.org/576.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-03T16:15:00.000Z",
+      "clubJP": "リール",
+      "players": [
+        "上田 綺世"
+      ],
+      "groups": [
+        {
+          "club": "リール",
+          "players": [
+            "上田 綺世"
+          ]
+        }
       ]
     }
   ],
   "results": [
     {
+      "id": 560701,
+      "competition": "Premier League",
+      "homeTeam": "チェルシー",
+      "awayTeam": "アストン・ヴィラ",
+      "homeCrest": "https://crests.football-data.org/61.png",
+      "awayCrest": "https://crests.football-data.org/58.png",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FINISHED",
+      "utcDate": "2026-12-21T20:00:00.000Z",
+      "clubJP": "アストン・ヴィラ",
+      "players": [
+        "鈴木 彩艶"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 558795,
       "competition": "Eredivisie",
       "homeTeam": "PSVアイントホーフェン",
       "awayTeam": "PECズウォレ",
+      "homeCrest": "https://crests.football-data.org/674.png",
+      "awayCrest": "https://crests.football-data.org/684.png",
       "homeScore": 1,
       "awayScore": 0,
       "status": "FINISHED",
@@ -549,12 +782,53 @@
       "clubJP": "PSVアイントホーフェン",
       "players": [
         "佐野 航大"
+      ],
+      "groups": [
+        {
+          "club": "PSVアイントホーフェン",
+          "players": [
+            "佐野 航大"
+          ]
+        }
       ]
     },
     {
+      "id": 565893,
+      "competition": "Bundesliga",
+      "homeTeam": "FC Schalke 04",
+      "awayTeam": "ボルシアMG",
+      "homeCrest": "https://crests.football-data.org/6.png",
+      "awayCrest": "https://crests.football-data.org/18.png",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2026-12-20T18:30:00.000Z",
+      "clubJP": "ボルシアMG",
+      "players": [
+        "板倉 滉",
+        "宇野 禅斗",
+        "橋岡 大樹",
+        "町野 修斗"
+      ],
+      "groups": [
+        {
+          "club": "ボルシアMG",
+          "players": [
+            "板倉 滉",
+            "宇野 禅斗",
+            "橋岡 大樹",
+            "町野 修斗"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565900,
       "competition": "Bundesliga",
       "homeTeam": "ウニオン・ベルリン",
       "awayTeam": "ホッフェンハイム",
+      "homeCrest": "https://crests.football-data.org/28.png",
+      "awayCrest": "https://crests.football-data.org/2.png",
       "homeScore": 1,
       "awayScore": 5,
       "status": "FINISHED",
@@ -562,12 +836,23 @@
       "clubJP": "ホッフェンハイム",
       "players": [
         "町田 浩樹"
+      ],
+      "groups": [
+        {
+          "club": "ホッフェンハイム",
+          "players": [
+            "町田 浩樹"
+          ]
+        }
       ]
     },
     {
+      "id": 565897,
       "competition": "Bundesliga",
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfBシュトゥットガルト",
+      "homeCrest": "https://crests.football-data.org/17.png",
+      "awayCrest": "https://crests.football-data.org/10.png",
       "homeScore": 2,
       "awayScore": 1,
       "status": "FINISHED",
@@ -577,12 +862,25 @@
         "鈴木 唯人",
         "山本 理仁",
         "後藤 啓介"
+      ],
+      "groups": [
+        {
+          "club": "SCフライブルク",
+          "players": [
+            "鈴木 唯人",
+            "山本 理仁",
+            "後藤 啓介"
+          ]
+        }
       ]
     },
     {
+      "id": 558487,
       "competition": "Serie A",
       "homeTeam": "トリノ",
       "awayTeam": "カリアリ",
+      "homeCrest": "https://crests.football-data.org/586.png",
+      "awayCrest": "https://crests.football-data.org/104.png",
       "homeScore": 1,
       "awayScore": 0,
       "status": "FINISHED",
@@ -590,12 +888,23 @@
       "clubJP": "カリアリ",
       "players": [
         "菅原 由勢"
+      ],
+      "groups": [
+        {
+          "club": "カリアリ",
+          "players": [
+            "菅原 由勢"
+          ]
+        }
       ]
     },
     {
+      "id": 560697,
       "competition": "Premier League",
       "homeTeam": "サンダーランド",
       "awayTeam": "クリスタル・パレス",
+      "homeCrest": "https://crests.football-data.org/71.png",
+      "awayCrest": "https://crests.football-data.org/354.png",
       "homeScore": 2,
       "awayScore": 2,
       "status": "FINISHED",
@@ -604,38 +913,55 @@
       "players": [
         "冨安 健洋",
         "鎌田 大地"
+      ],
+      "groups": [
+        {
+          "club": "クリスタル・パレス",
+          "players": [
+            "冨安 健洋",
+            "鎌田 大地"
+          ]
+        }
       ]
     },
     {
+      "id": 560693,
       "competition": "Premier League",
       "homeTeam": "ブライトン",
       "awayTeam": "イプスウィッチ・タウン",
+      "homeCrest": "https://crests.football-data.org/397.png",
+      "awayCrest": "https://crests.football-data.org/349.png",
       "homeScore": 4,
       "awayScore": 0,
       "status": "FINISHED",
       "utcDate": "2026-12-20T14:00:00.000Z",
       "clubJP": "イプスウィッチ・タウン",
       "players": [
-        "前田 大然"
-      ]
-    },
-    {
-      "competition": "Premier League",
-      "homeTeam": "ブライトン",
-      "awayTeam": "イプスウィッチ・タウン",
-      "homeScore": 4,
-      "awayScore": 0,
-      "status": "FINISHED",
-      "utcDate": "2026-12-20T14:00:00.000Z",
-      "clubJP": "ブライトン",
-      "players": [
+        "前田 大然",
         "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "イプスウィッチ・タウン",
+          "players": [
+            "前田 大然"
+          ]
+        },
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
       ]
     },
     {
+      "id": 558797,
       "competition": "Eredivisie",
       "homeTeam": "フェイエノールト",
       "awayTeam": "FCトゥエンテ",
+      "homeCrest": "https://crests.football-data.org/675.png",
+      "awayCrest": "https://crests.football-data.org/666.png",
       "homeScore": 1,
       "awayScore": 4,
       "status": "FINISHED",
@@ -643,25 +969,23 @@
       "clubJP": "フェイエノールト",
       "players": [
         "渡辺 剛"
+      ],
+      "groups": [
+        {
+          "club": "フェイエノールト",
+          "players": [
+            "渡辺 剛"
+          ]
+        }
       ]
     },
     {
-      "competition": "Serie A",
-      "homeTeam": "フィオレンティーナ",
-      "awayTeam": "ボローニャ",
-      "homeScore": 1,
-      "awayScore": 3,
-      "status": "FINISHED",
-      "utcDate": "2026-12-20T11:30:00.000Z",
-      "clubJP": "ボルトン・ワンダラーズ",
-      "players": [
-        "伊藤 敦樹"
-      ]
-    },
-    {
+      "id": 564793,
       "competition": "Primera Division",
       "homeTeam": "バルセロナ",
       "awayTeam": "レアル・ソシエダード",
+      "homeCrest": "https://crests.football-data.org/81.png",
+      "awayCrest": "https://crests.football-data.org/92.png",
       "homeScore": 3,
       "awayScore": 0,
       "status": "FINISHED",
@@ -669,12 +993,23 @@
       "clubJP": "レアル・ソシエダード",
       "players": [
         "久保 建英"
+      ],
+      "groups": [
+        {
+          "club": "レアル・ソシエダード",
+          "players": [
+            "久保 建英"
+          ]
+        }
       ]
     },
     {
+      "id": 560700,
       "competition": "Premier League",
       "homeTeam": "リヴァプール",
       "awayTeam": "トッテナム・ホットスパー",
+      "homeCrest": "https://crests.football-data.org/64.png",
+      "awayCrest": "https://crests.football-data.org/73.png",
       "homeScore": 2,
       "awayScore": 1,
       "status": "FINISHED",
@@ -682,12 +1017,23 @@
       "clubJP": "リバプールFC",
       "players": [
         "遠藤 航"
+      ],
+      "groups": [
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        }
       ]
     },
     {
+      "id": 564791,
       "competition": "Primera Division",
       "homeTeam": "バレンシアCF",
       "awayTeam": "エスパニョール",
+      "homeCrest": "https://crests.football-data.org/95.png",
+      "awayCrest": "https://crests.football-data.org/80.png",
       "homeScore": 0,
       "awayScore": 2,
       "status": "FINISHED",
@@ -695,12 +1041,23 @@
       "clubJP": "バレンシアCF",
       "players": [
         "佐藤 龍之介"
+      ],
+      "groups": [
+        {
+          "club": "バレンシアCF",
+          "players": [
+            "佐藤 龍之介"
+          ]
+        }
       ]
     },
     {
+      "id": 560692,
       "competition": "Premier League",
       "homeTeam": "リーズ・ユナイテッド",
       "awayTeam": "フラム",
+      "homeCrest": "https://crests.football-data.org/341.png",
+      "awayCrest": "https://crests.football-data.org/63.png",
       "homeScore": 3,
       "awayScore": 0,
       "status": "FINISHED",
@@ -708,12 +1065,23 @@
       "clubJP": "リーズ・ユナイテッド",
       "players": [
         "田中 碧"
+      ],
+      "groups": [
+        {
+          "club": "リーズ・ユナイテッド",
+          "players": [
+            "田中 碧"
+          ]
+        }
       ]
     },
     {
+      "id": 560696,
       "competition": "Premier League",
       "homeTeam": "マンチェスター・シティ",
       "awayTeam": "ハル・シティ",
+      "homeCrest": "https://crests.football-data.org/65.png",
+      "awayCrest": "https://crests.football-data.org/322.png",
       "homeScore": 2,
       "awayScore": 1,
       "status": "FINISHED",
@@ -721,12 +1089,23 @@
       "clubJP": "ハル・シティ",
       "players": [
         "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
       ]
     },
     {
+      "id": 562017,
       "competition": "Championship",
       "homeTeam": "バーンリー",
       "awayTeam": "ストーク・シティ",
+      "homeCrest": "https://crests.football-data.org/328.png",
+      "awayCrest": "https://crests.football-data.org/70.png",
       "homeScore": 3,
       "awayScore": 3,
       "status": "FINISHED",
@@ -734,25 +1113,23 @@
       "clubJP": "バーンリー",
       "players": [
         "旗手 怜央"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        }
       ]
     },
     {
-      "competition": "Championship",
-      "homeTeam": "ノリッジ・シティ",
-      "awayTeam": "ウルヴァーハンプトン",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "FINISHED",
-      "utcDate": "2026-12-19T15:00:00.000Z",
-      "clubJP": "VfLヴォルフスブルク",
-      "players": [
-        "塩貝 健人"
-      ]
-    },
-    {
+      "id": 565896,
       "competition": "Bundesliga",
       "homeTeam": "バイエル・レヴァークーゼン",
       "awayTeam": "アイントラハト・フランクフルト",
+      "homeCrest": "https://crests.football-data.org/3.png",
+      "awayCrest": "https://crests.football-data.org/19.png",
       "homeScore": 4,
       "awayScore": 1,
       "status": "FINISHED",
@@ -761,12 +1138,24 @@
       "players": [
         "小杉 啓太",
         "堂安 律"
+      ],
+      "groups": [
+        {
+          "club": "アイントラハト・フランクフルト",
+          "players": [
+            "小杉 啓太",
+            "堂安 律"
+          ]
+        }
       ]
     },
     {
+      "id": 565899,
       "competition": "Bundesliga",
       "homeTeam": "マインツ05",
       "awayTeam": "FCケルン",
+      "homeCrest": "https://crests.football-data.org/15.png",
+      "awayCrest": "https://crests.football-data.org/1.png",
       "homeScore": 2,
       "awayScore": 2,
       "status": "FINISHED",
@@ -775,12 +1164,72 @@
       "players": [
         "佐野 海舟",
         "川崎 颯太"
+      ],
+      "groups": [
+        {
+          "club": "マインツ05",
+          "players": [
+            "佐野 海舟",
+            "川崎 颯太"
+          ]
+        }
       ]
     },
     {
+      "id": 562024,
+      "competition": "Championship",
+      "homeTeam": "ワトフォード",
+      "awayTeam": "Bolton Wanderers FC",
+      "homeCrest": "https://crests.football-data.org/346.png",
+      "awayCrest": "https://crests.football-data.org/60.png",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FINISHED",
+      "utcDate": "2026-12-19T12:30:00.000Z",
+      "clubJP": "ボルトン・ワンダラーズ",
+      "players": [
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565894,
+      "competition": "Bundesliga",
+      "homeTeam": "バイエルン・ミュンヘン",
+      "awayTeam": "ヴェルダー・ブレーメン",
+      "homeCrest": "https://crests.football-data.org/5.png",
+      "awayCrest": "https://crests.football-data.org/12.png",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-12-18T19:30:00.000Z",
+      "clubJP": "バイエルン・ミュンヘン",
+      "players": [
+        "伊藤 洋輝"
+      ],
+      "groups": [
+        {
+          "club": "バイエルン・ミュンヘン",
+          "players": [
+            "伊藤 洋輝"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560684,
       "competition": "Premier League",
       "homeTeam": "ハル・シティ",
       "awayTeam": "トッテナム・ホットスパー",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/73.png",
       "homeScore": 2,
       "awayScore": 0,
       "status": "FINISHED",
@@ -788,8 +1237,42 @@
       "clubJP": "ハル・シティ",
       "players": [
         "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
       ]
     }
   ],
+  "crests": {
+    "アストン・ヴィラ": "https://crests.football-data.org/58.png",
+    "カリアリ": "https://crests.football-data.org/104.png",
+    "ボルシアMG": "https://crests.football-data.org/18.png",
+    "フェイエノールト": "https://crests.football-data.org/675.png",
+    "ル・アーヴルAC": "https://crests.football-data.org/533.png",
+    "バイエルン・ミュンヘン": "https://crests.football-data.org/5.png",
+    "クリスタル・パレス": "https://crests.football-data.org/354.png",
+    "ホッフェンハイム": "https://crests.football-data.org/2.png",
+    "アイントラハト・フランクフルト": "https://crests.football-data.org/19.png",
+    "リバプールFC": "https://crests.football-data.org/64.png",
+    "リーズ・ユナイテッド": "https://crests.football-data.org/341.png",
+    "レアル・ソシエダード": "https://crests.football-data.org/92.png",
+    "オリンピック・リヨン": "https://crests.football-data.org/523.png",
+    "SCフライブルク": "https://crests.football-data.org/17.png",
+    "マインツ05": "https://crests.football-data.org/15.png",
+    "バレンシアCF": "https://crests.football-data.org/95.png",
+    "ハル・シティ": "https://crests.football-data.org/322.png",
+    "バーンリー": "https://crests.football-data.org/328.png",
+    "ボルトン・ワンダラーズ": "https://crests.football-data.org/60.png",
+    "イプスウィッチ・タウン": "https://crests.football-data.org/349.png",
+    "リール": "https://crests.football-data.org/521.png",
+    "ブライトン": "https://crests.football-data.org/397.png",
+    "ASモナコ": "https://crests.football-data.org/548.png",
+    "PSVアイントホーフェン": "https://crests.football-data.org/674.png"
+  },
   "unsupportedNote": "ベルギー1部リーグ・デンマークスーペルリーガ・スコティッシュプレミアシップ所属選手の試合は、現在のデータソースでは対応していません。"
 }
