@@ -7,6 +7,16 @@
 <meta name="description" content="海外組の日本人選手に関する試合結果・移籍ニュースと、サムライウォッチの記事をまとめてチェックできるアプリ" />
 <link rel="manifest" href="manifest.json" />
 <meta name="theme-color" content="#0c0c0f" />
+<script>
+  // Apply saved theme / font size before first paint (avoids a flash).
+  try {
+    var s = JSON.parse(localStorage.getItem("sw_settings_v1") || "{}");
+    var t = s.theme || "dark";
+    if (t === "auto") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+    document.documentElement.dataset.fs = s.fontSize || "m";
+  } catch (e) {}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Oswald:wght@500;700&display=swap');
 
@@ -1247,6 +1257,206 @@
     .card { transition: border-color 0.15s ease; }
     .filter-chip { transition: background 0.12s ease, color 0.12s ease; }
   }
+
+  /* ==== v2: light theme ==== */
+  html[data-theme="light"] {
+    --bg: #f4f3ef;
+    --bg-header: rgba(244,243,239,0.95);
+    --card: #ffffff;
+    --border: #e0ded8;
+    --border-hover: #c9c6bf;
+    --text: #1b1b1f;
+    --text-muted: #55555d;
+    --text-faint: #74747c;
+    --text-fainter: #8b8d93;
+  }
+  html[data-theme="light"] .live-banner,
+  html[data-theme="light"] .hot-players-card { background: #fbf4f5; }
+  html[data-theme="light"] .promo-card { background: linear-gradient(135deg, #fbecef 0%, #fbf4f5 100%); }
+  html[data-theme="light"] .card:hover h3 { color: var(--text); }
+  html[data-theme="light"] .digest-item + .digest-item { border-top-color: rgba(0,0,0,0.08); }
+  html[data-theme="light"] .modal-overlay { background: rgba(0,0,0,0.4); }
+  html[data-theme="light"] .digest-card { background: linear-gradient(135deg, rgba(200,30,58,0.10) 0%, #ffffff 65%); }
+  html[data-theme="light"] .empty { color: var(--text-faint); }
+
+  /* ==== v2: font size (zoom works in iOS Safari) ==== */
+  html[data-fs="s"] main, html[data-fs="s"] #modalRoot, html[data-fs="s"] #infoRoot, html[data-fs="s"] #searchRoot { zoom: 0.92; }
+  html[data-fs="l"] main, html[data-fs="l"] #modalRoot, html[data-fs="l"] #infoRoot, html[data-fs="l"] #searchRoot { zoom: 1.12; }
+
+  /* ==== v2: menu ==== */
+  .menu-group-label {
+    font-family: 'Oswald', 'Noto Sans JP', sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--text-faint);
+    margin: 18px 0 8px;
+  }
+  .menu-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    text-align: left;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+    color: var(--text);
+    font-family: inherit;
+    cursor: pointer;
+    min-width: 0;
+  }
+  .menu-item:active { border-color: var(--border-hover); }
+  .menu-item-en { font-family: 'Oswald', 'Noto Sans JP', sans-serif; font-size: 13px; letter-spacing: 1px; }
+  .menu-item-ja { font-size: 11px; color: var(--text-muted); }
+
+  .page-sub { font-size: 12px; color: var(--text-muted); line-height: 1.7; margin: 0 0 12px; }
+  .page-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; -webkit-overflow-scrolling: touch; }
+  .page-chips::-webkit-scrollbar { display: none; }
+  .page-input {
+    width: 100%;
+    font-size: 16px;
+    font-family: inherit;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .mini-list-item {
+    display: block;
+    text-decoration: none;
+    color: var(--text);
+    padding: 10px 0;
+    border-top: 1px solid var(--border);
+  }
+  .mini-list-item:first-child { border-top: none; }
+  .mini-meta { font-size: 11px; color: var(--text-faint); margin-bottom: 3px; }
+  .mini-title { font-size: 13.5px; line-height: 1.5; font-weight: 500; }
+  .month-heading { font-size: 12px; font-weight: 700; color: var(--text-muted); margin: 14px 0 2px; }
+
+  /* MY FEED block on 速報 tab */
+  .myfeed-block {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--card);
+    padding: 12px 14px 6px;
+    margin-bottom: 18px;
+  }
+  .myfeed-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .myfeed-label { font-family: 'Oswald', 'Noto Sans JP', sans-serif; letter-spacing: 1.5px; font-size: 12px; color: var(--gold); }
+  .text-btn { background: none; border: none; color: var(--text-muted); font-family: inherit; font-size: 12px; cursor: pointer; padding: 4px 0; }
+
+  /* ranking */
+  .rank-row {
+    display: grid;
+    grid-template-columns: 26px 1fr auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    background: none;
+    border: none;
+    border-top: 1px solid var(--border);
+    padding: 10px 0;
+    color: var(--text);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .rank-row:first-child { border-top: none; }
+  .rank-num { font-family: 'Oswald', sans-serif; font-size: 17px; color: var(--text-faint); text-align: center; }
+  .rank-row:nth-child(-n+3) .rank-num { color: var(--gold); }
+  .rank-name { font-size: 14px; font-weight: 600; }
+  .rank-club { font-size: 11px; color: var(--text-faint); }
+  .rank-bar { height: 4px; border-radius: 2px; background: var(--red); margin-top: 5px; opacity: 0.8; }
+  .rank-count { font-family: 'Oswald', sans-serif; font-size: 15px; }
+
+  /* sources */
+  .src-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--border); font-size: 13px; }
+  .src-row:first-child { border-top: none; }
+  .tier-badge { font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .tier-a { background: rgba(200,30,58,0.15); color: var(--red); }
+  .tier-b { background: rgba(154,154,162,0.15); color: var(--text-muted); }
+
+  /* changelog */
+  .log-row { padding: 10px 0; border-top: 1px solid var(--border); }
+  .log-row:first-child { border-top: none; }
+  .log-type { font-size: 10.5px; font-weight: 700; padding: 1px 7px; border-radius: 999px; margin-right: 6px; }
+  .log-訂正 { background: rgba(200,30,58,0.15); color: var(--red); }
+  .log-追加 { background: rgba(111,169,138,0.18); color: var(--green); }
+  .log-機能 { background: rgba(124,156,191,0.18); color: var(--blue); }
+  .log-text { font-size: 13px; line-height: 1.6; margin-top: 4px; }
+
+  /* standings */
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .standings { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .standings th { font-size: 10.5px; color: var(--text-faint); font-weight: 600; padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--border); }
+  .standings td { padding: 7px 4px; text-align: center; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .standings td.team { text-align: left; white-space: normal; }
+  .standings td.pts { font-weight: 700; }
+  .standings tr.has-jp td { background: rgba(200,30,58,0.08); }
+  .team-cell { display: flex; align-items: center; gap: 6px; }
+  .team-cell img { width: 18px; height: 18px; object-fit: contain; flex-shrink: 0; }
+  .jp-names { display: block; font-size: 10.5px; color: var(--red); margin-top: 2px; }
+
+  /* settings */
+  .setting-block { margin-bottom: 18px; }
+  .setting-label { font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+  .seg { display: flex; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .seg button { flex: 1; padding: 9px 4px; background: transparent; border: none; color: var(--text-muted); font-family: inherit; font-size: 13px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--border); }
+  .seg button.active { background: var(--red); color: #fff; font-weight: 700; }
+
+  /* calendar buttons */
+  .cal-row { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+  .cal-btn {
+    font-size: 11.5px;
+    font-family: inherit;
+    color: var(--text-muted);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 10px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  /* X follow */
+  .follow-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: var(--text);
+    color: var(--bg);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .goal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: rgba(200,30,58,0.92);
+    color: #fff;
+    animation: goal-in 0.25s ease-out;
+  }
+  .goal-text { font-family: 'Oswald', sans-serif; font-size: 64px; letter-spacing: 4px; animation: goal-pop 0.6s ease-out; }
+  .goal-sub { font-size: 13px; margin-top: 8px; opacity: 0.9; }
+  @keyframes goal-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes goal-pop { 0% { transform: scale(0.4); } 70% { transform: scale(1.15); } 100% { transform: scale(1); } }
 </style>
 </head>
 <body>
@@ -1264,11 +1474,11 @@
       <button class="icon-btn" id="savedBtn" aria-label="保存した記事">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
       </button>
-      <button class="icon-btn" id="glossaryBtn" aria-label="用語集">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
-      </button>
       <button class="icon-btn" id="searchBtn" aria-label="検索">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <button class="icon-btn" id="menuBtn" aria-label="メニュー">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </div>
@@ -1415,6 +1625,8 @@ const state = {
   fixtureView: "schedule", // "schedule" | "results"
   fixtureExpanded: false,
   playerLeagueFilter: "all",
+  archive: null,
+  standings: null,
 };
 
 const FAVORITES_STORAGE_KEY = "sw_favorite_players";
@@ -1803,7 +2015,10 @@ function renderMatchCard(m) {
         ${scoreLine}
         <span class="match-team">${m.awayTeam}${renderTeamCrest(m.awayCrest)}</span>
       </div>
-      <div class="match-players">🇯🇵 ${m.players.join("・")}(${m.clubJP})</div>
+      ${(m.groups && m.groups.length ? m.groups : [{ club: m.clubJP, players: m.players || [] }])
+        .map((g) => `<div class="match-players">🇯🇵 ${g.players.join("・")}(${g.club})</div>`)
+        .join("")}
+      ${!isFinished && m.utcDate ? renderCalendarButtons(matchToEvent(m)) : ""}
     </div>
   `;
 }
@@ -1811,7 +2026,7 @@ function renderMatchCard(m) {
 function matchesFixtureQuery(m, query) {
   const q = query.trim().toLowerCase();
   if (!q) return true;
-  const haystack = [m.homeTeam, m.awayTeam, m.competition, m.clubJP, ...(m.players || [])]
+  const haystack = [m.homeTeam, m.awayTeam, m.competition, m.clubJP, ...(m.players || []), ...((m.groups || []).flatMap((g) => [g.club, ...g.players]))]
     .join(" ")
     .toLowerCase();
   return haystack.includes(q);
@@ -1834,6 +2049,7 @@ function renderNationalTeamCard(m) {
       </div>
       ${m.kickoff ? `<p class="nt-kickoff">キックオフ ${m.kickoff}(日本時間)</p>` : `<p class="nt-kickoff">時間未定</p>`}
       ${m.broadcast ? `<p class="nt-broadcast">📺 ${m.broadcast}</p>` : ""}
+      ${renderCalendarButtons(nationalMatchToEvent(m))}
     </div>
   `;
 }
@@ -1854,13 +2070,26 @@ function renderNationalTeamSection() {
   `;
 }
 
+// Old fixtures.json lists a match once per tracked club; merge those.
+function dedupeMatches(list) {
+  const map = new Map();
+  for (const m of list || []) {
+    const key = m.id != null ? "id:" + m.id : "k:" + m.homeTeam + "|" + m.awayTeam + "|" + m.utcDate;
+    const groups = m.groups && m.groups.length ? m.groups : [{ club: m.clubJP, players: m.players || [] }];
+    const prev = map.get(key);
+    if (!prev) { map.set(key, { ...m, groups: groups.map((g) => ({ ...g })) }); continue; }
+    for (const g of groups) if (!prev.groups.some((x) => x.club === g.club)) prev.groups.push({ ...g });
+  }
+  return [...map.values()];
+}
+
 function renderFixturesTab() {
   const feed = state.fixtures;
   if (!feed) return `<div class="empty">読み込み中...</div>`;
 
   const query = state.fixtureSearchQuery;
   const view = state.fixtureView;
-  const allMatches = (view === "schedule" ? feed.schedule : feed.results).filter((m) =>
+  const allMatches = dedupeMatches(view === "schedule" ? feed.schedule : feed.results).filter((m) =>
     matchesFixtureQuery(m, query)
   );
   const visibleMatches = state.fixtureExpanded ? allMatches : allMatches.slice(0, FIXTURE_PAGE_SIZE);
@@ -2859,7 +3088,10 @@ function renderContent() {
   }
 
   if (tab === "scores") {
-    content.innerHTML = `<div class="timeline">${items.map((item) => renderTimelineCard(item, ACCENTS.scores)).join("")}</div>`;
+    const myFeedHtml = state.scoreFilter === "all" ? renderMyFeedHomeBlock() : "";
+    content.innerHTML = `${myFeedHtml}<div class="timeline">${items.map((item) => renderTimelineCard(item, ACCENTS.scores)).join("")}</div>`;
+    const myFeedBtn = content.querySelector("[data-open-myfeed]");
+    if (myFeedBtn) myFeedBtn.addEventListener("click", openMyFeed);
   } else {
     content.innerHTML = items.map((item) => renderTransferCard(item, ACCENTS.transfers)).join("");
   }
@@ -2984,6 +3216,637 @@ function markTabAsSeen(tabKey) {
   if (newest) setLastSeen(tabKey, newest);
 }
 
+
+/* =====================================================================
+   v2 additions: MENU, settings (theme / font size / MY FEED on home),
+   MY FEED, RANKING, ARCHIVE, SOURCES, CHANGELOG, TABLE (standings),
+   calendar export (.ics / Google Calendar), X follow.
+   ===================================================================== */
+
+function escapeHtml(str) {
+  return String(str ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+/* ---- settings ---- */
+const SETTINGS_KEY = "sw_settings_v1";
+const DEFAULT_SETTINGS = { theme: "dark", fontSize: "m", showMyFeed: true };
+let settings = { ...DEFAULT_SETTINGS };
+
+function loadSettings() {
+  try {
+    const raw = localStorage.getItem(SETTINGS_KEY);
+    if (raw) settings = { ...DEFAULT_SETTINGS, ...JSON.parse(raw) };
+  } catch { /* private mode etc. */ }
+}
+
+function saveSettings() {
+  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); } catch { /* ignore */ }
+}
+
+function resolvedTheme() {
+  if (settings.theme === "auto") {
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  }
+  return settings.theme;
+}
+
+function applySettings() {
+  const theme = resolvedTheme();
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.dataset.fs = settings.fontSize;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", theme === "light" ? "#f4f3ef" : "#0c0c0f");
+}
+
+if (window.matchMedia) {
+  const mq = window.matchMedia("(prefers-color-scheme: light)");
+  const onChange = () => { if (settings.theme === "auto") applySettings(); };
+  if (mq.addEventListener) mq.addEventListener("change", onChange);
+  else if (mq.addListener) mq.addListener(onChange);
+}
+
+/* ---- generic page sheet (reuses the info overlay) ---- */
+function openPage(eyebrow, title, bodyHtml, accent, onMount) {
+  const root = document.getElementById("infoRoot");
+  root.innerHTML = `
+    <div class="modal-overlay" id="pageOverlay">
+      <div class="modal-sheet" style="position:relative;">
+        <button class="modal-close" id="pageCloseBtn" aria-label="閉じる">✕</button>
+        <p class="section-eyebrow" style="--accent:${accent || ACCENTS.scores}; margin-bottom:2px;">${eyebrow}</p>
+        <h2 class="section-title" style="margin-bottom:8px;">${title}</h2>
+        <div id="pageBody">${bodyHtml}</div>
+      </div>
+    </div>
+  `;
+  document.getElementById("pageOverlay").addEventListener("click", (e) => {
+    if (e.target.id === "pageOverlay") closeInfoOverlay();
+  });
+  document.getElementById("pageCloseBtn").addEventListener("click", closeInfoOverlay);
+  if (onMount) onMount(document.getElementById("pageBody"));
+}
+
+/* ---- MENU ---- */
+const MENU_GROUPS = [
+  {
+    label: "MAIN",
+    items: [
+      { id: "myfeed", en: "MY FEED", ja: "推し選手の新着" },
+      { id: "table", en: "TABLE", ja: "順位表" },
+      { id: "ranking", en: "RANKING", ja: "話題の選手" },
+      { id: "archive", en: "ARCHIVE", ja: "過去記事(月別)" },
+    ],
+  },
+  {
+    label: "DATA",
+    items: [
+      { id: "sources", en: "SOURCES", ja: "情報源・媒体" },
+      { id: "changelog", en: "CHANGELOG", ja: "更新履歴・訂正" },
+      { id: "saved", en: "SAVED", ja: "保存した記事" },
+      { id: "glossary", en: "GLOSSARY", ja: "サッカー用語集" },
+    ],
+  },
+  {
+    label: "OTHER",
+    items: [
+      { id: "settings", en: "SETTINGS", ja: "表示設定" },
+      { id: "howto", en: "HOW TO", ja: "使い方" },
+      { id: "about", en: "ABOUT", ja: "運営者情報" },
+      { id: "contact", en: "CONTACT", ja: "お問い合わせ・指摘" },
+    ],
+  },
+];
+
+const MENU_ACTIONS = {
+  myfeed: () => openMyFeed(),
+  table: () => openStandings(),
+  ranking: () => openRanking(),
+  archive: () => openArchive(),
+  sources: () => openSources(),
+  changelog: () => openChangelog(),
+  saved: () => openSavedArticles(),
+  glossary: () => openGlossary(),
+  settings: () => openSettings(),
+  howto: () => openHowToUse(),
+  about: () => openAbout(),
+  contact: () => openContact(),
+};
+
+function openMenu() {
+  const html = MENU_GROUPS.map((g) => `
+    <p class="menu-group-label">${g.label}</p>
+    <div class="menu-list">
+      ${g.items.map((it) => `
+        <button class="menu-item" data-menu-id="${it.id}">
+          <span class="menu-item-en">${it.en}</span>
+          <span class="menu-item-ja">${it.ja}</span>
+        </button>`).join("")}
+    </div>
+  `).join("") + renderFollowButton();
+  openPage("MENU", "メニュー", html, ACCENTS.scores, (body) => {
+    body.querySelectorAll("[data-menu-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const action = MENU_ACTIONS[btn.dataset.menuId];
+        closeInfoOverlay();
+        if (action) action();
+      });
+    });
+    wireFollowButton(body);
+  });
+}
+
+/* ---- X follow ---- */
+function xUser() {
+  return (state.config && state.config.xUser) || "coin0115";
+}
+
+function renderFollowButton() {
+  return `<button class="follow-btn" data-follow-x>𝕏 @${escapeHtml(xUser())} をフォロー</button>`;
+}
+
+function wireFollowButton(scope) {
+  scope.querySelectorAll("[data-follow-x]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      // Open synchronously inside the tap handler so iOS doesn't block it.
+      window.open(`https://x.com/intent/follow?screen_name=${encodeURIComponent(xUser())}`, "_blank", "noopener");
+      showGoalOverlay();
+    });
+  });
+}
+
+function showGoalOverlay() {
+  const el = document.createElement("div");
+  el.className = "goal-overlay";
+  el.innerHTML = `<div class="goal-text">GOAL!!</div><div class="goal-sub">フォローありがとうございます(タップで閉じる)</div>`;
+  const close = () => el.remove();
+  el.addEventListener("click", close);
+  document.body.appendChild(el);
+  setTimeout(close, 2600);
+}
+
+/* ---- settings page ---- */
+function segButtons(key, options) {
+  return `<div class="seg">${options.map(([v, label]) =>
+    `<button data-set-key="${key}" data-set-val="${v}" class="${String(settings[key]) === String(v) ? "active" : ""}">${label}</button>`
+  ).join("")}</div>`;
+}
+
+function renderSettingsBody() {
+  return `
+    <div class="setting-block">
+      <p class="setting-label">テーマ</p>
+      ${segButtons("theme", [["dark", "ダーク"], ["light", "ライト"], ["auto", "端末に合わせる"]])}
+    </div>
+    <div class="setting-block">
+      <p class="setting-label">文字サイズ</p>
+      ${segButtons("fontSize", [["s", "小"], ["m", "標準"], ["l", "大"]])}
+    </div>
+    <div class="setting-block">
+      <p class="setting-label">速報タブの上に「MY FEED(推し選手の新着)」を表示</p>
+      ${segButtons("showMyFeed", [["true", "表示する"], ["false", "表示しない"]])}
+    </div>
+    <p class="page-sub">設定はこの端末(ブラウザ)にだけ保存されます。</p>
+  `;
+}
+
+function openSettings() {
+  openPage("SETTINGS", "表示設定", renderSettingsBody(), ACCENTS.articles, (body) => {
+    body.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-set-key]");
+      if (!btn) return;
+      const key = btn.dataset.setKey;
+      let val = btn.dataset.setVal;
+      if (key === "showMyFeed") val = val === "true";
+      settings[key] = val;
+      saveSettings();
+      applySettings();
+      body.innerHTML = renderSettingsBody();
+      renderContent();
+    });
+  });
+}
+
+/* ---- shared news helpers ---- */
+function allNewsItems() {
+  const tag = (items, kind) => (items || []).map((i) => ({ ...i, kind: i.kind || kind }));
+  const pool = [
+    ...tag(state.scores && state.scores.items, "scores"),
+    ...tag(state.transfers && state.transfers.items, "transfers"),
+    ...tag(state.archive && state.archive.items, "scores"),
+  ];
+  const seen = new Set();
+  const out = [];
+  for (const item of pool) {
+    if (!item.link || seen.has(item.link)) continue;
+    seen.add(item.link);
+    out.push(item);
+  }
+  out.sort((a, b) => (new Date(b.pubDate).getTime() || 0) - (new Date(a.pubDate).getTime() || 0));
+  return out;
+}
+
+const KIND_LABEL = { scores: "速報", transfers: "移籍" };
+
+function renderMiniItem(item) {
+  const kind = KIND_LABEL[item.kind] || "";
+  return `
+    <a class="mini-list-item" href="${escapeHtml(item.link)}" target="_blank" rel="noopener noreferrer">
+      <div class="mini-meta">${kind ? kind + " ・ " : ""}${escapeHtml(item.source || "")} ・ ${timeAgo(item.pubDate)}</div>
+      <div class="mini-title">${escapeHtml(item.title)}</div>
+    </a>`;
+}
+
+let archiveLoading = null;
+function ensureArchiveLoaded() {
+  if (state.archive) return Promise.resolve(state.archive);
+  if (!archiveLoading) {
+    archiveLoading = loadJSON("./data/archive.json")
+      .then((data) => { state.archive = data && Array.isArray(data.items) ? data : { items: [] }; return state.archive; })
+      .catch(() => { state.archive = { items: [] }; return state.archive; });
+  }
+  return archiveLoading;
+}
+
+/* ---- MY FEED ---- */
+function favoriteNewsItems() {
+  if (state.favorites.size === 0) return [];
+  return allNewsItems().filter((item) => itemMentionsFavorite(item));
+}
+
+function renderMyFeedHomeBlock() {
+  if (!settings.showMyFeed || state.favorites.size === 0) return "";
+  const items = favoriteNewsItems().slice(0, 3);
+  return `
+    <div class="myfeed-block">
+      <div class="myfeed-head">
+        <span class="myfeed-label">★ MY FEED</span>
+        <button class="text-btn" data-open-myfeed>すべて見る ›</button>
+      </div>
+      ${items.length ? items.map(renderMiniItem).join("") : `<p class="page-sub" style="margin:6px 0 10px;">推し選手の新しいニュースはまだありません。</p>`}
+    </div>`;
+}
+
+function upcomingFavoriteMatches() {
+  const list = dedupeMatches((state.fixtures && state.fixtures.schedule) || []);
+  return list.filter((m) => (m.groups || []).some((g) => (g.players || []).some((p) => state.favorites.has(p))));
+}
+
+function openMyFeed() {
+  const render = () => {
+    if (state.favorites.size === 0) {
+      return `<div class="empty" style="padding:32px 12px;">まだお気に入り選手が登録されていません。「海外組」タブで選手の☆をタップして登録してください。</div>`;
+    }
+    const names = [...state.favorites].join("・");
+    const items = favoriteNewsItems().slice(0, 50);
+    const matches = upcomingFavoriteMatches();
+    return `
+      <p class="page-sub">★ ${escapeHtml(names)}</p>
+      ${matches.length ? `<button class="cal-btn" data-cal-favs style="margin-bottom:12px;">📅 推し選手の今後の試合(${matches.length}件)をカレンダーに追加</button>` : ""}
+      ${items.length ? items.map(renderMiniItem).join("") : `<div class="empty" style="padding:32px 12px;">推し選手のニュースはまだありません。</div>`}
+    `;
+  };
+  openPage("MY FEED", "推し選手の新着", render(), ACCENTS.transfers, (body) => {
+    ensureArchiveLoaded().then(() => {
+      if (!document.getElementById("pageBody")) return;
+      body.innerHTML = render();
+    });
+    body.addEventListener("click", (e) => {
+      if (e.target.closest("[data-cal-favs]")) {
+        downloadIcs(upcomingFavoriteMatches().map(matchToEvent), "samurai-watch-favorites.ics");
+      }
+    });
+  });
+}
+
+/* ---- RANKING ---- */
+function computeRanking(days) {
+  if (!state.players) return [];
+  const positions = getOverseasPositions(state.players);
+  const players = positions.flatMap((g) => g.players);
+  const since = Date.now() - days * 24 * 60 * 60 * 1000;
+  const pool = allNewsItems().filter((i) => {
+    const t = new Date(i.pubDate).getTime();
+    return !isNaN(t) && t >= since;
+  });
+  const titles = pool.map((i) => (i.title || "").replace(/\s+/g, ""));
+  return players
+    .map((p) => {
+      const key = p.name.replace(/\s+/g, "");
+      return { ...p, count: titles.filter((t) => t.includes(key)).length };
+    })
+    .filter((p) => p.count > 0)
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ja"))
+    .slice(0, 20);
+}
+
+let rankingDays = 7;
+function openRanking() {
+  const render = () => {
+    const ranked = computeRanking(rankingDays);
+    const max = ranked.length ? ranked[0].count : 1;
+    return `
+      <p class="page-sub">見出しに名前が登場した記事の数で集計しています(速報・移籍・アーカイブ)。</p>
+      <div class="page-chips">
+        ${[[7, "7日間"], [30, "30日間"], [90, "90日間"]].map(([d, l]) =>
+          `<button class="filter-chip ${d === rankingDays ? "active" : ""}" data-rank-days="${d}" style="--accent:${ACCENTS.scores}">${l}</button>`).join("")}
+      </div>
+      ${ranked.length ? `<div>${ranked.map((p, i) => `
+        <button class="rank-row" data-rank-player="${escapeHtml(p.name)}">
+          <span class="rank-num">${i + 1}</span>
+          <span>
+            <span class="rank-name">${escapeHtml(p.name)}</span>
+            <span class="rank-club"> ${escapeHtml(p.club || "")}</span>
+            <div class="rank-bar" style="width:${Math.max(6, Math.round((p.count / max) * 100))}%"></div>
+          </span>
+          <span class="rank-count">${p.count}<span style="font-size:10px;color:var(--text-faint);"> 件</span></span>
+        </button>`).join("")}</div>`
+        : `<div class="empty" style="padding:32px 12px;">この期間の記事がまだありません。</div>`}
+    `;
+  };
+  openPage("RANKING", "話題の選手ランキング", render(), ACCENTS.scores, (body) => {
+    ensureArchiveLoaded().then(() => { if (document.getElementById("pageBody")) body.innerHTML = render(); });
+    body.addEventListener("click", (e) => {
+      const chip = e.target.closest("[data-rank-days]");
+      if (chip) {
+        rankingDays = Number(chip.dataset.rankDays);
+        body.innerHTML = render();
+        return;
+      }
+      const row = e.target.closest("[data-rank-player]");
+      if (row) {
+        closeInfoOverlay();
+        openPlayerModal(row.dataset.rankPlayer);
+      }
+    });
+  });
+}
+
+/* ---- ARCHIVE ---- */
+let archiveMonth = null;
+let archiveQuery = "";
+let archiveLimit = 60;
+
+function monthKey(dateStr) {
+  const d = new Date(dateStr);
+  if (isNaN(d.getTime())) return null;
+  const jst = new Date(d.getTime() + 9 * 60 * 60 * 1000);
+  return `${jst.getUTCFullYear()}-${String(jst.getUTCMonth() + 1).padStart(2, "0")}`;
+}
+
+function monthLabel(key) {
+  const [y, m] = key.split("-");
+  return `${y}年${Number(m)}月`;
+}
+
+function renderArchiveBody() {
+  const items = allNewsItems();
+  const months = [...new Set(items.map((i) => monthKey(i.pubDate)).filter(Boolean))];
+  if (!archiveMonth || !months.includes(archiveMonth)) archiveMonth = months[0] || null;
+  const q = archiveQuery.trim().toLowerCase();
+  const filtered = items.filter((i) => {
+    if (q) return ((i.title || "") + " " + (i.source || "")).toLowerCase().includes(q);
+    return monthKey(i.pubDate) === archiveMonth;
+  });
+  const shown = filtered.slice(0, archiveLimit);
+  return `
+    <p class="page-sub">速報・移籍の過去記事を月ごとに残しています(${items.length}件)。キーワード検索は全期間が対象です。</p>
+    ${q ? "" : `<div class="page-chips">${months.map((m) =>
+      `<button class="filter-chip ${m === archiveMonth ? "active" : ""}" data-archive-month="${m}" style="--accent:${ACCENTS.articles}">${monthLabel(m)}</button>`).join("")}</div>`}
+    <div>${shown.length ? shown.map(renderMiniItem).join("") : `<div class="empty" style="padding:32px 12px;">該当する記事がありません。</div>`}</div>
+    ${filtered.length > shown.length ? `<button class="show-more-btn" data-archive-more>もっと見る(残り${filtered.length - shown.length}件)</button>` : ""}
+  `;
+}
+
+function openArchive() {
+  archiveLimit = 60;
+  const shell = `
+    <input class="page-input" id="archiveSearch" type="search" placeholder="選手名・クラブ名・媒体名で検索" value="${escapeHtml(archiveQuery)}" />
+    <div id="archiveList">${renderArchiveBody()}</div>`;
+  openPage("ARCHIVE", "過去記事アーカイブ", shell, ACCENTS.articles, (body) => {
+    const list = body.querySelector("#archiveList");
+    const rerender = () => { list.innerHTML = renderArchiveBody(); };
+    ensureArchiveLoaded().then(() => { if (document.getElementById("archiveList")) rerender(); });
+    body.querySelector("#archiveSearch").addEventListener("input", (e) => {
+      archiveQuery = e.target.value;
+      archiveLimit = 60;
+      rerender();
+    });
+    list.addEventListener("click", (e) => {
+      const chip = e.target.closest("[data-archive-month]");
+      if (chip) { archiveMonth = chip.dataset.archiveMonth; archiveLimit = 60; rerender(); return; }
+      if (e.target.closest("[data-archive-more]")) { archiveLimit += 60; rerender(); }
+    });
+  });
+}
+
+/* ---- SOURCES ---- */
+const PRIORITY_SOURCES = [
+  { name: "サッカーキング", desc: "国内外サッカーの総合ニュース" },
+  { name: "ゲキサカ", desc: "講談社のサッカー専門ニュース" },
+  { name: "GOAL(Goal.com)", desc: "世界最大級のサッカー専門メディア" },
+  { name: "Football ZONE(フットボールゾーン)", desc: "海外組・日本代表に強いWebメディア" },
+  { name: "サッカーダイジェスト", desc: "日本スポーツ企画出版社のサッカー専門誌" },
+  { name: "フットボールチャンネル", desc: "戦術・データ分析に強いWebメディア" },
+];
+
+function openSources() {
+  const items = allNewsItems();
+  const counts = new Map();
+  for (const i of items) {
+    const s = (i.source || "").trim();
+    if (!s) continue;
+    counts.set(s, (counts.get(s) || 0) + 1);
+  }
+  const ranked = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 30);
+  const body = `
+    <p class="page-sub">ニュースは Google ニュースから自動収集しています。下の「優先媒体」に挙げたサッカー専門メディアの記事を上に表示し、それ以外の媒体は新しい順でその後に並べます。記事の内容は各媒体に帰属します。</p>
+    <p class="menu-group-label" style="margin-top:6px;">優先媒体</p>
+    <div>${PRIORITY_SOURCES.map((s) => `
+      <div class="src-row"><span><strong>${s.name}</strong><br><span style="font-size:11px;color:var(--text-faint);">${s.desc}</span></span><span class="tier-badge tier-a">優先</span></div>`).join("")}</div>
+    <p class="menu-group-label">いま掲載中の媒体(記事数)</p>
+    <div>${ranked.length ? ranked.map(([name, n]) => {
+      const trusted = TRUSTED_SOURCE_PATTERN.test(name);
+      return `<div class="src-row"><span>${escapeHtml(name)} <span style="color:var(--text-faint);font-size:11px;">${n}件</span></span><span class="tier-badge ${trusted ? "tier-a" : "tier-b"}">${trusted ? "優先" : "一般"}</span></div>`;
+    }).join("") : `<p class="page-sub">データ読み込み中です。</p>`}</div>
+    <p class="menu-group-label">そのほかの情報源</p>
+    <p class="page-sub">試合日程・結果・順位表・得点ランキング:football-data.org<br>記事タブ:note(@${escapeHtml((state.config && state.config.noteUser) || "samurai_watch")})<br>日本代表の日程・選手データ:運営者が手動で更新</p>
+  `;
+  openPage("SOURCES", "情報源・媒体", body, ACCENTS.articles);
+}
+
+/* ---- CHANGELOG ---- */
+function openChangelog() {
+  const render = (data) => {
+    const entries = (data && data.entries) || [];
+    return `
+      <p class="page-sub">選手データの訂正やアプリの更新履歴です。誤りを見つけた場合は「お問い合わせ」からお知らせください。</p>
+      ${entries.length ? entries.map((e) => `
+        <div class="log-row">
+          <span class="log-type log-${escapeHtml(e.type)}">${escapeHtml(e.type)}</span>
+          <span style="font-size:11px;color:var(--text-faint);">${escapeHtml(e.date)}</span>
+          <p class="log-text" style="margin:4px 0 0;">${escapeHtml(e.text)}</p>
+        </div>`).join("") : `<div class="empty" style="padding:32px 12px;">更新履歴はまだありません。</div>`}
+    `;
+  };
+  openPage("CHANGELOG", "更新履歴・訂正", `<div class="empty" style="padding:32px 12px;">読み込み中...</div>`, ACCENTS.articles, (body) => {
+    loadJSON("./data/changelog.json")
+      .then((data) => { body.innerHTML = render(data); })
+      .catch(() => { body.innerHTML = render(null); });
+  });
+}
+
+/* ---- TABLE (standings) ---- */
+let standingsCode = null;
+
+function renderStandingsBody(data) {
+  const comps = (data && data.competitions) || [];
+  if (comps.length === 0) {
+    return `<div class="empty" style="padding:32px 12px;">順位表はまだ取得されていません。次回の自動更新(3時間ごと)をお待ちください。</div>`;
+  }
+  if (!standingsCode || !comps.some((c) => c.code === standingsCode)) standingsCode = comps[0].code;
+  const comp = comps.find((c) => c.code === standingsCode);
+  return `
+    <div class="page-chips">${comps.map((c) =>
+      `<button class="filter-chip ${c.code === standingsCode ? "active" : ""}" data-table-code="${c.code}" style="--accent:${ACCENTS.fixtures}">${escapeHtml(c.label || c.name)}</button>`).join("")}</div>
+    <p class="page-sub">🇯🇵 日本人選手が所属するクラブをハイライトしています。${data.updatedAt ? `(${timeAgo(data.updatedAt)}に更新)` : ""}</p>
+    <div class="table-wrap">
+      <table class="standings">
+        <thead><tr><th>#</th><th style="text-align:left;">クラブ</th><th>試</th><th>勝</th><th>分</th><th>敗</th><th>差</th><th>点</th></tr></thead>
+        <tbody>
+          ${(comp.table || []).map((r) => `
+            <tr class="${r.jpPlayers && r.jpPlayers.length ? "has-jp" : ""}">
+              <td>${r.position}</td>
+              <td class="team"><span class="team-cell">${r.crest ? `<img src="${escapeHtml(r.crest)}" alt="" loading="lazy" onerror="this.remove()" />` : ""}<span>${escapeHtml(r.team)}${r.jpPlayers && r.jpPlayers.length ? `<span class="jp-names">🇯🇵 ${escapeHtml(r.jpPlayers.join("・"))}</span>` : ""}</span></span></td>
+              <td>${r.playedGames}</td><td>${r.won}</td><td>${r.draw}</td><td>${r.lost}</td>
+              <td>${r.goalDifference > 0 ? "+" : ""}${r.goalDifference}</td>
+              <td class="pts">${r.points}</td>
+            </tr>`).join("")}
+        </tbody>
+      </table>
+    </div>
+    <p class="page-sub" style="margin-top:10px;">データ:football-data.org(無料プランのため7リーグのみ対応)</p>
+  `;
+}
+
+function openStandings() {
+  openPage("TABLE", "順位表", `<div class="empty" style="padding:32px 12px;">読み込み中...</div>`, ACCENTS.fixtures, (body) => {
+    const load = state.standings ? Promise.resolve(state.standings) : loadJSON("./data/standings.json").catch(() => null);
+    load.then((data) => {
+      state.standings = data;
+      body.innerHTML = renderStandingsBody(data);
+    });
+    body.addEventListener("click", (e) => {
+      const chip = e.target.closest("[data-table-code]");
+      if (!chip) return;
+      standingsCode = chip.dataset.tableCode;
+      body.innerHTML = renderStandingsBody(state.standings);
+    });
+  });
+}
+
+/* ---- calendar export ---- */
+function icsDate(d) {
+  return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+}
+
+function icsEscape(s) {
+  return String(s || "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/([,;])/g, "\\$1");
+}
+
+function matchKey(m) {
+  return m.id != null ? `id${m.id}` : `${m.homeTeam}|${m.awayTeam}|${m.utcDate}`;
+}
+
+function matchToEvent(m) {
+  const start = new Date(m.utcDate);
+  const groups = m.groups && m.groups.length ? m.groups : [{ club: m.clubJP, players: m.players || [] }];
+  return {
+    uid: `${matchKey(m).replace(/[^A-Za-z0-9]/g, "")}-${start.getTime()}@samurai-watch`,
+    start,
+    end: new Date(start.getTime() + 2 * 60 * 60 * 1000),
+    title: `${m.homeTeam} vs ${m.awayTeam}`,
+    description: `${m.competition}\n🇯🇵 ${groups.map((g) => `${(g.players || []).join("・")}(${g.club})`).join(" / ")}\nSAMURAI WATCH`,
+  };
+}
+
+function nationalMatchToEvent(m) {
+  // kickoff is JST "HH:MM"; without it, register as an all-day event.
+  if (m.kickoff && /^\d{1,2}:\d{2}$/.test(m.kickoff)) {
+    const start = new Date(`${m.date}T${m.kickoff.padStart(5, "0")}:00+09:00`);
+    return {
+      uid: `nt-${m.date}-${encodeURIComponent(m.opponent || "").replace(/%/g, "")}@samurai-watch`,
+      start,
+      end: new Date(start.getTime() + 2 * 60 * 60 * 1000),
+      title: `日本代表 vs ${m.opponent}`,
+      description: `${m.competition}${m.broadcast ? `\n📺 ${m.broadcast}` : ""}\nSAMURAI WATCH`,
+    };
+  }
+  return {
+    uid: `nt-${m.date}-${encodeURIComponent(m.opponent || "").replace(/%/g, "")}@samurai-watch`,
+    allDay: m.date.replace(/-/g, ""),
+    title: `日本代表 vs ${m.opponent}`,
+    description: `${m.competition}(キックオフ時間未定)\nSAMURAI WATCH`,
+  };
+}
+
+function buildIcs(events) {
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//SAMURAI WATCH//JP", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
+  const stamp = icsDate(new Date());
+  for (const ev of events) {
+    lines.push("BEGIN:VEVENT", `UID:${ev.uid}`, `DTSTAMP:${stamp}`);
+    if (ev.allDay) {
+      lines.push(`DTSTART;VALUE=DATE:${ev.allDay}`);
+    } else {
+      lines.push(`DTSTART:${icsDate(ev.start)}`, `DTEND:${icsDate(ev.end)}`);
+    }
+    lines.push(`SUMMARY:${icsEscape(ev.title)}`, `DESCRIPTION:${icsEscape(ev.description)}`, "END:VEVENT");
+  }
+  lines.push("END:VCALENDAR");
+  return lines.join("\r\n");
+}
+
+function downloadIcs(events, fileName) {
+  if (!events.length) return;
+  const blob = new Blob([buildIcs(events)], { type: "text/calendar;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = fileName;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+
+function googleCalendarUrl(ev) {
+  const dates = ev.allDay
+    ? `${ev.allDay}/${ev.allDay}`
+    : `${icsDate(ev.start)}/${icsDate(ev.end)}`;
+  const params = new URLSearchParams({ action: "TEMPLATE", text: ev.title, dates, details: ev.description });
+  return `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
+
+// Registry so delegated click handlers can find the match behind a button.
+const calendarRegistry = new Map();
+
+function renderCalendarButtons(ev) {
+  const key = ev.uid;
+  calendarRegistry.set(key, ev);
+  return `
+    <div class="cal-row">
+      <button class="cal-btn" data-ics-key="${escapeHtml(key)}">📅 iPhoneカレンダー</button>
+      <a class="cal-btn" href="${escapeHtml(googleCalendarUrl(ev))}" target="_blank" rel="noopener noreferrer">📅 Googleカレンダー</a>
+    </div>`;
+}
+
+document.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-ics-key]");
+  if (!btn) return;
+  e.preventDefault();
+  e.stopPropagation();
+  const ev = calendarRegistry.get(btn.dataset.icsKey);
+  if (ev) downloadIcs([ev], "samurai-watch-match.ics");
+});
+
 function renderAll() {
   renderDigest();
   renderSectionHeading();
@@ -3008,7 +3871,7 @@ document.getElementById("refreshBtn").addEventListener("click", (e) => {
 });
 document.getElementById("savedBtn").addEventListener("click", openSavedArticles);
 document.getElementById("searchBtn").addEventListener("click", openSearch);
-document.getElementById("glossaryBtn").addEventListener("click", openGlossary);
+document.getElementById("menuBtn").addEventListener("click", openMenu);
 document.getElementById("howToBtn").addEventListener("click", openHowToUse);
 document.getElementById("aboutBtn").addEventListener("click", openAbout);
 document.getElementById("contactBtn").addEventListener("click", openContact);
@@ -3064,6 +3927,8 @@ function startAppUpdateWatcher() {
 }
 
 (async function init() {
+  loadSettings();
+  applySettings();
   loadFavorites();
   loadSavedArticles();
   try {
