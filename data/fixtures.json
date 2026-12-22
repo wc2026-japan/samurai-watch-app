@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:31:53.510Z",
+  "updatedAt": "2026-12-22T06:28:35.551Z",
   "schedule": [
     {
       "id": 560702,
@@ -741,6 +741,102 @@
           ]
         }
       ]
+    },
+    {
+      "id": 560738,
+      "competition": "Premier League",
+      "homeTeam": "エヴァートン",
+      "awayTeam": "アストン・ヴィラ",
+      "homeCrest": "https://crests.football-data.org/62.png",
+      "awayCrest": "https://crests.football-data.org/58.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-05T19:30:00.000Z",
+      "clubJP": "アストン・ヴィラ",
+      "players": [
+        "鈴木 彩艶"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560736,
+      "competition": "Premier League",
+      "homeTeam": "ノッティンガム・フォレスト",
+      "awayTeam": "ハル・シティ",
+      "homeCrest": "https://crests.football-data.org/351.png",
+      "awayCrest": "https://crests.football-data.org/322.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-05T19:30:00.000Z",
+      "clubJP": "ハル・シティ",
+      "players": [
+        "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560735,
+      "competition": "Premier League",
+      "homeTeam": "ブライトン",
+      "awayTeam": "ボーンマス",
+      "homeCrest": "https://crests.football-data.org/397.png",
+      "awayCrest": "https://crests.football-data.org/bournemouth.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-05T19:30:00.000Z",
+      "clubJP": "ブライトン",
+      "players": [
+        "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560739,
+      "competition": "Premier League",
+      "homeTeam": "サンダーランド",
+      "awayTeam": "リヴァプール",
+      "homeCrest": "https://crests.football-data.org/71.png",
+      "awayCrest": "https://crests.football-data.org/64.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-05T20:15:00.000Z",
+      "clubJP": "リバプールFC",
+      "players": [
+        "遠藤 航"
+      ],
+      "groups": [
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        }
+      ]
     }
   ],
   "results": [
@@ -1219,30 +1315,6 @@
           "club": "バイエルン・ミュンヘン",
           "players": [
             "伊藤 洋輝"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 560684,
-      "competition": "Premier League",
-      "homeTeam": "ハル・シティ",
-      "awayTeam": "トッテナム・ホットスパー",
-      "homeCrest": "https://crests.football-data.org/322.png",
-      "awayCrest": "https://crests.football-data.org/73.png",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "FINISHED",
-      "utcDate": "2026-12-14T20:00:00.000Z",
-      "clubJP": "ハル・シティ",
-      "players": [
-        "守田 英正"
-      ],
-      "groups": [
-        {
-          "club": "ハル・シティ",
-          "players": [
-            "守田 英正"
           ]
         }
       ]
