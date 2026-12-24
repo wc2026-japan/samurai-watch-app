@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:35:46.945Z",
+  "updatedAt": "2026-12-24T01:21:42.201Z",
   "schedule": [
     {
       "id": 560702,
@@ -908,6 +908,30 @@
           "club": "リーズ・ユナイテッド",
           "players": [
             "田中 碧"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 558463,
+      "competition": "Serie A",
+      "homeTeam": "ナポリ",
+      "awayTeam": "カリアリ",
+      "homeCrest": "https://crests.football-data.org/113.png",
+      "awayCrest": "https://crests.football-data.org/104.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-07T19:45:00.000Z",
+      "clubJP": "カリアリ",
+      "players": [
+        "菅原 由勢"
+      ],
+      "groups": [
+        {
+          "club": "カリアリ",
+          "players": [
+            "菅原 由勢"
           ]
         }
       ]
