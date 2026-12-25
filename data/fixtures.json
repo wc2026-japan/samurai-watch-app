@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-25T01:15:44.336Z",
+  "updatedAt": "2026-12-25T10:12:36.768Z",
   "schedule": [
     {
       "id": 560702,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "アストン・ヴィラ",
       "awayTeam": "リーズ・ユナイテッド",
       "homeCrest": "https://crests.football-data.org/58.png",
@@ -35,6 +36,7 @@
     {
       "id": 562025,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "Bolton Wanderers FC",
       "awayTeam": "バーンリー",
       "homeCrest": "https://crests.football-data.org/60.png",
@@ -66,6 +68,7 @@
     {
       "id": 560711,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "イプスウィッチ・タウン",
       "awayTeam": "ブレントフォード",
       "homeCrest": "https://crests.football-data.org/349.png",
@@ -90,6 +93,7 @@
     {
       "id": 560708,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "フラム",
       "awayTeam": "ブライトン",
       "homeCrest": "https://crests.football-data.org/63.png",
@@ -114,6 +118,7 @@
     {
       "id": 560710,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ハル・シティ",
       "awayTeam": "リヴァプール",
       "homeCrest": "https://crests.football-data.org/322.png",
@@ -145,6 +150,7 @@
     {
       "id": 560704,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "クリスタル・パレス",
       "awayTeam": "アーセナル",
       "homeCrest": "https://crests.football-data.org/354.png",
@@ -171,6 +177,7 @@
     {
       "id": 560716,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ハル・シティ",
       "awayTeam": "リーズ・ユナイテッド",
       "homeCrest": "https://crests.football-data.org/322.png",
@@ -202,6 +209,7 @@
     {
       "id": 560719,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "トッテナム・ホットスパー",
       "awayTeam": "ブライトン",
       "homeCrest": "https://crests.football-data.org/73.png",
@@ -226,6 +234,7 @@
     {
       "id": 562043,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "バーンリー",
       "awayTeam": "Lincoln City FC",
       "homeCrest": "https://crests.football-data.org/328.png",
@@ -250,6 +259,7 @@
     {
       "id": 562046,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "ミドルズブラ",
       "awayTeam": "Bolton Wanderers FC",
       "homeCrest": "https://crests.football-data.org/343.png",
@@ -274,6 +284,7 @@
     {
       "id": 560721,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "クリスタル・パレス",
       "awayTeam": "ボーンマス",
       "homeCrest": "https://crests.football-data.org/354.png",
@@ -300,6 +311,7 @@
     {
       "id": 560714,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "アストン・ヴィラ",
       "awayTeam": "リヴァプール",
       "homeCrest": "https://crests.football-data.org/58.png",
@@ -331,6 +343,7 @@
     {
       "id": 560718,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "イプスウィッチ・タウン",
       "awayTeam": "チェルシー",
       "homeCrest": "https://crests.football-data.org/349.png",
@@ -355,6 +368,7 @@
     {
       "id": 562058,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "Wrexham AFC",
       "awayTeam": "Bolton Wanderers FC",
       "homeCrest": "https://crests.football-data.org/404.png",
@@ -379,6 +393,7 @@
     {
       "id": 562052,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "バーンリー",
       "awayTeam": "シェフィールド・ユナイテッド",
       "homeCrest": "https://crests.football-data.org/328.png",
@@ -403,6 +418,7 @@
     {
       "id": 560724,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "リーズ・ユナイテッド",
       "awayTeam": "エヴァートン",
       "homeCrest": "https://crests.football-data.org/341.png",
@@ -427,6 +443,7 @@
     {
       "id": 558473,
       "competition": "Serie A",
+      "competitionCode": "SA",
       "homeTeam": "カリアリ",
       "awayTeam": "ジェノア",
       "homeCrest": "https://crests.football-data.org/104.png",
@@ -451,6 +468,7 @@
     {
       "id": 560730,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ブライトン",
       "awayTeam": "マンチェスター・ユナイテッド",
       "homeCrest": "https://crests.football-data.org/397.png",
@@ -475,6 +493,7 @@
     {
       "id": 560723,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ブレントフォード",
       "awayTeam": "クリスタル・パレス",
       "homeCrest": "https://crests.football-data.org/402.png",
@@ -501,6 +520,7 @@
     {
       "id": 560727,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "リヴァプール",
       "awayTeam": "コヴェントリー・シティ",
       "homeCrest": "https://crests.football-data.org/64.png",
@@ -525,6 +545,7 @@
     {
       "id": 560726,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "サンダーランド",
       "awayTeam": "ハル・シティ",
       "homeCrest": "https://crests.football-data.org/71.png",
@@ -549,6 +570,7 @@
     {
       "id": 560725,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "アーセナル",
       "awayTeam": "イプスウィッチ・タウン",
       "homeCrest": "https://crests.football-data.org/57.png",
@@ -573,6 +595,7 @@
     {
       "id": 564800,
       "competition": "Primera Division",
+      "competitionCode": "PD",
       "homeTeam": "レバンテ",
       "awayTeam": "バレンシアCF",
       "homeCrest": "https://crests.football-data.org/88.png",
@@ -597,6 +620,7 @@
     {
       "id": 560722,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ボーンマス",
       "awayTeam": "アストン・ヴィラ",
       "homeCrest": "https://crests.football-data.org/bournemouth.png",
@@ -621,6 +645,7 @@
     {
       "id": 564799,
       "competition": "Primera Division",
+      "competitionCode": "PD",
       "homeTeam": "レアル・ソシエダード",
       "awayTeam": "オサスナ",
       "homeCrest": "https://crests.football-data.org/92.png",
@@ -645,6 +670,7 @@
     {
       "id": 559590,
       "competition": "Ligue 1",
+      "competitionCode": "FL1",
       "homeTeam": "ASモナコ",
       "awayTeam": "ニース",
       "homeCrest": "https://crests.football-data.org/548.png",
@@ -669,6 +695,7 @@
     {
       "id": 559586,
       "competition": "Ligue 1",
+      "competitionCode": "FL1",
       "homeTeam": "Le Mans FC",
       "awayTeam": "リヨン",
       "homeCrest": "https://crests.football-data.org/535.png",
@@ -693,6 +720,7 @@
     {
       "id": 559591,
       "competition": "Ligue 1",
+      "competitionCode": "FL1",
       "homeTeam": "パリFC",
       "awayTeam": "ル・アーヴルAC",
       "homeCrest": "https://crests.football-data.org/1045.png",
@@ -721,6 +749,7 @@
     {
       "id": 559593,
       "competition": "Ligue 1",
+      "competitionCode": "FL1",
       "homeTeam": "Lille OSC",
       "awayTeam": "ストラスブール",
       "homeCrest": "https://crests.football-data.org/521.png",
@@ -745,6 +774,7 @@
     {
       "id": 560738,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "エヴァートン",
       "awayTeam": "アストン・ヴィラ",
       "homeCrest": "https://crests.football-data.org/62.png",
@@ -769,6 +799,7 @@
     {
       "id": 560736,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ノッティンガム・フォレスト",
       "awayTeam": "ハル・シティ",
       "homeCrest": "https://crests.football-data.org/351.png",
@@ -793,6 +824,7 @@
     {
       "id": 560735,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ブライトン",
       "awayTeam": "ボーンマス",
       "homeCrest": "https://crests.football-data.org/397.png",
@@ -817,6 +849,7 @@
     {
       "id": 560739,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "サンダーランド",
       "awayTeam": "リヴァプール",
       "homeCrest": "https://crests.football-data.org/71.png",
@@ -841,6 +874,7 @@
     {
       "id": 560740,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "クリスタル・パレス",
       "awayTeam": "チェルシー",
       "homeCrest": "https://crests.football-data.org/354.png",
@@ -867,6 +901,7 @@
     {
       "id": 560741,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "イプスウィッチ・タウン",
       "awayTeam": "コヴェントリー・シティ",
       "homeCrest": "https://crests.football-data.org/349.png",
@@ -891,6 +926,7 @@
     {
       "id": 560733,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "リーズ・ユナイテッド",
       "awayTeam": "マンチェスター・シティ",
       "homeCrest": "https://crests.football-data.org/341.png",
@@ -915,6 +951,7 @@
     {
       "id": 558463,
       "competition": "Serie A",
+      "competitionCode": "SA",
       "homeTeam": "ナポリ",
       "awayTeam": "カリアリ",
       "homeCrest": "https://crests.football-data.org/113.png",
@@ -939,6 +976,7 @@
     {
       "id": 565908,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "ボルシア・ドルトムント",
       "awayTeam": "マインツ05",
       "homeCrest": "https://crests.football-data.org/4.png",
@@ -967,6 +1005,7 @@
     {
       "id": 560701,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "チェルシー",
       "awayTeam": "アストン・ヴィラ",
       "homeCrest": "https://crests.football-data.org/61.png",
@@ -991,6 +1030,7 @@
     {
       "id": 558795,
       "competition": "Eredivisie",
+      "competitionCode": "DED",
       "homeTeam": "PSVアイントホーフェン",
       "awayTeam": "PECズウォレ",
       "homeCrest": "https://crests.football-data.org/674.png",
@@ -1015,6 +1055,7 @@
     {
       "id": 565893,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "FC Schalke 04",
       "awayTeam": "ボルシアMG",
       "homeCrest": "https://crests.football-data.org/6.png",
@@ -1045,6 +1086,7 @@
     {
       "id": 565900,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "ウニオン・ベルリン",
       "awayTeam": "ホッフェンハイム",
       "homeCrest": "https://crests.football-data.org/28.png",
@@ -1069,6 +1111,7 @@
     {
       "id": 565897,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfBシュトゥットガルト",
       "homeCrest": "https://crests.football-data.org/17.png",
@@ -1097,6 +1140,7 @@
     {
       "id": 558487,
       "competition": "Serie A",
+      "competitionCode": "SA",
       "homeTeam": "トリノ",
       "awayTeam": "カリアリ",
       "homeCrest": "https://crests.football-data.org/586.png",
@@ -1121,6 +1165,7 @@
     {
       "id": 560697,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "サンダーランド",
       "awayTeam": "クリスタル・パレス",
       "homeCrest": "https://crests.football-data.org/71.png",
@@ -1147,6 +1192,7 @@
     {
       "id": 560693,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "ブライトン",
       "awayTeam": "イプスウィッチ・タウン",
       "homeCrest": "https://crests.football-data.org/397.png",
@@ -1178,6 +1224,7 @@
     {
       "id": 558797,
       "competition": "Eredivisie",
+      "competitionCode": "DED",
       "homeTeam": "フェイエノールト",
       "awayTeam": "FCトゥエンテ",
       "homeCrest": "https://crests.football-data.org/675.png",
@@ -1202,6 +1249,7 @@
     {
       "id": 564793,
       "competition": "Primera Division",
+      "competitionCode": "PD",
       "homeTeam": "バルセロナ",
       "awayTeam": "レアル・ソシエダード",
       "homeCrest": "https://crests.football-data.org/81.png",
@@ -1226,6 +1274,7 @@
     {
       "id": 560700,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "リヴァプール",
       "awayTeam": "トッテナム・ホットスパー",
       "homeCrest": "https://crests.football-data.org/64.png",
@@ -1250,6 +1299,7 @@
     {
       "id": 564791,
       "competition": "Primera Division",
+      "competitionCode": "PD",
       "homeTeam": "バレンシアCF",
       "awayTeam": "エスパニョール",
       "homeCrest": "https://crests.football-data.org/95.png",
@@ -1274,6 +1324,7 @@
     {
       "id": 560692,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "リーズ・ユナイテッド",
       "awayTeam": "フラム",
       "homeCrest": "https://crests.football-data.org/341.png",
@@ -1298,6 +1349,7 @@
     {
       "id": 560696,
       "competition": "Premier League",
+      "competitionCode": "PL",
       "homeTeam": "マンチェスター・シティ",
       "awayTeam": "ハル・シティ",
       "homeCrest": "https://crests.football-data.org/65.png",
@@ -1322,6 +1374,7 @@
     {
       "id": 562017,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "バーンリー",
       "awayTeam": "ストーク・シティ",
       "homeCrest": "https://crests.football-data.org/328.png",
@@ -1346,6 +1399,7 @@
     {
       "id": 565896,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "バイエル・レヴァークーゼン",
       "awayTeam": "アイントラハト・フランクフルト",
       "homeCrest": "https://crests.football-data.org/3.png",
@@ -1372,6 +1426,7 @@
     {
       "id": 565899,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "マインツ05",
       "awayTeam": "FCケルン",
       "homeCrest": "https://crests.football-data.org/15.png",
@@ -1398,6 +1453,7 @@
     {
       "id": 562024,
       "competition": "Championship",
+      "competitionCode": "ELC",
       "homeTeam": "ワトフォード",
       "awayTeam": "Bolton Wanderers FC",
       "homeCrest": "https://crests.football-data.org/346.png",
@@ -1422,6 +1478,7 @@
     {
       "id": 565894,
       "competition": "Bundesliga",
+      "competitionCode": "BL1",
       "homeTeam": "バイエルン・ミュンヘン",
       "awayTeam": "ヴェルダー・ブレーメン",
       "homeCrest": "https://crests.football-data.org/5.png",
