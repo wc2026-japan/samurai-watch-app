@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:13:24.389Z",
+  "updatedAt": "2026-12-25T18:41:37.212Z",
   "competitions": [
     {
       "code": "PL",
@@ -714,7 +714,7 @@
           "position": 13,
           "teamId": 535,
           "team": "Le Mans FC",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "playedGames": 14,
           "won": 3,
           "draw": 6,
