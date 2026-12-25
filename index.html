@@ -1457,6 +1457,25 @@
   .goal-sub { font-size: 13px; margin-top: 8px; opacity: 0.9; }
   @keyframes goal-in { from { opacity: 0; } to { opacity: 1; } }
   @keyframes goal-pop { 0% { transform: scale(0.4); } 70% { transform: scale(1.15); } 100% { transform: scale(1); } }
+  /* ==== v3: broadcast + week view ==== */
+  .bc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 7px; }
+  .bc-icon { font-size: 12px; }
+  .bc-chip { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: rgba(127,168,217,0.16); color: #7FA8D9; }
+  html[data-theme="light"] .bc-chip { color: #2f6aa8; background: rgba(47,106,168,0.1); }
+  .bc-scope { font-size: 10.5px; color: var(--text-faint); }
+  .bc-none { font-size: 11px; color: var(--text-fainter); }
+  .wk-day { margin-bottom: 18px; }
+  .wk-day-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 15px; font-weight: 700; margin: 0 0 6px; padding-bottom: 6px; border-bottom: 2px solid var(--fixtures-accent, #7FA8D9); }
+  .wk-day-head span { font-size: 11px; font-weight: 500; color: var(--text-faint); }
+  .wk-row { display: grid; grid-template-columns: 50px 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--border); }
+  .wk-row.is-nt { background: rgba(200,30,58,0.06); border-radius: 10px; padding: 11px 8px; border-bottom: none; margin: 4px 0; }
+  .wk-time { font-family: 'Oswald', sans-serif; font-size: 17px; color: var(--text); padding-top: 1px; }
+  .wk-comp { font-size: 10.5px; color: var(--text-faint); margin-bottom: 2px; }
+  .wk-teams { font-size: 14px; font-weight: 700; line-height: 1.4; }
+  .wk-vs { font-size: 11px; font-weight: 500; color: var(--text-faint); margin: 0 2px; }
+  .wk-players { font-size: 12px; color: var(--text-muted); margin-top: 3px; line-height: 1.5; }
+  .wk-club { color: var(--text-faint); font-size: 11px; }
+  .copy-toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); background: var(--text); color: var(--bg); font-size: 13px; padding: 9px 16px; border-radius: 999px; z-index: 90; }
 </style>
 </head>
 <body>
@@ -1622,7 +1641,8 @@ const state = {
   savedArticles: [],
   savedOpen: false,
   fixtureSearchQuery: "",
-  fixtureView: "schedule", // "schedule" | "results"
+  fixtureView: "week", // "week" | "schedule" | "results"
+  fixtureService: "all",
   fixtureExpanded: false,
   playerLeagueFilter: "all",
   archive: null,
@@ -2007,7 +2027,7 @@ function renderMatchCard(m) {
   return `
     <div class="card match-card">
       <div class="card-top">
-        <span class="card-source" style="color:${ACCENTS.fixtures}">${m.competition}</span>
+        <span class="card-source" style="color:${ACCENTS.fixtures}">${competitionLabel(m)}</span>
         <span class="card-date">${fixtureTimeLabel(m.utcDate)}</span>
       </div>
       <div class="match-teams">
@@ -2018,6 +2038,7 @@ function renderMatchCard(m) {
       ${(m.groups && m.groups.length ? m.groups : [{ club: m.clubJP, players: m.players || [] }])
         .map((g) => `<div class="match-players">🇯🇵 ${g.players.join("・")}(${g.club})</div>`)
         .join("")}
+      ${!isFinished ? renderBroadcastRow(m) : ""}
       ${!isFinished && m.utcDate ? renderCalendarButtons(matchToEvent(m)) : ""}
     </div>
   `;
@@ -2026,7 +2047,7 @@ function renderMatchCard(m) {
 function matchesFixtureQuery(m, query) {
   const q = query.trim().toLowerCase();
   if (!q) return true;
-  const haystack = [m.homeTeam, m.awayTeam, m.competition, m.clubJP, ...(m.players || []), ...((m.groups || []).flatMap((g) => [g.club, ...g.players]))]
+  const haystack = [m.homeTeam, m.awayTeam, m.competition, competitionLabel(m), m.clubJP, ...(m.players || []), ...((m.groups || []).flatMap((g) => [g.club, ...g.players]))]
     .join(" ")
     .toLowerCase();
   return haystack.includes(q);
@@ -2089,9 +2110,10 @@ function renderFixturesTab() {
 
   const query = state.fixtureSearchQuery;
   const view = state.fixtureView;
-  const allMatches = dedupeMatches(view === "schedule" ? feed.schedule : feed.results).filter((m) =>
+  let allMatches = dedupeMatches(view === "results" ? feed.results : feed.schedule).filter((m) =>
     matchesFixtureQuery(m, query)
   );
+  if (view === "schedule") allMatches = applyServiceFilter(allMatches);
   const visibleMatches = state.fixtureExpanded ? allMatches : allMatches.slice(0, FIXTURE_PAGE_SIZE);
 
   const emptyText = view === "schedule"
@@ -2110,17 +2132,27 @@ function renderFixturesTab() {
     ? `<p class="players-note">${feed.unsupportedNote}</p>`
     : `<p class="players-note">試合データを準備中です。football-data.orgのAPIキー設定が完了すると表示されます。</p>`;
 
-  return `
-    ${renderNationalTeamSection()}
-    <p class="leagues-overview-label">海外組の所属クラブ</p>
-    ${note}
-    <div class="fixture-search-row">
-      <input type="text" class="fixture-search-input" id="fixtureSearchInput" placeholder="チーム名・選手名・大会名で検索" value="${query.replace(/"/g, "&quot;")}" />
-    </div>
+  const toggle = `
     <div class="fixture-view-toggle">
+      <button class="fixture-toggle-btn ${view === "week" ? "active" : ""}" data-view="week">今週の試合</button>
       <button class="fixture-toggle-btn ${view === "schedule" ? "active" : ""}" data-view="schedule">今後の試合</button>
       <button class="fixture-toggle-btn ${view === "results" ? "active" : ""}" data-view="results">試合結果</button>
-    </div>
+    </div>`;
+  const search = `
+    <div class="fixture-search-row">
+      <input type="text" class="fixture-search-input" id="fixtureSearchInput" placeholder="チーム名・選手名・大会名で検索" value="${query.replace(/"/g, "&quot;")}" />
+    </div>`;
+  if (view === "week") {
+    return `${toggle}${search}${renderWeekView()}${note}`;
+  }
+
+  return `
+    ${toggle}
+    ${view === "schedule" ? renderNationalTeamSection() : ""}
+    <p class="leagues-overview-label">海外組の所属クラブ</p>
+    ${note}
+    ${view === "schedule" ? renderServiceFilter(dedupeMatches(feed.schedule)) : ""}
+    ${search}
     ${matchesHtml}
     ${showMoreBtn}
   `;
@@ -2191,16 +2223,228 @@ const LEAGUE_ORDER = [
 
 // 2026-27シーズンの日本国内配信サービス。契約状況は年によって変わるため
 // 「〜時点」の情報として明示する。確認できていないリーグは無理に埋めない。
-const BROADCAST_GUIDE_AS_OF = "2026年8月";
+// 2026-27シーズンの日本国内の放送・配信。各社の発表・報道で確認した範囲のみ。
+// 放映権は年ごとに変わるので「〜時点」として表示し、確認できないものは
+// 無理に埋めず「情報なし」とする。試合単位ではなくリーグ単位の対応表。
+const BROADCAST_GUIDE_AS_OF = "2026年12月";
 const BROADCAST_GUIDE = {
-  "プレミアリーグ": { service: "U-NEXT(サッカーパック)", note: "独占配信(2030-31シーズンまで契約)" },
-  "ラ・リーガ": { service: "DAZN / U-NEXT(サッカーパック)", note: "両サービスで視聴可能" },
-  "セリエA": { service: "DAZN", note: "独占配信" },
-  "ブンデスリーガ": { service: "DAZN", note: "" },
-  "リーグ・アン": { service: "DAZN", note: "独占配信(2028-29シーズンまで契約)" },
-  "エールディビジ": { service: "U-NEXT", note: "独占配信" },
-  "ベルギー1部リーグ": { service: "DAZN", note: "" },
+  "プレミアリーグ": { services: ["U-NEXT"], scope: "全試合", note: "U-NEXTサッカーパックで独占配信" },
+  "ラ・リーガ": { services: ["DAZN", "U-NEXT"], scope: "全試合", note: "DAZN・U-NEXTサッカーパックの両方で配信" },
+  "ブンデスリーガ": { services: ["DAZN", "ABEMA"], scope: "全試合", note: "DAZNで全試合。ABEMAで毎節一部を無料生中継" },
+  "セリエA": { services: ["DAZN"], scope: "全試合", note: "DAZNで配信" },
+  "リーグ・アン": { services: ["DAZN"], scope: "全試合", note: "DAZNで配信" },
+  "エールディビジ": { services: ["U-NEXT"], scope: "一部試合", note: "U-NEXTサッカーパックで毎節注目の3試合を独占配信" },
+  "EFLチャンピオンシップ": { services: ["DAZN"], scope: "一部試合", note: "DAZNで毎節一部の試合を配信" },
+  "ベルギー1部リーグ": { services: ["DAZN"], scope: "一部試合", note: "DAZNで日本人所属クラブ中心に毎節3試合以上。BS10で生中継の回あり" },
+  "ブンデスリーガ2部": { services: ["イージースポーツ2"], scope: "全試合", note: "イージースポーツ2で配信と報じられている(要確認)" },
+  "ラ・リーガ2": { services: ["DAZN"], scope: "一部試合", note: "DAZNで配信" },
+  "プリメイラ・リーガ": { services: ["DAZN"], scope: "一部試合", note: "DAZNで一部の試合を配信" },
+  "スコティッシュ・プレミアシップ": { services: [], scope: "", note: "日本向けの放送・配信はなし(セルティックは公式サブスク「Celtic Player」で視聴可)" },
 };
+
+// football-data.org の大会コード/英語名 → 日本語名と配信情報のキー
+const COMPETITION_INFO = {
+  PL: { ja: "プレミアリーグ", key: "プレミアリーグ" },
+  PD: { ja: "ラ・リーガ", key: "ラ・リーガ" },
+  BL1: { ja: "ブンデスリーガ", key: "ブンデスリーガ" },
+  SA: { ja: "セリエA", key: "セリエA" },
+  FL1: { ja: "リーグ・アン", key: "リーグ・アン" },
+  DED: { ja: "エールディビジ", key: "エールディビジ" },
+  ELC: { ja: "チャンピオンシップ", key: "EFLチャンピオンシップ" },
+  CL: { ja: "チャンピオンズリーグ", services: ["WOWOW", "Lemino"], scope: "全試合", note: "WOWOW・Leminoで全試合配信" },
+  EL: { ja: "ヨーロッパリーグ", services: ["WOWOW"], scope: "全試合", note: "WOWOWで配信" },
+  UCL: { ja: "カンファレンスリーグ", services: ["WOWOW"], scope: "全試合", note: "WOWOWで配信" },
+  FAC: { ja: "FAカップ", services: ["U-NEXT"], scope: "", note: "U-NEXTで配信" },
+};
+const COMPETITION_NAME_TO_CODE = {
+  "Premier League": "PL", "Primera Division": "PD", "Bundesliga": "BL1", "Serie A": "SA",
+  "Ligue 1": "FL1", "Eredivisie": "DED", "Championship": "ELC", "UEFA Champions League": "CL",
+  "UEFA Europa League": "EL", "UEFA Conference League": "UCL", "FA Cup": "FAC",
+};
+
+function competitionInfo(m) {
+  const code = m.competitionCode || COMPETITION_NAME_TO_CODE[m.competition];
+  return code ? COMPETITION_INFO[code] || null : null;
+}
+
+function competitionLabel(m) {
+  const info = competitionInfo(m);
+  return info ? info.ja : m.competition;
+}
+
+function broadcastForMatch(m) {
+  if (m.isNationalTeam) {
+    return m.broadcast ? { services: [m.broadcast], scope: "", note: "" } : null;
+  }
+  const info = competitionInfo(m);
+  if (!info) return null;
+  if (info.services) return info;
+  return BROADCAST_GUIDE[info.key] || null;
+}
+
+function renderBroadcastRow(m) {
+  const bc = broadcastForMatch(m);
+  if (!bc || !bc.services.length) {
+    return `<div class="bc-row"><span class="bc-none">📺 ${bc && bc.note ? escapeHtml(bc.note) : "日本での配信情報なし"}</span></div>`;
+  }
+  return `
+    <div class="bc-row">
+      <span class="bc-icon">📺</span>
+      ${bc.services.map((s) => `<span class="bc-chip">${escapeHtml(s)}</span>`).join("")}
+      ${bc.scope === "一部試合" ? `<span class="bc-scope">一部試合のみ・番組表で確認</span>` : ""}
+    </div>`;
+}
+
+/* ---- 今週の海外組 ---- */
+function dayKey(iso) {
+  // 30-hour clock: 0:00–5:59 belongs to the previous day.
+  const d = new Date(iso);
+  if (d.getHours() < 6) d.setTime(d.getTime() - 24 * 60 * 60 * 1000);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function dayHeading(key) {
+  const [y, mo, da] = key.split("-").map(Number);
+  const d = new Date(y, mo - 1, da);
+  return `${mo}/${da}(${WEEKDAY_JA[d.getDay()]})`;
+}
+
+function timeOnly(iso) {
+  const label = fixtureTimeLabel(iso);
+  return label.split(" ")[1] || "";
+}
+
+function nationalTeamAsMatches() {
+  const list = (state.nationalTeamSchedule && state.nationalTeamSchedule.matches) || [];
+  return list.map((n) => {
+    const hasTime = n.kickoff && /^\d{1,2}:\d{2}$/.test(n.kickoff);
+    const utcDate = new Date(`${n.date}T${hasTime ? n.kickoff.padStart(5, "0") : "12:00"}:00+09:00`).toISOString();
+    return {
+      isNationalTeam: true,
+      timeUnknown: !hasTime,
+      competition: n.competition,
+      homeTeam: "日本代表",
+      awayTeam: n.opponent,
+      utcDate,
+      broadcast: n.broadcast || "",
+      groups: [],
+      raw: n,
+    };
+  });
+}
+
+function weekMatches() {
+  const now = Date.now();
+  const from = now - 2 * 60 * 60 * 1000; // keep matches currently in play
+  const to = now + 7 * 24 * 60 * 60 * 1000;
+  const clubs = dedupeMatches((state.fixtures && state.fixtures.schedule) || []);
+  return [...clubs, ...nationalTeamAsMatches()]
+    .filter((m) => {
+      const t = new Date(m.utcDate).getTime();
+      return !isNaN(t) && t >= from && t < to;
+    })
+    .sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
+}
+
+function matchServices(m) {
+  const bc = broadcastForMatch(m);
+  if (!bc) return [];
+  if (m.isNationalTeam) {
+    return ["DAZN", "U-NEXT", "ABEMA", "WOWOW", "Lemino", "TVer", "NHK"].filter((s) => (m.broadcast || "").includes(s))
+      .concat(/テレビ|フジ|日本テレビ|テレ朝|TBS|地上波/.test(m.broadcast || "") ? ["地上波"] : []);
+  }
+  return bc.services;
+}
+
+function applyServiceFilter(list) {
+  const f = state.fixtureService;
+  if (!f || f === "all") return list;
+  return list.filter((m) => matchServices(m).includes(f));
+}
+
+function renderServiceFilter(list) {
+  const counts = new Map();
+  for (const m of list) for (const s of matchServices(m)) counts.set(s, (counts.get(s) || 0) + 1);
+  const services = [...counts.entries()].sort((a, b) => b[1] - a[1]).map(([s]) => s);
+  if (!services.length) return "";
+  if (state.fixtureService !== "all" && !services.includes(state.fixtureService)) state.fixtureService = "all";
+  return `
+    <div class="page-chips" style="margin-bottom:12px;">
+      ${["all", ...services].map((s) => `<button class="filter-chip ${state.fixtureService === s ? "active" : ""}" data-service="${escapeHtml(s)}" style="--accent:${ACCENTS.fixtures}">${s === "all" ? "すべての配信" : escapeHtml(s)}${s === "all" ? "" : `<span style="opacity:.7"> ${counts.get(s)}</span>`}</button>`).join("")}
+    </div>`;
+}
+
+function renderWeekRow(m) {
+  const players = (m.groups || []).map((g) => `${g.players.join("・")}<span class="wk-club">(${escapeHtml(g.club)})</span>`).join(" / ");
+  return `
+    <div class="wk-row ${m.isNationalTeam ? "is-nt" : ""}">
+      <div class="wk-time">${m.timeUnknown ? "未定" : timeOnly(m.utcDate)}</div>
+      <div class="wk-main">
+        <div class="wk-comp">${escapeHtml(m.isNationalTeam ? m.competition : competitionLabel(m))}</div>
+        <div class="wk-teams">${m.isNationalTeam ? "🇯🇵 " : ""}${escapeHtml(m.homeTeam)} <span class="wk-vs">vs</span> ${escapeHtml(m.awayTeam)}</div>
+        ${players ? `<div class="wk-players">🇯🇵 ${players}</div>` : ""}
+        ${renderBroadcastRow(m)}
+      </div>
+    </div>`;
+}
+
+function renderWeekView() {
+  const all = weekMatches();
+  const list = applyServiceFilter(all.filter((m) => matchesFixtureQuery(m, state.fixtureSearchQuery)));
+  const byDay = new Map();
+  for (const m of list) {
+    const k = dayKey(m.utcDate);
+    if (!byDay.has(k)) byDay.set(k, []);
+    byDay.get(k).push(m);
+  }
+  const body = list.length
+    ? [...byDay.entries()].map(([k, ms]) => `
+        <div class="wk-day">
+          <p class="wk-day-head">${dayHeading(k)}<span>${ms.length}試合</span></p>
+          ${ms.map(renderWeekRow).join("")}
+        </div>`).join("")
+    : `<div class="empty">この1週間に該当する試合はありません。</div>`;
+  return `
+    <p class="page-sub">これから7日間の海外組・日本代表の試合です(日本時間・30時間表記)。配信先はリーグ単位の目安です(${BROADCAST_GUIDE_AS_OF}時点)。視聴前に各サービスの番組表で確認してください。</p>
+    ${renderServiceFilter(all)}
+    ${list.length ? `<button class="cal-btn" id="weekCopyBtn" style="margin-bottom:12px;">📋 X投稿用テキストをコピー</button>` : ""}
+    ${body}`;
+}
+
+function weekShareText() {
+  const list = applyServiceFilter(weekMatches());
+  const lines = ["【今週の海外組 試合予定】(日本時間)"];
+  let lastDay = "";
+  for (const m of list) {
+    const k = dayKey(m.utcDate);
+    if (k !== lastDay) { lines.push("", `▼${dayHeading(k)}`); lastDay = k; }
+    const who = m.isNationalTeam
+      ? `日本代表 vs ${m.awayTeam}`
+      : (m.groups || []).map((g) => g.players.map((p) => p.replace(/\s+/g, "")).join("・")).join("・") + `(${m.homeTeam} vs ${m.awayTeam})`;
+    const bc = matchServices(m).join("/");
+    lines.push(`${m.timeUnknown ? "時間未定" : timeOnly(m.utcDate)} ${who}${bc ? ` 📺${bc}` : ""}`);
+  }
+  lines.push("", "#海外組 #サムライウォッチ");
+  return lines.join("\n");
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch { ok = false; }
+    ta.remove();
+    return ok;
+  }
+}
 
 function getOverseasPositions(data) {
   return data.positions
@@ -2456,7 +2700,7 @@ function renderLeaguesOverview(leagues, overseasPositions) {
           ${bc ? `
             <div class="broadcast-row">
               <span class="broadcast-icon">📺</span>
-              <span class="broadcast-service">${bc.service}</span>
+              <span class="broadcast-service">${bc.services.length ? bc.services.join(" / ") : "なし"}</span>
               ${bc.note ? `<span class="broadcast-note">${bc.note}</span>` : ""}
             </div>
           ` : `<p class="broadcast-unknown">配信情報は未確認です。</p>`}
@@ -3018,6 +3262,23 @@ function renderContent() {
         if (e.target.id === "fixtureShowMoreBtn") {
           state.fixtureExpanded = true;
           content.innerHTML = renderFixturesTab();
+          return;
+        }
+        const serviceBtn = e.target.closest("[data-service]");
+        if (serviceBtn) {
+          state.fixtureService = serviceBtn.dataset.service;
+          state.fixtureExpanded = false;
+          content.innerHTML = renderFixturesTab();
+          return;
+        }
+        if (e.target.closest("#weekCopyBtn")) {
+          copyText(weekShareText()).then((ok) => {
+            const t = document.createElement("div");
+            t.className = "copy-toast";
+            t.textContent = ok ? "コピーしました。Xに貼り付けて投稿できます" : "コピーできませんでした";
+            document.body.appendChild(t);
+            setTimeout(() => t.remove(), 2200);
+          });
         }
       });
     }

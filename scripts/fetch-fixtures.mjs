@@ -382,6 +382,7 @@ function mapMatch(match, clubNameJP, players) {
   return {
     id: match.id ?? null,
     competition: match.competition?.name || "",
+    competitionCode: match.competition?.code || null,
     homeTeam: toJa(match.homeTeam?.name || ""),
     awayTeam: toJa(match.awayTeam?.name || ""),
     homeCrest: match.homeTeam?.crest || null,
@@ -528,8 +529,8 @@ async function main() {
 
   const out = {
     updatedAt: new Date().toISOString(),
-    schedule: schedule.slice(0, 40),
-    results: results.slice(0, 40),
+    schedule: schedule.slice(0, 120),
+    results: results.slice(0, 60),
     crests,
     unsupportedNote: "ベルギー1部リーグ・デンマークスーペルリーガ・スコティッシュプレミアシップ所属選手の試合は、現在のデータソースでは対応していません。",
   };
