@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:39:56.509Z",
+  "updatedAt": "2026-12-25T01:15:44.336Z",
   "schedule": [
     {
       "id": 560702,
@@ -932,6 +932,32 @@
           "club": "カリアリ",
           "players": [
             "菅原 由勢"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565908,
+      "competition": "Bundesliga",
+      "homeTeam": "ボルシア・ドルトムント",
+      "awayTeam": "マインツ05",
+      "homeCrest": "https://crests.football-data.org/4.png",
+      "awayCrest": "https://crests.football-data.org/15.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-08T19:30:00.000Z",
+      "clubJP": "マインツ05",
+      "players": [
+        "佐野 海舟",
+        "川崎 颯太"
+      ],
+      "groups": [
+        {
+          "club": "マインツ05",
+          "players": [
+            "佐野 海舟",
+            "川崎 颯太"
           ]
         }
       ]
