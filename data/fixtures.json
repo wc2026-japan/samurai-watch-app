@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:40:48.424Z",
+  "updatedAt": "2026-12-26T01:04:47.403Z",
   "schedule": [
     {
       "id": 560702,
@@ -999,6 +999,125 @@
           ]
         }
       ]
+    },
+    {
+      "id": 565906,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "ホッフェンハイム",
+      "awayTeam": "SV 07 Elversberg",
+      "homeCrest": "https://crests.football-data.org/2.png",
+      "awayCrest": "https://crests.football-data.org/719.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "clubJP": "ホッフェンハイム",
+      "players": [
+        "町田 浩樹"
+      ],
+      "groups": [
+        {
+          "club": "ホッフェンハイム",
+          "players": [
+            "町田 浩樹"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565905,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "アイントラハト・フランクフルト",
+      "awayTeam": "FC Schalke 04",
+      "homeCrest": "https://crests.football-data.org/19.png",
+      "awayCrest": "https://crests.football-data.org/6.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "clubJP": "アイントラハト・フランクフルト",
+      "players": [
+        "小杉 啓太",
+        "堂安 律"
+      ],
+      "groups": [
+        {
+          "club": "アイントラハト・フランクフルト",
+          "players": [
+            "小杉 啓太",
+            "堂安 律"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565904,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "FCケルン",
+      "awayTeam": "SC Freiburg",
+      "homeCrest": "https://crests.football-data.org/1.png",
+      "awayCrest": "https://crests.football-data.org/17.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-09T14:30:00.000Z",
+      "clubJP": "SCフライブルク",
+      "players": [
+        "鈴木 唯人",
+        "山本 理仁",
+        "後藤 啓介"
+      ],
+      "groups": [
+        {
+          "club": "SCフライブルク",
+          "players": [
+            "鈴木 唯人",
+            "山本 理仁",
+            "後藤 啓介"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565907,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "ボルシアMG",
+      "awayTeam": "バイエルン・ミュンヘン",
+      "homeCrest": "https://crests.football-data.org/18.png",
+      "awayCrest": "https://crests.football-data.org/5.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-09T17:30:00.000Z",
+      "clubJP": "ボルシアMG",
+      "players": [
+        "板倉 滉",
+        "宇野 禅斗",
+        "橋岡 大樹",
+        "町野 修斗",
+        "伊藤 洋輝"
+      ],
+      "groups": [
+        {
+          "club": "ボルシアMG",
+          "players": [
+            "板倉 滉",
+            "宇野 禅斗",
+            "橋岡 大樹",
+            "町野 修斗"
+          ]
+        },
+        {
+          "club": "バイエルン・ミュンヘン",
+          "players": [
+            "伊藤 洋輝"
+          ]
+        }
+      ]
     }
   ],
   "results": [
@@ -1471,31 +1590,6 @@
           "club": "ボルトン・ワンダラーズ",
           "players": [
             "伊藤 敦樹"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 565894,
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "homeTeam": "バイエルン・ミュンヘン",
-      "awayTeam": "ヴェルダー・ブレーメン",
-      "homeCrest": "https://crests.football-data.org/5.png",
-      "awayCrest": "https://crests.football-data.org/12.png",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "FINISHED",
-      "utcDate": "2026-12-18T19:30:00.000Z",
-      "clubJP": "バイエルン・ミュンヘン",
-      "players": [
-        "伊藤 洋輝"
-      ],
-      "groups": [
-        {
-          "club": "バイエルン・ミュンヘン",
-          "players": [
-            "伊藤 洋輝"
           ]
         }
       ]
