@@ -1,152 +1,6 @@
 {
-  "updatedAt": "2026-12-26T09:43:44.910Z",
+  "updatedAt": "2026-12-26T17:39:14.789Z",
   "schedule": [
-    {
-      "id": 560702,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "アストン・ヴィラ",
-      "awayTeam": "リーズ・ユナイテッド",
-      "homeCrest": "https://crests.football-data.org/58.png",
-      "awayCrest": "https://crests.football-data.org/341.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-26T12:30:00.000Z",
-      "clubJP": "アストン・ヴィラ",
-      "players": [
-        "鈴木 彩艶",
-        "田中 碧"
-      ],
-      "groups": [
-        {
-          "club": "アストン・ヴィラ",
-          "players": [
-            "鈴木 彩艶"
-          ]
-        },
-        {
-          "club": "リーズ・ユナイテッド",
-          "players": [
-            "田中 碧"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 562025,
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "homeTeam": "Bolton Wanderers FC",
-      "awayTeam": "バーンリー",
-      "homeCrest": "https://crests.football-data.org/60.png",
-      "awayCrest": "https://crests.football-data.org/328.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "SCHEDULED",
-      "utcDate": "2026-12-26T12:30:00.000Z",
-      "clubJP": "バーンリー",
-      "players": [
-        "旗手 怜央",
-        "伊藤 敦樹"
-      ],
-      "groups": [
-        {
-          "club": "バーンリー",
-          "players": [
-            "旗手 怜央"
-          ]
-        },
-        {
-          "club": "ボルトン・ワンダラーズ",
-          "players": [
-            "伊藤 敦樹"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 560711,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "イプスウィッチ・タウン",
-      "awayTeam": "ブレントフォード",
-      "homeCrest": "https://crests.football-data.org/349.png",
-      "awayCrest": "https://crests.football-data.org/402.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-26T15:00:00.000Z",
-      "clubJP": "イプスウィッチ・タウン",
-      "players": [
-        "前田 大然"
-      ],
-      "groups": [
-        {
-          "club": "イプスウィッチ・タウン",
-          "players": [
-            "前田 大然"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 560708,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "フラム",
-      "awayTeam": "ブライトン",
-      "homeCrest": "https://crests.football-data.org/63.png",
-      "awayCrest": "https://crests.football-data.org/397.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-26T15:00:00.000Z",
-      "clubJP": "ブライトン",
-      "players": [
-        "三笘 薫"
-      ],
-      "groups": [
-        {
-          "club": "ブライトン",
-          "players": [
-            "三笘 薫"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 560710,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "ハル・シティ",
-      "awayTeam": "リヴァプール",
-      "homeCrest": "https://crests.football-data.org/322.png",
-      "awayCrest": "https://crests.football-data.org/64.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-26T17:30:00.000Z",
-      "clubJP": "リバプールFC",
-      "players": [
-        "遠藤 航",
-        "守田 英正"
-      ],
-      "groups": [
-        {
-          "club": "リバプールFC",
-          "players": [
-            "遠藤 航"
-          ]
-        },
-        {
-          "club": "ハル・シティ",
-          "players": [
-            "守田 英正"
-          ]
-        }
-      ]
-    },
     {
       "id": 560704,
       "competition": "Premier League",
@@ -1121,6 +975,120 @@
     }
   ],
   "results": [
+    {
+      "id": 560711,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "イプスウィッチ・タウン",
+      "awayTeam": "ブレントフォード",
+      "homeCrest": "https://crests.football-data.org/349.png",
+      "awayCrest": "https://crests.football-data.org/402.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-12-26T15:00:00.000Z",
+      "clubJP": "イプスウィッチ・タウン",
+      "players": [
+        "前田 大然"
+      ],
+      "groups": [
+        {
+          "club": "イプスウィッチ・タウン",
+          "players": [
+            "前田 大然"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560708,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "フラム",
+      "awayTeam": "ブライトン",
+      "homeCrest": "https://crests.football-data.org/63.png",
+      "awayCrest": "https://crests.football-data.org/397.png",
+      "homeScore": 0,
+      "awayScore": 4,
+      "status": "FINISHED",
+      "utcDate": "2026-12-26T15:00:00.000Z",
+      "clubJP": "ブライトン",
+      "players": [
+        "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560702,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "アストン・ヴィラ",
+      "awayTeam": "リーズ・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/58.png",
+      "awayCrest": "https://crests.football-data.org/341.png",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-12-26T12:30:00.000Z",
+      "clubJP": "アストン・ヴィラ",
+      "players": [
+        "鈴木 彩艶",
+        "田中 碧"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        },
+        {
+          "club": "リーズ・ユナイテッド",
+          "players": [
+            "田中 碧"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 562025,
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "homeTeam": "Bolton Wanderers FC",
+      "awayTeam": "バーンリー",
+      "homeCrest": "https://crests.football-data.org/60.png",
+      "awayCrest": "https://crests.football-data.org/328.png",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2026-12-26T12:30:00.000Z",
+      "clubJP": "バーンリー",
+      "players": [
+        "旗手 怜央",
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        },
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
+      ]
+    },
     {
       "id": 560701,
       "competition": "Premier League",
