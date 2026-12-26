@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:40:02.470Z",
+  "updatedAt": "2026-12-26T21:42:28.059Z",
   "competitions": [
     {
       "code": "PL",
@@ -21,6 +21,19 @@
         },
         {
           "position": 2,
+          "teamId": 65,
+          "team": "マンチェスター・シティ",
+          "crest": "https://crests.football-data.org/65.png",
+          "playedGames": 17,
+          "won": 10,
+          "draw": 4,
+          "lost": 3,
+          "goalDifference": 12,
+          "points": 34,
+          "jpPlayers": []
+        },
+        {
+          "position": 3,
           "teamId": 397,
           "team": "ブライトン",
           "crest": "https://crests.football-data.org/397.png",
@@ -33,19 +46,6 @@
           "jpPlayers": [
             "三笘 薫"
           ]
-        },
-        {
-          "position": 3,
-          "teamId": 65,
-          "team": "マンチェスター・シティ",
-          "crest": "https://crests.football-data.org/65.png",
-          "playedGames": 16,
-          "won": 9,
-          "draw": 4,
-          "lost": 3,
-          "goalDifference": 11,
-          "points": 31,
-          "jpPlayers": []
         },
         {
           "position": 4,
@@ -125,11 +125,11 @@
           "teamId": 67,
           "team": "ニューカッスル・ユナイテッド",
           "crest": "https://crests.football-data.org/67.png",
-          "playedGames": 16,
+          "playedGames": 17,
           "won": 7,
           "draw": 4,
-          "lost": 5,
-          "goalDifference": 4,
+          "lost": 6,
+          "goalDifference": 3,
           "points": 25,
           "jpPlayers": []
         },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:39:14.789Z",
+  "updatedAt": "2026-12-26T21:41:39.894Z",
   "schedule": [
     {
       "id": 560704,
@@ -975,6 +975,38 @@
     }
   ],
   "results": [
+    {
+      "id": 560710,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "ハル・シティ",
+      "awayTeam": "リヴァプール",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/64.png",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2026-12-26T17:30:00.000Z",
+      "clubJP": "リバプールFC",
+      "players": [
+        "遠藤 航",
+        "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        },
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
+      ]
+    },
     {
       "id": 560711,
       "competition": "Premier League",
