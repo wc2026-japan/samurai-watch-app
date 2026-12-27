@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:02:16.410Z",
+  "updatedAt": "2026-12-27T19:37:27.962Z",
   "schedule": [
-    {
-      "id": 560704,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "クリスタル・パレス",
-      "awayTeam": "アーセナル",
-      "homeCrest": "https://crests.football-data.org/354.png",
-      "awayCrest": "https://crests.football-data.org/57.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-27T19:00:00.000Z",
-      "clubJP": "クリスタル・パレス",
-      "players": [
-        "冨安 健洋",
-        "鎌田 大地"
-      ],
-      "groups": [
-        {
-          "club": "クリスタル・パレス",
-          "players": [
-            "冨安 健洋",
-            "鎌田 大地"
-          ]
-        }
-      ]
-    },
     {
       "id": 560716,
       "competition": "Premier League",

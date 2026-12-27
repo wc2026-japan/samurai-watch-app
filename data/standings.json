@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:03:05.442Z",
+  "updatedAt": "2026-12-27T19:38:15.887Z",
   "competitions": [
     {
       "code": "PL",
@@ -11,12 +11,12 @@
           "teamId": 57,
           "team": "アーセナル",
           "crest": "https://crests.football-data.org/57.png",
-          "playedGames": 16,
+          "playedGames": 17,
           "won": 11,
-          "draw": 4,
+          "draw": 5,
           "lost": 1,
           "goalDifference": 14,
-          "points": 37,
+          "points": 38,
           "jpPlayers": []
         },
         {
@@ -107,6 +107,19 @@
         },
         {
           "position": 8,
+          "teamId": 61,
+          "team": "チェルシー",
+          "crest": "https://crests.football-data.org/61.png",
+          "playedGames": 17,
+          "won": 8,
+          "draw": 2,
+          "lost": 7,
+          "goalDifference": 3,
+          "points": 26,
+          "jpPlayers": []
+        },
+        {
+          "position": 9,
           "teamId": 322,
           "team": "ハル・シティ",
           "crest": "https://crests.football-data.org/322.png",
@@ -121,7 +134,7 @@
           ]
         },
         {
-          "position": 9,
+          "position": 10,
           "teamId": 67,
           "team": "ニューカッスル・ユナイテッド",
           "crest": "https://crests.football-data.org/67.png",
@@ -131,19 +144,6 @@
           "lost": 6,
           "goalDifference": 3,
           "points": 25,
-          "jpPlayers": []
-        },
-        {
-          "position": 10,
-          "teamId": 61,
-          "team": "チェルシー",
-          "crest": "https://crests.football-data.org/61.png",
-          "playedGames": 16,
-          "won": 7,
-          "draw": 2,
-          "lost": 7,
-          "goalDifference": 1,
-          "points": 23,
           "jpPlayers": []
         },
         {
@@ -177,11 +177,11 @@
           "teamId": 351,
           "team": "ノッティンガム・フォレスト",
           "crest": "https://crests.football-data.org/351.png",
-          "playedGames": 16,
+          "playedGames": 17,
           "won": 4,
           "draw": 6,
-          "lost": 6,
-          "goalDifference": -4,
+          "lost": 7,
+          "goalDifference": -6,
           "points": 18,
           "jpPlayers": []
         },
@@ -216,16 +216,29 @@
           "teamId": 1076,
           "team": "コヴェントリー・シティ",
           "crest": "https://crests.football-data.org/1076.png",
-          "playedGames": 16,
+          "playedGames": 17,
           "won": 5,
           "draw": 1,
-          "lost": 10,
-          "goalDifference": -17,
+          "lost": 11,
+          "goalDifference": -19,
           "points": 16,
           "jpPlayers": []
         },
         {
           "position": 17,
+          "teamId": 66,
+          "team": "マンチェスター・ユナイテッド",
+          "crest": "https://crests.football-data.org/66.png",
+          "playedGames": 17,
+          "won": 3,
+          "draw": 5,
+          "lost": 9,
+          "goalDifference": -12,
+          "points": 14,
+          "jpPlayers": []
+        },
+        {
+          "position": 18,
           "teamId": 63,
           "team": "フラム",
           "crest": "https://crests.football-data.org/63.png",
@@ -238,7 +251,23 @@
           "jpPlayers": []
         },
         {
-          "position": 18,
+          "position": 19,
+          "teamId": 354,
+          "team": "クリスタル・パレス",
+          "crest": "https://crests.football-data.org/354.png",
+          "playedGames": 17,
+          "won": 3,
+          "draw": 4,
+          "lost": 10,
+          "goalDifference": -16,
+          "points": 13,
+          "jpPlayers": [
+            "冨安 健洋",
+            "鎌田 大地"
+          ]
+        },
+        {
+          "position": 20,
           "teamId": 349,
           "team": "イプスウィッチ・タウン",
           "crest": "https://crests.football-data.org/349.png",
@@ -251,35 +280,6 @@
           "jpPlayers": [
             "前田 大然"
           ]
-        },
-        {
-          "position": 19,
-          "teamId": 354,
-          "team": "クリスタル・パレス",
-          "crest": "https://crests.football-data.org/354.png",
-          "playedGames": 16,
-          "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "goalDifference": -16,
-          "points": 12,
-          "jpPlayers": [
-            "冨安 健洋",
-            "鎌田 大地"
-          ]
-        },
-        {
-          "position": 20,
-          "teamId": 66,
-          "team": "マンチェスター・ユナイテッド",
-          "crest": "https://crests.football-data.org/66.png",
-          "playedGames": 16,
-          "won": 2,
-          "draw": 5,
-          "lost": 9,
-          "goalDifference": -14,
-          "points": 11,
-          "jpPlayers": []
         }
       ]
     },
