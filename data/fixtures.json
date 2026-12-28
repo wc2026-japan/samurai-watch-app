@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:10:23.311Z",
+  "updatedAt": "2026-12-28T22:19:38.803Z",
   "schedule": [
     {
       "id": 560716,
@@ -848,33 +848,6 @@
           "club": "ホッフェンハイム",
           "players": [
             "町田 浩樹"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 565905,
-      "competition": "Bundesliga",
-      "competitionCode": "BL1",
-      "homeTeam": "アイントラハト・フランクフルト",
-      "awayTeam": "FC Schalke 04",
-      "homeCrest": "https://crests.football-data.org/19.png",
-      "awayCrest": "https://crests.football-data.org/6.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2027-01-09T14:30:00.000Z",
-      "clubJP": "アイントラハト・フランクフルト",
-      "players": [
-        "小杉 啓太",
-        "堂安 律"
-      ],
-      "groups": [
-        {
-          "club": "アイントラハト・フランクフルト",
-          "players": [
-            "小杉 啓太",
-            "堂安 律"
           ]
         }
       ]
