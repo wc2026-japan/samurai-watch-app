@@ -1,113 +1,6 @@
 {
-  "updatedAt": "2026-12-29T17:08:02.658Z",
+  "updatedAt": "2026-12-29T23:26:23.280Z",
   "schedule": [
-    {
-      "id": 560716,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "ハル・シティ",
-      "awayTeam": "リーズ・ユナイテッド",
-      "homeCrest": "https://crests.football-data.org/322.png",
-      "awayCrest": "https://crests.football-data.org/341.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-29T19:30:00.000Z",
-      "clubJP": "リーズ・ユナイテッド",
-      "players": [
-        "田中 碧",
-        "守田 英正"
-      ],
-      "groups": [
-        {
-          "club": "リーズ・ユナイテッド",
-          "players": [
-            "田中 碧"
-          ]
-        },
-        {
-          "club": "ハル・シティ",
-          "players": [
-            "守田 英正"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 560719,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "トッテナム・ホットスパー",
-      "awayTeam": "ブライトン",
-      "homeCrest": "https://crests.football-data.org/73.png",
-      "awayCrest": "https://crests.football-data.org/397.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2026-12-29T19:30:00.000Z",
-      "clubJP": "ブライトン",
-      "players": [
-        "三笘 薫"
-      ],
-      "groups": [
-        {
-          "club": "ブライトン",
-          "players": [
-            "三笘 薫"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 562043,
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "homeTeam": "バーンリー",
-      "awayTeam": "Lincoln City FC",
-      "homeCrest": "https://crests.football-data.org/328.png",
-      "awayCrest": "https://crests.football-data.org/1126.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "SCHEDULED",
-      "utcDate": "2026-12-29T19:45:00.000Z",
-      "clubJP": "バーンリー",
-      "players": [
-        "旗手 怜央"
-      ],
-      "groups": [
-        {
-          "club": "バーンリー",
-          "players": [
-            "旗手 怜央"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 562046,
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "homeTeam": "ミドルズブラ",
-      "awayTeam": "Bolton Wanderers FC",
-      "homeCrest": "https://crests.football-data.org/343.png",
-      "awayCrest": "https://crests.football-data.org/60.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "SCHEDULED",
-      "utcDate": "2026-12-29T19:45:00.000Z",
-      "clubJP": "ボルトン・ワンダラーズ",
-      "players": [
-        "伊藤 敦樹"
-      ],
-      "groups": [
-        {
-          "club": "ボルトン・ワンダラーズ",
-          "players": [
-            "伊藤 敦樹"
-          ]
-        }
-      ]
-    },
     {
       "id": 560721,
       "competition": "Premier League",
@@ -1120,6 +1013,113 @@
     }
   ],
   "results": [
+    {
+      "id": 562043,
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "homeTeam": "バーンリー",
+      "awayTeam": "Lincoln City FC",
+      "homeCrest": "https://crests.football-data.org/328.png",
+      "awayCrest": "https://crests.football-data.org/1126.png",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FINISHED",
+      "utcDate": "2026-12-29T19:45:00.000Z",
+      "clubJP": "バーンリー",
+      "players": [
+        "旗手 怜央"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 562046,
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "homeTeam": "ミドルズブラ",
+      "awayTeam": "Bolton Wanderers FC",
+      "homeCrest": "https://crests.football-data.org/343.png",
+      "awayCrest": "https://crests.football-data.org/60.png",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FINISHED",
+      "utcDate": "2026-12-29T19:45:00.000Z",
+      "clubJP": "ボルトン・ワンダラーズ",
+      "players": [
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560716,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "ハル・シティ",
+      "awayTeam": "リーズ・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/341.png",
+      "homeScore": 0,
+      "awayScore": 5,
+      "status": "FINISHED",
+      "utcDate": "2026-12-29T19:30:00.000Z",
+      "clubJP": "リーズ・ユナイテッド",
+      "players": [
+        "田中 碧",
+        "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "リーズ・ユナイテッド",
+          "players": [
+            "田中 碧"
+          ]
+        },
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560719,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "トッテナム・ホットスパー",
+      "awayTeam": "ブライトン",
+      "homeCrest": "https://crests.football-data.org/73.png",
+      "awayCrest": "https://crests.football-data.org/397.png",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2026-12-29T19:30:00.000Z",
+      "clubJP": "ブライトン",
+      "players": [
+        "三笘 薫"
+      ],
+      "groups": [
+        {
+          "club": "ブライトン",
+          "players": [
+            "三笘 薫"
+          ]
+        }
+      ]
+    },
     {
       "id": 560704,
       "competition": "Premier League",
