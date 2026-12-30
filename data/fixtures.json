@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:26:23.280Z",
+  "updatedAt": "2026-12-30T05:58:38.898Z",
   "schedule": [
     {
       "id": 560721,
@@ -1007,6 +1007,87 @@
           "players": [
             "佐野 海舟",
             "川崎 颯太"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565918,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "SV 07 Elversberg",
+      "awayTeam": "アイントラハト・フランクフルト",
+      "homeCrest": "https://crests.football-data.org/719.png",
+      "awayCrest": "https://crests.football-data.org/19.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-13T17:30:00.000Z",
+      "clubJP": "アイントラハト・フランクフルト",
+      "players": [
+        "小杉 啓太",
+        "堂安 律"
+      ],
+      "groups": [
+        {
+          "club": "アイントラハト・フランクフルト",
+          "players": [
+            "小杉 啓太",
+            "堂安 律"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565916,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "バイエルン・ミュンヘン",
+      "awayTeam": "バイエル・レヴァークーゼン",
+      "homeCrest": "https://crests.football-data.org/5.png",
+      "awayCrest": "https://crests.football-data.org/3.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-13T19:30:00.000Z",
+      "clubJP": "バイエルン・ミュンヘン",
+      "players": [
+        "伊藤 洋輝"
+      ],
+      "groups": [
+        {
+          "club": "バイエルン・ミュンヘン",
+          "players": [
+            "伊藤 洋輝"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565912,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "ハンブルガーSV",
+      "homeCrest": "https://crests.football-data.org/17.png",
+      "awayCrest": "https://crests.football-data.org/7.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-13T19:30:00.000Z",
+      "clubJP": "SCフライブルク",
+      "players": [
+        "鈴木 唯人",
+        "山本 理仁",
+        "後藤 啓介"
+      ],
+      "groups": [
+        {
+          "club": "SCフライブルク",
+          "players": [
+            "鈴木 唯人",
+            "山本 理仁",
+            "後藤 啓介"
           ]
         }
       ]
