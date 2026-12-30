@@ -40,7 +40,7 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) 82px minmax(0,1fr);align-items:center;width:100%;padding:8px 6px 6px;flex:1}.vs .bd{width:58px;height:25px;padding-bottom:4px;font-size:12px;clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%)}
 .vs>div{display:flex;flex-direction:column;align-items:center;gap:1px}
 .vs b{font-size:min(18px,4.7vw);font-weight:900;line-height:1.35;white-space:nowrap}.vs b.q{font-size:13px;font-weight:700;color:var(--sub);white-space:normal}
-.vs .lose b{font-weight:400;color:var(--sub)}.vs .lose .bd{opacity:.45}
+.vs .lose b{font-weight:400;color:var(--sub)}.vs .lose .bd{background:#6A738C}
 .vs .c{gap:2px;font:700 25px/1.1 var(--num);color:var(--blue)}.vs .c .tag{font-family:"Noto Sans JP",sans-serif}
 .sc{display:flex;gap:4px}.sc i{font:700 29px/34px var(--num);min-width:36px;padding:0 5px;border-radius:5px;background:var(--bg);color:var(--sub);text-align:center}.sc i.win{background:var(--yellow);color:var(--navy)}
 .vs .c small{font:700 12px/1.4 "Noto Sans JP",sans-serif;color:var(--sub)}
@@ -50,7 +50,8 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 a{color:var(--blue)}button,input{font:inherit;color:inherit;letter-spacing:inherit}
 button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--navy);outline-offset:2px}
-[hidden]{display:none!important}
+[hidden]{display:none!important}.nb{white-space:nowrap}
+@media(max-width:345px){h1{font-size:12px!important}}
 [hidden] .hd{display:none}
 .w{max-width:1080px;margin:auto;padding-inline:16px}
 .s{font-size:13px;color:var(--sub)}
@@ -168,25 +169,24 @@ footer{background:var(--white);border-top:1px solid var(--border);padding:24px 0
 footer p+p{margin-top:10px}footer b{color:var(--navy)}
 footer .btn{margin:14px 0}
 .ct{background:none;padding:0;border:0;box-shadow:none;margin-bottom:24px;color:var(--navy);font-size:15px;scroll-margin-top:66px}.ct h2{margin-bottom:8px}.ct .btn{margin:14px 0 0}
-dialog{border:0;padding:0;width:min(720px,100%);max-width:100%;max-height:92vh;max-height:92dvh;margin:auto auto 0;border-radius:0;background:var(--white);color:var(--navy);overflow:hidden}
+dialog{border:0;padding:0;width:min(720px,100%);max-width:100%;max-height:92vh;max-height:92dvh;margin:auto auto 0;border-radius:16px 16px 0 0;background:var(--white);color:var(--navy);overflow:hidden}dialog:focus{outline:0}
 dialog[open]{display:flex;flex-direction:column;animation:up .25s ease-out}
 @keyframes up{from{transform:translateY(60%)}}
 dialog::backdrop{background:#17203f99}
 .grip{flex:none;position:relative;height:52px;touch-action:none;cursor:grab}.grip::before{content:"";position:absolute;left:50%;top:10px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:var(--disabled)}
 .grip p{padding:22px 60px 0 16px;font-size:13px;color:var(--sub);line-height:1.5;white-space:nowrap}
 .grip button{position:absolute;right:6px;top:6px;width:44px;height:44px;border:0;border-radius:50%;background:var(--bg);display:grid;place-items:center}
-.grip{background:var(--navy);color:#fff}.grip p{color:#fff}.grip button{background:none}
-.nm{flex:none;display:grid;grid-template-columns:1fr 1fr;color:#fff}
-.nm div{display:flex;align-items:center;gap:8px;min-height:72px;padding:8px 14px 10px 16px;background:var(--blue)}.nm div+div{background:#1B2F9F;padding-left:14px}
-.nm p{margin-right:auto;font-size:12px;line-height:1.5}.nm b{display:block;font-size:min(18px,4.7vw);font-weight:900;line-height:1.35;white-space:nowrap}.nm b.q{font-size:14px;white-space:normal}
-.nm i{font:700 38px/1 var(--num);text-align:right}.nm i small{display:block;font:700 12px/1.4 "Noto Sans JP",sans-serif}.nm .win i{color:var(--yellow)}
-.sh{flex:none;padding:6px 16px 14px;background:var(--blue);color:#fff}
+.grip p{color:var(--navy);font-size:14px;font-weight:700}.grip button{background:var(--bg)}
+.sh{flex:none;padding:0 10px 12px;border-bottom:1px solid var(--border)}.sh .vs{padding:6px 0 0;align-items:start}.sh .vs .c{padding-top:20px}
+.sh .bd,.sh .vs .bd{width:64px;height:28px;font-size:13px}.sh .vs b{font-size:min(20px,5.1vw)}.sh .vs b.q{font-size:14px}.sh .vs small{font-size:12px;line-height:1.5;color:var(--sub);text-align:center}
+.dt{padding:4px 16px 14px}.dt .bd{margin-bottom:6px;padding-bottom:4px;clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%)}
 .sb{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px 16px max(24px,env(safe-area-inset-bottom))}
-.r{padding:16px 0}.r+.r{border-top:1px solid var(--border)}
-.r h3{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:8px}
-.two>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.two>div>*{line-height:1.7;overflow-wrap:anywhere;line-break:strict}.two>div>:first-child{padding-right:14px;border-right:1px solid var(--border)}.two>div>:last-child{padding-left:14px}
-.two .pl small{display:block;margin:0}
+.r{padding:20px 0 0}
+.r h3{font-size:18px;font-weight:900;line-height:1.4;margin-bottom:10px}.r{font-size:16px}
+.sd{padding:12px 14px 14px;border-radius:var(--r-card);background:var(--bg);line-height:1.75}.sd+.sd{margin-top:8px}
+.sd .nm{display:block;width:fit-content;margin-bottom:7px;padding:2px 10px 3px;border-radius:5px;background:var(--c);color:#fff;font-size:13px;font-weight:900;line-height:1.5}
+.sd .pl li+li{margin-top:4px}.tvr{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;padding:10px 14px;border-radius:var(--r-card);background:var(--tint)}.tvr svg{color:var(--blue)}.tvr b{font-size:15px}.tvr .s{width:100%}
+.go{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:20px 0 4px}.go .btn{margin:0!important;padding:0 4px;font-size:min(14px,3.7vw);white-space:nowrap}
 .dt h2{font-size:28px}
 .rs li{display:flex;gap:10px;align-items:baseline}.rs li span:first-child{flex:none;width:5.5em;color:var(--sub);font-size:13px}
 .sb .btn{width:100%;margin-top:8px}
@@ -196,7 +196,7 @@ dialog::backdrop{background:#17203f99}
 <p>第105回・2026年度｜非公式ガイド・試作版</p>
 <p>本サイトは個人が制作する非公式ガイドです。大会主催者・各学校とは関係ありません。最新の試合結果・情報は公式サイトでご確認ください。</p>
 <a class="btn" href="https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/">JFA公式の日程・結果</a>
-<p><b>更新日時：2026年12月31日 03:22</b><br>試合結果は12月29日の全試合終了時点</p>
+<p><b>更新日時：2026年12月31日 03:29</b><br>試合結果は12月29日の全試合終了時点</p>
 <p>戦い方と注目選手は、報道で確認できた内容だけを短くまとめています。確認できていない項目は「確認中」としています。</p>
 <p>テレビの放送予定は変わることがあります。最新の番組表もご確認ください。</p>
 <p>参照：<a href="https://www.soccer-king.jp/news/japan/highschool/fixed/2222590.html">サッカーキング</a>、<a href="https://koko-soccer.com/score/4424">高校サッカードットコム</a>、<a href="https://web.gekisaka.jp/live/detail/?4965-4965-lv=">ゲキサカ</a>、<a href="https://soccermama.jp/footies75_06-07_zenpen/">footies!</a>、<a href="https://www.nagasaki-np.co.jp/kijis/?kijiid=cb9f74e8ff434ca49f998952c54f01a5">長崎新聞</a>、<a href="https://newji.jp/match-previews/hs-national-2026-m30-toyamadaiichi-sagahigashi/">NEWDIH</a>、<a href="https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/all-japan-high-school-soccer-tournament-2026-broadcast/bltf7e83afc0282940b">GOAL</a>、<a href="https://spocale.com/blog/koukou-soccer/">スポカレ</a>ほか</p></div></footer>
@@ -264,12 +264,13 @@ const side=x=>typeof x==='number'?win(x):x;
 const win=n=>{const r=RESULT[n];if(!r)return null;return side(by(n)[(r[0]!==r[1]?r[0]>r[1]:r[2]>r[3])?4:5])};
 const label=x=>{const t=side(x);if(t)return t;const a=side(by(x)[4]),b=side(by(x)[5]);
  if(x<33&&a&&b)return a+' か<br>'+b;if(x>44)return `準決勝${x-44}の勝者`;if(x>40)return 'ABCD'[x-41]+'ゾーンの勝者';return `第${x}試合の<br>勝者`};
-const at=m=>{const [a,d]=m[1].split('/').map(Number),[h,i]=m[2].split(':').map(Number);return new Date(a===12?2026:2027,a-1,d,h,i)};
+const at=m=>{const [a,d]=m[1].split('/').map(Number),[h,i]=m[2].split(':').map(Number);return new Date(Date.UTC(a===12?2026:2027,a-1,d,h-9,i))};
 const played=t=>M.filter(m=>RESULT[m[0]]&&(side(m[4])===t||side(m[5])===t));
 const out=t=>played(t).find(m=>win(m[0])!==t);
 const next=t=>out(t)?null:M.find(m=>!RESULT[m[0]]&&(side(m[4])===t||side(m[5])===t));
 const foe=(m,t)=>label(side(m[4])===t?m[5]:m[4]).replace('<br>','');
 const line=(m,t)=>{const r=RESULT[m[0]],l=side(m[4])===t,s=l?r:[r[1],r[0],r[3],r[2]];return `${foe(m,t)}に${s[0]}-${s[1]}${r[2]!=null?`（PK ${s[2]}-${s[3]}）`:''}で${win(m[0])===t?'勝利':'敗退'}`};
+const nb=x=>String(x).replace(/\d+-\d+(-\d+)?/g,'<span class="nb">$&</span>');
 const info=t=>T[t]||[OUT[t]||'','','',''];
 const state=n=>RESULT[n]?'done':LIVE[n]?'live':new Date()>at(by(n))?'wait':'pre';
 
@@ -277,24 +278,24 @@ const state=n=>RESULT[n]?'done':LIVE[n]?'live':new Date()>at(by(n))?'wait':'pre'
 const arrow='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>';
 const Players=p=>p?'<ul class="pl">'+p.split(/、(?![^（]*）)/).map(x=>{const [,pos,name,note]=x.match(/^(GK|DF|MF|FW)?([^（]+)(?:（(.+)）)?$/);const s=[pos,note].filter(Boolean).join('・');return `<li><b>${name}</b>${s?`<small>${s}</small>`:''}</li>`}).join('')+'</ul>':NONE;
 const REG=[['北海道青森岩手宮城秋田山形福島','#2467B3'],['茨城栃木群馬埼玉千葉東京A東京B神奈川','#253ED0'],['山梨長野新潟富山石川福井','#0F7C8A'],['岐阜静岡愛知三重','#C2410C'],['滋賀京都大阪兵庫奈良和歌山','#7A3EB1'],['鳥取島根岡山広島山口','#A16207'],['徳島香川愛媛高知','#15803D'],['福岡佐賀長崎熊本大分宮崎鹿児島沖縄','#BE123C']];
-const Badge=t=>t?`<span class="bd" style="--c:${REG.find(g=>g[0].includes(PREF[t]))[1]}">${PREF[t]}</span>`:'<span class="bd no">?</span>';
+const Col=t=>REG.find(g=>g[0].includes(PREF[t]))[1];
+const Badge=t=>t?`<span class="bd" style="--c:${Col(t)}">${PREF[t]}</span>`:'<span class="bd no">?</span>';
 const flat=x=>label(x).replace('<br>','');
 const pts=(n,i)=>{const r=RESULT[n]||LIVE[n]?.score;return r?`<i>${r[2]!=null?`<small>PK${r[i+2]}</small>`:''}${r[i]}</i>`:''};
 const cls=(n,x)=>{const w=win(n),t=side(x);return w?(t===w?'win':'lose'):''};
-const Match=n=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
- const s=x=>{const t=side(x);return `<div class="${cls(n,x)}">${Badge(t)}<b class="${t?'':'q'}">${label(x)}</b></div>`};
+const Vs=(n,big)=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
+ const s=x=>{const t=side(x);return `<div class="${cls(n,x)}">${Badge(t)}<b class="${t?'':'q'}">${label(x)}</b>${big&&t?`<small>${info(t)[0]}</small>`:''}</div>`};
  const c=(st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:st==='wait'?'':'VS');
- return `<button class="m" data-m="${n}"><span class="vs">${s(m[4])}<div class="c">${c}</div>${s(m[5])}</span><span class="mt"><span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
+ return `<span class="vs">${s(m[4])}<div class="c">${c}</div>${s(m[5])}</span>`};
+const Match=n=>{const m=by(n);return `<button class="m" data-m="${n}">${Vs(n)}<span class="mt"><span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
 const Slots=g=>[...new Set(g.map(m=>m[2]))].map(t=>{const l=g.filter(m=>m[2]===t);return `<div class="slot"><h3>${t}<small>キックオフ</small><small>${l.length}試合</small></h3><div>${l.map(m=>Match(m[0])).join('')}</div></div>`}).join('');
-const Names=n=>{const m=by(n);return `<div class="nm">${[4,5].map((q,i)=>{const t=side(m[q]);return `<div class="${cls(n,m[q])}"><p>${t?PREF[t]:''}<b class="${t?'':'q'}">${flat(m[q])}</b></p>${pts(n,i)}</div>`}).join('')}</div>`};
 const School=t=>{const [n,s,f,p]=info(t),m=next(t),o=out(t);
  return `<article class="tm"><div class="tl">${Badge(t)}<div><h3><button data-t="${t}">${t}</button></h3><p class="s">${n}${o?`　<span class="tag gray">${round(o[0])}で敗退</span>`:''}</p></div></div>
-<div><p class="lb">今季・今大会</p><p class="cl">${f||played(t).map(x=>round(x[0])+'は'+line(x,t)).join('。')||NONE}</p></div><button class="more" aria-expanded="false" hidden>続きを読む</button>
+<div><p class="lb">今季・今大会</p><p class="cl">${nb(f||played(t).map(x=>round(x[0])+'は'+line(x,t)).join('。')||NONE)}</p></div><button class="more" aria-expanded="false" hidden>続きを読む</button>
 ${T[t]?`<div><p class="lb">注目選手</p>${Players(p)}</div>`:''}${m?`<button class="nx" data-m="${m[0]}">次は${m[1]} ${foe(m,t)}戦${arrow}</button>`:''}</article>`};
 
 // ----- 試合日程 -----
-const mid=new Date();mid.setHours(0,0,0,0);
-let day=(DAYS.find(d=>at([0,d[0],'23:59'])>=mid)||DAYS[6])[0],zone=4,filt='in',size=10;
+let day=(DAYS.find(d=>at([0,d[0],'23:59'])>=new Date())||DAYS[6])[0],zone=4,filt='in',size=10;
 const games=()=>{
  $('days').innerHTML=DAYS.map(d=>`<button data-d="${d[0]}" class="${M.every(m=>m[1]!==d[0]||RESULT[m[0]])?'past':''}" aria-pressed="${d[0]===day}">${d[0]}<span>${d[2]}</span></button>`).join('');
  const g=M.filter(m=>m[1]===day).sort((a,b)=>a[2].localeCompare(b[2])||a[0]-b[0]);
@@ -332,27 +333,31 @@ const zoom=v=>{const b=$('board'),k=(b.scrollLeft+b.clientWidth/2)/b.scrollWidth
 const now=()=>{if(zone>3){$('board').scrollLeft=0;return}const c={'12/28':0,'12/29':0,'12/31':1,'1/2':2}[day]??3;$('board').scrollLeft=c*X*size};
 
 // ----- 学校検索 -----
+const norm=x=>x.normalize('NFKC').toLowerCase().replace(/\s/g,'').replace(/﨑/g,'崎').replace(/髙/g,'高').replace(/[齋齊斎]/g,'斉');
+const ask=x=>{const q=norm(x);return q.replace(/(高等学校|高校)$/,'').replace(/^(..)府$|^(...?)県$|^(東京)都$/,'$1$2$3').replace(/^流経/,'流通経済').replace(/^長崎総合科学|^長崎総(?=大)/,'長崎総科').replace(/附属$/,'附')||q};
 const ALL=[...new Set([...Object.keys(T),...Object.keys(PREF)])];
 const clamp=()=>document.querySelectorAll('.cl:not(.open)').forEach(p=>{p.closest('.tm').querySelector('.more').hidden=p.scrollHeight<=p.clientHeight+2});
-const teams=()=>{const q=$('q').value.trim().toLowerCase(),live=ALL.filter(t=>!out(t));
+const teams=()=>{const q=ask($('q').value),live=ALL.filter(t=>!out(t));
  const set={in:live,out:ALL.filter(out),all:ALL};
  $('qx').hidden=!$('q').value;$('filt').hidden=!!q;
  $('filt').innerHTML=[['in','勝ち残り'],['out','敗退'],['all','全出場校']].map(([k,l])=>`<button data-f="${k}" aria-pressed="${k===filt}">${l} ${set[k].length}</button>`).join('');
- const l=q?ALL.filter(t=>(t+PREF[t]+info(t).join('')).toLowerCase().includes(q)):set[filt];
+ const hit=t=>norm(t+' '+PREF[t]).includes(q);
+ const l=q?ALL.filter(t=>hit(t)||norm(info(t).join(' ')).includes(q)).sort((a,b)=>hit(b)-hit(a)):set[filt];
  $('cnt').textContent=q?(l.length?`全48校から${l.length}校が見つかりました`:'見つかりません。学校名の一部や県名でも試してください。'):`${l.length}校を表示中`;
  $('tl').innerHTML=l.map(School).join('');clamp()};
 
 // ----- ボトムシート -----
 const dlg=$('dlg');
 const sheet=(title,name,html)=>{dlg.setAttribute('aria-label',name);dlg.innerHTML=`<div class="grip"><p>${title}</p><button data-x aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>${html}`;
- dlg.style.transform='';if(!dlg.open)dlg.showModal();document.documentElement.classList.add('lock')};
+ dlg.style.transform='';if(!dlg.open){dlg.showModal();try{if(!history.state?.sheet)history.pushState({sheet:1},'')}catch{}}dlg.tabIndex=-1;dlg.focus({preventScroll:true});document.documentElement.classList.add('lock')};
 const compare=n=>{const m=by(n),a=side(m[4]),b=side(m[5]);
- const c=(h,f)=>{const g=t=>t?f(info(t),t):'<span class="wait">対戦校の決定待ち</span>';return `<div class="r two"><h3>${h}</h3><div><div>${g(a)}</div><div>${g(b)}</div></div></div>`};
- const link=a||b?`<div class="r two"><h3>学校の詳細</h3><div>${[a,b].map(t=>`<div>${t?`<button class="btn" data-t="${t}">詳しく見る</button>`:''}</div>`).join('')}</div></div>`:'';
- sheet(`${round(n)}　${m[1]} ${m[2]}　${m[3]}`,'両校の比較',`${Names(n)}<div class="sb" tabindex="0">${TV[n]&&!RESULT[n]?`<div class="r"><h3>テレビ放送</h3><p><b>${TV[n]}</b><br><span class="s">各局の放送地域で見られます。変更の場合あり</span></p></div>`:''}${c('戦い方',i=>i[1]||NONE)}${c('今季と今大会',(i,t)=>i[2]||played(t).map(x=>round(x[0])+'は'+line(x,t)).join('。')||NONE)}${c('注目選手',i=>Players(i[3]))}${c('出場回数',i=>i[0]||NONE)}${link}</div>`)};
-const detail=t=>{const [n,s,f,p]=info(t),m=next(t),pl=played(t),r=(h,x)=>`<div class="r"><h3>${h}</h3>${x}</div>`;
- sheet(`${PREF[t]}代表`,t+'の詳細',`<div class="sh dt"><h2>${t}</h2></div><div class="sb" tabindex="0">${r('戦い方',s||NONE)}${r('今季・今大会',f||(pl.length?'下の試合結果をご覧ください。':NONE))}${pl.length?r('今大会の試合','<ul class="rs">'+pl.map(x=>`<li><span>${round(x[0])}</span><span>${line(x,t)}</span></li>`).join('')+'</ul>'):''}${r('注目選手',Players(p))}${r('出場回数',n||NONE)}${m?r('次の試合',`${round(m[0])}　${m[1]} ${m[2]}　${m[3]}<button class="btn on" data-m="${m[0]}">${foe(m,t)}と比較する</button>`):''}</div>`)};
-dlg.addEventListener('close',()=>document.documentElement.classList.remove('lock'));
+ const c=(h,f)=>a||b?`<div class="r"><h3>${h}</h3>${[a,b].filter(Boolean).map(t=>`<div class="sd"><p class="nm" style="--c:${Col(t)}">${t}</p>${f(info(t),t)}</div>`).join('')}</div>`:'';
+ const link=[a,b].filter(Boolean).map(t=>`<button class="btn" data-t="${t}">${t}を詳しく</button>`).join('');
+ sheet(`${round(n)}　${m[1]} ${m[2]}　${m[3]}`,'両校の比較',`<div class="sh">${Vs(n,1)}</div><div class="sb" tabindex="0">${TV[n]&&!RESULT[n]?`<div class="r"><div class="tvr">${tvi}<b>${TV[n]}</b><span class="s">各局の放送地域で見られます。変更の場合あり</span></div></div>`:''}${a||b?'':'<div class="r"><p>対戦校はまだ決まっていません。</p></div>'}${c('戦い方',i=>`<p>${nb(i[1]||NONE)}</p>`)}${c('今季・今大会',(i,t)=>`<p>${nb(i[2]||played(t).map(x=>round(x[0])+'は'+line(x,t)).join('。')||NONE)}</p>`)}${c('注目選手',i=>Players(i[3]))}${link?`<div class="go">${link}</div>`:''}</div>`)};
+const detail=t=>{const [n,s,f,p]=info(t),m=next(t),pl=played(t),r=(h,x)=>`<div class="r"><h3>${h}</h3><div class="sd">${x}</div></div>`;
+ sheet(`${PREF[t]}代表`,t+'の詳細',`<div class="sh dt">${Badge(t)}<h2>${t}</h2><p class="s">${n}</p></div><div class="sb" tabindex="0">${r('戦い方',nb(s||NONE))}${r('今季・今大会',nb(f)||(pl.length?'下の試合結果をご覧ください。':NONE))}${pl.length?r('今大会の試合','<ul class="rs">'+pl.map(x=>`<li><span>${round(x[0])}</span><span>${nb(line(x,t))}</span></li>`).join('')+'</ul>'):''}${r('注目選手',Players(p))}${m?r('次の試合',`${round(m[0])}　${m[1]} ${m[2]}　${m[3]}<button class="btn on" data-m="${m[0]}">${foe(m,t)}と比較する</button>`):''}</div>`)};
+dlg.addEventListener('close',()=>{document.documentElement.classList.remove('lock');try{if(history.state?.sheet)history.back()}catch{}});
+addEventListener('popstate',()=>{if(dlg.open)dlg.close()});
 let y0=null;
 dlg.addEventListener('pointerdown',e=>{if(e.target.closest('.grip')&&!e.target.closest('button')){y0=e.clientY;dlg.setPointerCapture(e.pointerId)}});
 dlg.addEventListener('pointermove',e=>{if(y0!=null)dlg.style.transform=`translateY(${Math.max(0,e.clientY-y0)}px)`});
