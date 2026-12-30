@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <title>全国高校サッカー選手権大会｜非公式ガイド</title>
-<meta name="claude:search" content="第105回全国高校サッカー選手権の非公式ガイド。日付ごとの試合カードと結果、48校全体とゾーン別の拡大縮小できるトーナメント表、出場校の戦い方・成績・注目選手の検索ができる。試合をタップするとボトムシートで両校を左右に比較できる。青い見出し部に決勝までの日程をつなぐ線を置き、試合を時刻順の速報盤として並べたスマホ向けページ。">
+<meta name="claude:search" content="第105回全国高校サッカー選手権の非公式ガイド。日付ごとの試合カードと結果、48校全体とゾーン別の拡大縮小できるトーナメント表、出場校の戦い方・成績・注目選手の検索ができる。試合をタップするとボトムシートで両校を左右に比較できる。青い見出し部に決勝までの日程をつなぐ線を置き、試合を県名のペナントが左右に向き合うカードで並べたスマホ向けページ。">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="第105回全国高校サッカー選手権の試合日程・結果、トーナメント表、出場校の戦い方と注目選手がわかる非公式ガイド">
 <meta property="og:title" content="全国高校サッカー選手権大会｜非公式ガイド"><meta property="og:description" content="試合日程・結果、トーナメント表、両校の比較をスマホで"><meta property="og:type" content="website">
@@ -12,8 +12,8 @@
 <style>
 /* 1. デザイントークン */
 :root{color-scheme:light;
---blue:#253ED0;--yellow:#F9D94A;--navy:#111827;--bg:#FFFFFF;--white:#FFFFFF;--sub:#63697A;--border:#D5DAE8;--success:#16845B;--disabled:#A5AFC2;--tint:#EDF0FD;--num:"Barlow Condensed","Noto Sans JP",sans-serif;
---r-card:4px;--r-btn:4px;--pad:16px;--gap:28px;--shadow:none}
+--blue:#253ED0;--yellow:#F9D94A;--navy:#111827;--bg:#EEF1F8;--white:#FFFFFF;--sub:#63697A;--border:#D5DAE8;--success:#16845B;--disabled:#A5AFC2;--tint:#EDF0FD;--num:"Barlow Condensed","Noto Sans JP",sans-serif;
+--r-card:10px;--r-btn:8px;--pad:16px;--gap:28px;--shadow:none}
 /* 2. 基本 */
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}html.lock{overflow:hidden}
@@ -29,21 +29,24 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .seg button{flex:1 1 auto;min-height:44px;padding:0 2px;border:0;background:none;color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
 .seg button+button{border-left:1px solid #ffffff8c}.seg button[aria-pressed=true]{background:var(--yellow);color:var(--navy);font-weight:900}
 .hd :focus-visible{outline-color:var(--yellow);outline-offset:-3px}
-/* 速報盤：左に時刻、右に2校を縦に積む */
-.slot{display:grid;grid-template-columns:66px minmax(0,1fr);border-top:3px solid var(--navy)}
-.slot>h3{font:700 31px/1 var(--num);padding-top:13px;color:var(--blue)}
-.slot>h3 span{position:sticky;top:13px}
-.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));column-gap:32px}
-.m{display:block;width:100%;padding:11px 0 12px;border:0;border-bottom:1px solid var(--border);background:none;text-align:left}
-.t{display:grid;grid-template-columns:3.7em minmax(0,1fr) auto;align-items:center;min-height:32px;font-size:12px}
-.t>span{color:var(--sub);white-space:nowrap}
-.t b{font-size:19px;font-weight:900;line-height:1.35;white-space:nowrap}.t b.q{font-size:14px;font-weight:700;color:var(--sub);white-space:normal}
-.t i{font:700 27px/30px var(--num);min-width:34px;padding:0 6px;text-align:center}.t i small{font:700 12px/1 "Noto Sans JP",sans-serif;margin-right:6px}
-.t.win i{background:var(--yellow)}.t.lose b,.t.lose i{color:var(--sub);font-weight:400}
-.t:has(.q){grid-template-columns:0 minmax(0,1fr) auto}.t:has(.q)~.mt{padding-left:0}
-.mt{display:block;margin-top:4px;padding-left:3.7em;font-size:12px;line-height:1.55;color:var(--sub)}
-.mt .air{display:flex;gap:5px;color:var(--navy);font-weight:700}.mt .air svg{width:15px;height:15px;margin-top:2px;color:var(--blue)}
-.m:active{background:var(--tint)}@media(hover:hover){.m:hover b{color:var(--blue)}}
+/* ペナント（県名） */
+.bd{flex:none;display:grid;place-items:center;width:52px;height:50px;padding-bottom:10px;color:#fff;font-size:13px;font-weight:900;line-height:1;letter-spacing:-.03em;background:var(--c);clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
+.bd.no{background:#C9D0E0;color:var(--navy);font-size:17px}
+/* 試合カード */
+.slot>h3{display:flex;align-items:baseline;gap:8px;margin:0 2px 10px;font:700 30px/1.1 var(--num)}
+.slot>h3 small{font:700 13px/1.4 "Noto Sans JP",sans-serif}.slot>h3 small+small{margin-left:auto;font-weight:400;color:var(--sub)}
+.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.m{display:flex;flex-direction:column;width:100%;padding:0;border:1px solid var(--border);border-radius:var(--r-card);background:var(--white);color:var(--navy);overflow:hidden}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) 82px minmax(0,1fr);align-items:center;width:100%;padding:14px 6px 12px;flex:1}
+.vs>div{display:flex;flex-direction:column;align-items:center;gap:6px}
+.vs b{font-size:min(18px,4.7vw);font-weight:900;line-height:1.35;white-space:nowrap}.vs b.q{font-size:13px;font-weight:700;color:var(--sub);white-space:normal}
+.vs .lose b{font-weight:400;color:var(--sub)}.vs .lose .bd{opacity:.45}
+.vs .c{gap:4px;font:700 25px/1.1 var(--num);color:var(--blue)}.vs .c .tag{font-family:"Noto Sans JP",sans-serif}
+.sc{display:flex;gap:4px}.sc i{font:700 32px/40px var(--num);min-width:36px;padding:0 5px;border-radius:5px;background:var(--bg);color:var(--sub);text-align:center}.sc i.win{background:var(--yellow);color:var(--navy)}
+.vs .c small{font:700 12px/1.4 "Noto Sans JP",sans-serif;color:var(--sub)}
+.mt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;width:100%;padding:7px 10px 8px;border-top:1px solid var(--border);font-size:13px;line-height:1.55}
+.air{display:flex;align-items:center;gap:5px;font-weight:700}.air svg{width:16px;height:16px;color:var(--blue)}
+.m:active{background:var(--tint)}@media(hover:hover){.m:hover{border-color:var(--blue)}}
 a{color:var(--blue)}button,input{font:inherit;color:inherit;letter-spacing:inherit}
 button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--navy);outline-offset:2px}
@@ -95,7 +98,7 @@ main{padding-block:0 36px}
 .tv{display:flex;align-items:center;gap:18px;flex-wrap:wrap;line-height:1.5}
 .tv b{font-weight:900}.tv a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
 .tvd{font-size:13px;color:var(--sub);margin-bottom:16px}
-#list .slot+.slot{margin-top:22px}
+#list .slot+.slot{margin-top:28px}
 </style>
 <section id="v-games" aria-label="試合日程"><div class="hd"><div class="ttl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="16.500" rx="3"/><path d="M3 9.500h18M8 2.500v4M16 2.500v4M8 14h3M14 14h2M8 17.500h3"/></svg><h2>試合日程</h2><p class="s">第105回<br>2026年度</p></div><div id="days"></div></div>
 <div class="tv"><b>全試合を無料でライブ配信</b><a href="https://tver.jp/series/srx2vcpsw5">TVer</a><a href="https://sportsbull.jp/">スポーツブル</a></div>
@@ -126,7 +129,7 @@ main{padding-block:0 36px}
 .final>svg{position:absolute;right:-70px;top:-90px;width:340px;stroke:#fff;fill:none;stroke-width:2;opacity:.14}
 .final>*{position:relative}.final .en{color:var(--yellow);font:800 32px/1.1 var(--num)}
 .final h2{margin-top:6px}.final h2{color:#fff}.final h3{font-size:16px;font-weight:700;margin:22px 0 10px}
-.final .slot>h3{font:700 31px/1 var(--num);margin:0;padding-top:13px;color:var(--blue)}.final .slot{background:#fff;color:var(--navy);padding:0 14px;border-top:4px solid var(--yellow)}.final .m:last-child{border-bottom:0}.final .slot+.slot{border-top:1px solid var(--border)}
+.final .slot>h3{margin:0 2px 8px;color:#fff;font:700 26px/1.1 var(--num)}.final .slot>h3 small+small{display:none}.final .slot+.slot{margin-top:16px}
 </style>
 <section id="v-bracket" aria-label="トーナメント" hidden><div class="hd"><div class="ttl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H3.500V7A3.500 3.500 0 0 0 7 10.500M17 5.500h3.500V7a3.500 3.500 0 0 1-3.500 3.500M12 14v4M8 21h8M9.500 18h5V21h-5z"/></svg><h2>トーナメント</h2></div><div class="seg" id="zones"></div></div>
 <div class="head"><div><h2 id="zt"></h2><p class="s">横にスクロール可</p></div><div class="zoom"><button class="btn" id="zo" aria-label="縮小"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button class="btn" id="zf">画面幅</button><button class="btn" id="zi" aria-label="拡大"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div></div>
@@ -140,18 +143,18 @@ main{padding-block:0 36px}
 #q:focus{outline:3px solid var(--yellow);outline-offset:0}#q::-webkit-search-cancel-button{display:none}
 #qx{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;display:grid;place-items:center;color:var(--sub)}
 #cnt{margin:8px 0 12px}
-#tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:36px}
-.tm{position:relative;display:flex;flex-direction:column;gap:9px;padding:14px 0 12px;border-top:3px solid var(--navy)}
-.tm h3{font-size:23px;font-weight:900;line-height:1.3}
+#tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.tm{position:relative;display:flex;flex-direction:column;gap:12px;padding:0 16px 16px;border:1px solid var(--border);border-radius:var(--r-card);background:var(--white);overflow:hidden}
+.tl{display:flex;align-items:flex-start;gap:12px;margin:0 -16px;padding:0 16px 12px;border-bottom:1px solid var(--border)}
+.tl .bd{width:58px;height:62px;font-size:14px;padding-bottom:8px}.tl>div{padding-top:10px}
+.tm h3{font-size:22px;font-weight:900;line-height:1.3}
 .tm h3 button{all:unset;cursor:pointer}.tm h3 button::after{content:"";position:absolute;inset:0}
-.tm h3 button:focus-visible::after{outline:3px solid var(--navy)}
-.tl{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px}.tl .s:last-child{margin-left:auto}
-.rw{display:grid;grid-template-columns:66px minmax(0,1fr)}
-.lb{font-size:12px;font-weight:700;color:var(--blue);line-height:1.5;padding-top:3px}
+.tm h3 button:focus-visible::after{outline:3px solid var(--navy);outline-offset:-3px}
+.lb{font-size:12px;font-weight:700;color:var(--blue);line-height:1.5;margin-bottom:3px}
 .cl{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cl.open{display:block}
-.more{position:relative;z-index:1;align-self:flex-start;border:0;background:none;color:var(--blue);font-weight:700;min-height:44px;margin:-10px 0 -8px 58px;padding:0 8px}
+.more{position:relative;z-index:1;align-self:flex-start;border:0;background:none;color:var(--blue);font-weight:700;min-height:44px;margin:-14px 0 -10px -8px;padding:0 8px}
 .pl li{line-height:1.5}.pl li+li{margin-top:6px}.pl b{font-weight:700}.pl small{font-size:13px;color:var(--sub);margin-left:6px}
-.nx{position:relative;z-index:1;align-self:flex-start;margin-left:58px;min-height:44px;padding:0 8px;border:0;background:none;color:var(--blue);font-weight:700;display:flex;align-items:center;gap:6px}.nx svg{width:17px;height:17px}
+.nx{position:relative;z-index:1;margin-top:auto;width:100%;min-height:48px;border:0;border-radius:var(--r-btn);background:var(--tint);color:var(--blue);font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px}.nx svg{width:17px;height:17px}
 .wait{color:var(--sub)}
 </style>
 <section id="v-teams" aria-label="学校を探す" hidden><div class="hd"><div class="ttl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-4.500L19 10v11M12 5.500V2h4v2h-4M10 21v-5h4v5M8.500 12.500h1M14.500 12.500h1"/></svg><h2>学校を探す</h2></div>
@@ -163,7 +166,7 @@ main{padding-block:0 36px}
 footer{background:var(--white);border-top:1px solid var(--border);padding:24px 0 calc(96px + env(safe-area-inset-bottom));font-size:13px;color:var(--sub)}
 footer p+p{margin-top:10px}footer b{color:var(--navy)}
 footer .btn{margin:14px 0}
-.ct{background:#fff;padding:0;border:0;box-shadow:none;margin-bottom:24px;color:var(--navy);font-size:15px;scroll-margin-top:66px}.ct h2{margin-bottom:8px}.ct .btn{margin:14px 0 0}
+.ct{background:none;padding:0;border:0;box-shadow:none;margin-bottom:24px;color:var(--navy);font-size:15px;scroll-margin-top:66px}.ct h2{margin-bottom:8px}.ct .btn{margin:14px 0 0}
 dialog{border:0;padding:0;width:min(720px,100%);max-width:100%;max-height:92vh;max-height:92dvh;margin:auto auto 0;border-radius:0;background:var(--white);color:var(--navy);overflow:hidden}
 dialog[open]{display:flex;flex-direction:column;animation:up .25s ease-out}
 @keyframes up{from{transform:translateY(60%)}}
@@ -192,7 +195,7 @@ dialog::backdrop{background:#17203f99}
 <p>第105回・2026年度｜非公式ガイド・試作版</p>
 <p>本サイトは個人が制作する非公式ガイドです。大会主催者・各学校とは関係ありません。最新の試合結果・情報は公式サイトでご確認ください。</p>
 <a class="btn" href="https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/">JFA公式の日程・結果</a>
-<p><b>更新日時：2026年12月31日 03:12</b><br>試合結果は12月29日の全試合終了時点</p>
+<p><b>更新日時：2026年12月31日 03:16</b><br>試合結果は12月29日の全試合終了時点</p>
 <p>戦い方と注目選手は、報道で確認できた内容だけを短くまとめています。確認できていない項目は「確認中」としています。</p>
 <p>テレビの放送予定は変わることがあります。最新の番組表もご確認ください。</p>
 <p>参照：<a href="https://www.soccer-king.jp/news/japan/highschool/fixed/2222590.html">サッカーキング</a>、<a href="https://koko-soccer.com/score/4424">高校サッカードットコム</a>、<a href="https://web.gekisaka.jp/live/detail/?4965-4965-lv=">ゲキサカ</a>、<a href="https://soccermama.jp/footies75_06-07_zenpen/">footies!</a>、<a href="https://www.nagasaki-np.co.jp/kijis/?kijiid=cb9f74e8ff434ca49f998952c54f01a5">長崎新聞</a>、<a href="https://newji.jp/match-previews/hs-national-2026-m30-toyamadaiichi-sagahigashi/">NEWDIH</a>、<a href="https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/all-japan-high-school-soccer-tournament-2026-broadcast/bltf7e83afc0282940b">GOAL</a>、<a href="https://spocale.com/blog/koukou-soccer/">スポカレ</a>ほか</p></div></footer>
@@ -272,17 +275,21 @@ const state=n=>RESULT[n]?'done':LIVE[n]?'live':new Date()>at(by(n))?'wait':'pre'
 // ----- 部品 -----
 const arrow='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>';
 const Players=p=>p?'<ul class="pl">'+p.split(/、(?![^（]*）)/).map(x=>{const [,pos,name,note]=x.match(/^(GK|DF|MF|FW)?([^（]+)(?:（(.+)）)?$/);const s=[pos,note].filter(Boolean).join('・');return `<li><b>${name}</b>${s?`<small>${s}</small>`:''}</li>`}).join('')+'</ul>':NONE;
+const REG=[['北海道青森岩手宮城秋田山形福島','#2467B3'],['茨城栃木群馬埼玉千葉東京A東京B神奈川','#253ED0'],['山梨長野新潟富山石川福井','#0F7C8A'],['岐阜静岡愛知三重','#C2410C'],['滋賀京都大阪兵庫奈良和歌山','#7A3EB1'],['鳥取島根岡山広島山口','#A16207'],['徳島香川愛媛高知','#15803D'],['福岡佐賀長崎熊本大分宮崎鹿児島沖縄','#BE123C']];
+const Badge=t=>t?`<span class="bd" style="--c:${REG.find(g=>g[0].includes(PREF[t]))[1]}">${PREF[t]}</span>`:'<span class="bd no">?</span>';
 const flat=x=>label(x).replace('<br>','');
 const pts=(n,i)=>{const r=RESULT[n]||LIVE[n]?.score;return r?`<i>${r[2]!=null?`<small>PK${r[i+2]}</small>`:''}${r[i]}</i>`:''};
 const cls=(n,x)=>{const w=win(n),t=side(x);return w?(t===w?'win':'lose'):''};
-const Match=n=>{const m=by(n),st=state(n);
- return `<button class="m" data-m="${n}">${[4,5].map((q,i)=>{const t=side(m[q]);return `<span class="t ${cls(n,m[q])}"><span>${t?PREF[t]:''}</span><b class="${t?'':'q'}">${flat(m[q])}</b>${pts(n,i)}</span>`}).join('')}<span class="mt">${st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span> `:st==='wait'?'<span class="tag gray">結果待ち</span> ':''}${m[3]}${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
-const Slots=g=>[...new Set(g.map(m=>m[2]))].map(t=>`<div class="slot"><h3><span>${t}</span></h3><div>${g.filter(m=>m[2]===t).map(m=>Match(m[0])).join('')}</div></div>`).join('');
+const Match=n=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
+ const s=x=>{const t=side(x);return `<div class="${cls(n,x)}">${Badge(t)}<b class="${t?'':'q'}">${label(x)}</b></div>`};
+ const c=(st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:st==='wait'?'':'VS');
+ return `<button class="m" data-m="${n}"><span class="vs">${s(m[4])}<div class="c">${c}</div>${s(m[5])}</span><span class="mt"><span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
+const Slots=g=>[...new Set(g.map(m=>m[2]))].map(t=>{const l=g.filter(m=>m[2]===t);return `<div class="slot"><h3>${t}<small>キックオフ</small><small>${l.length}試合</small></h3><div>${l.map(m=>Match(m[0])).join('')}</div></div>`}).join('');
 const Names=n=>{const m=by(n);return `<div class="nm">${[4,5].map((q,i)=>{const t=side(m[q]);return `<div class="${cls(n,m[q])}"><p>${t?PREF[t]:''}<b class="${t?'':'q'}">${flat(m[q])}</b></p>${pts(n,i)}</div>`}).join('')}</div>`};
 const School=t=>{const [n,s,f,p]=info(t),m=next(t),o=out(t);
- return `<article class="tm"><div class="tl"><h3><button data-t="${t}">${t}</button></h3><span class="s">${PREF[t]}</span>${o?`<span class="tag gray">${round(o[0])}で敗退</span>`:''}<span class="s">${n}</span></div>
-<div class="rw"><p class="lb">今季・<br>今大会</p><p class="cl">${f||played(t).map(x=>round(x[0])+'は'+line(x,t)).join('。')||NONE}</p></div><button class="more" aria-expanded="false" hidden>続きを読む</button>
-${T[t]?`<div class="rw"><p class="lb">注目選手</p>${Players(p)}</div>`:''}${m?`<button class="nx" data-m="${m[0]}">次は${m[1]} ${foe(m,t)}戦${arrow}</button>`:''}</article>`};
+ return `<article class="tm"><div class="tl">${Badge(t)}<div><h3><button data-t="${t}">${t}</button></h3><p class="s">${n}${o?`　<span class="tag gray">${round(o[0])}で敗退</span>`:''}</p></div></div>
+<div><p class="lb">今季・今大会</p><p class="cl">${f||played(t).map(x=>round(x[0])+'は'+line(x,t)).join('。')||NONE}</p></div><button class="more" aria-expanded="false" hidden>続きを読む</button>
+${T[t]?`<div><p class="lb">注目選手</p>${Players(p)}</div>`:''}${m?`<button class="nx" data-m="${m[0]}">次は${m[1]} ${foe(m,t)}戦${arrow}</button>`:''}</article>`};
 
 // ----- 試合日程 -----
 const mid=new Date();mid.setHours(0,0,0,0);
