@@ -35,7 +35,7 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 /* 試合カード */
 .slot>h3{display:flex;align-items:baseline;gap:8px;margin:0 2px 7px;font:700 30px/1.1 var(--num)}
 .slot>h3 small{font:700 13px/1.4 "Noto Sans JP",sans-serif}.slot>h3 small+small{margin-left:auto;font-weight:400;color:var(--sub)}
-.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:8px}
+.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:6px}
 .m{display:flex;flex-direction:column;width:100%;padding:0;border:1px solid var(--border);border-radius:var(--r-card);background:var(--white);color:var(--navy);overflow:hidden}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) 82px minmax(0,1fr);align-items:center;width:100%;padding:8px 6px 6px;flex:1}.vs .bd{width:58px;height:25px;padding-bottom:4px;font-size:12px;clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%)}
 .vs>div{display:flex;flex-direction:column;align-items:center;gap:1px}
@@ -46,6 +46,9 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .vs .c small{font:700 12px/1.4 "Noto Sans JP",sans-serif;color:var(--sub)}
 .mt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;width:100%;padding:3px 10px 4px;border-top:1px solid var(--border);font-size:12px;line-height:1.6}
 .air{display:flex;align-items:center;gap:5px;font-weight:700}.air svg{width:16px;height:16px;color:var(--blue)}
+.m .vs{grid-template-columns:minmax(0,1fr) 100px minmax(0,1fr);padding:4px 6px}.m .vs .bd{height:23px}.m .vs .c{gap:1px}.m .sc i{font-size:27px;line-height:30px}
+.m .vs .c small{font-size:12px;line-height:14px}.m .vs .c .v{font-size:11px;font-weight:400;white-space:nowrap}
+@media(max-width:359px){.m .vs{grid-template-columns:minmax(0,1fr) 78px minmax(0,1fr)}.m .vs .c .v{white-space:normal;text-align:center}}
 .m:active{background:var(--tint)}@media(hover:hover){.m:hover{border-color:var(--blue)}}
 a{color:var(--blue)}button,input{font:inherit;color:inherit;letter-spacing:inherit}
 button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -204,7 +207,7 @@ dialog::backdrop{background:#17203f99}
 <p>第105回・2026年度｜非公式ガイド・試作版</p>
 <p>本サイトは個人が制作する非公式ガイドです。大会主催者・各学校とは関係ありません。最新の試合結果・情報は公式サイトでご確認ください。</p>
 <a class="btn" href="https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/">JFA公式の日程・結果</a>
-<p><b>更新日時：2026年12月31日 16:25</b><br>試合結果は12月31日の2回戦（全16試合）終了時点</p>
+<p><b>更新日時：2026年12月31日 16:53</b><br>試合結果は12月31日の2回戦（全16試合）終了時点</p>
 <p>戦い方と注目選手は、報道で確認できた内容だけを短くまとめています。確認できていない項目は「確認中」としています。</p>
 <p>テレビの放送予定は変わることがあります。最新の番組表もご確認ください。</p>
 <p>参照：<a href="https://www.soccer-king.jp/news/japan/highschool/fixed/2222590.html">サッカーキング</a>、<a href="https://koko-soccer.com/score/4424">高校サッカードットコム</a>、<a href="https://web.gekisaka.jp/live/detail/?4965-4965-lv=">ゲキサカ</a>、<a href="https://soccermama.jp/footies75_06-07_zenpen/">footies!</a>、<a href="https://www.nagasaki-np.co.jp/kijis/?kijiid=cb9f74e8ff434ca49f998952c54f01a5">長崎新聞</a>、<a href="https://newji.jp/match-previews/hs-national-2026-m30-toyamadaiichi-sagahigashi/">NEWDIH</a>、<a href="https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/all-japan-high-school-soccer-tournament-2026-broadcast/bltf7e83afc0282940b">GOAL</a>、<a href="https://spocale.com/blog/koukou-soccer/">スポカレ</a>ほか</p></div></footer>
@@ -327,11 +330,11 @@ const Badge=t=>t?`<span class="bd" style="--c:${Col(t)}">${PREF[t]}</span>`:'<sp
 const flat=x=>label(x).replace('<br>','');
 const pts=(n,i)=>{const r=RESULT[n]||LIVE[n]?.score;return r?`<i>${r[2]!=null?`<small>PK${r[i+2]}</small>`:''}${r[i]}</i>`:''};
 const cls=(n,x)=>{const w=win(n),t=side(x);return w?(t===w?'win':'lose'):''};
-const Vs=(n,big)=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
+const Vs=(n,big,v)=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
  const s=x=>{const t=side(x);return `<div class="${cls(n,x)}">${Badge(t)}<b class="${t?'':'q'}">${label(x)}</b>${big&&t?`<small>${info(t)[0]}</small>`:''}</div>`};
  const c=(st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:st==='wait'?'':'VS');
- return `<span class="vs">${s(m[4])}<div class="c">${c}</div>${s(m[5])}</span>`};
-const Match=n=>{const m=by(n);return `<button class="m" data-m="${n}">${Vs(n)}<span class="mt"><span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
+ return `<span class="vs">${s(m[4])}<div class="c">${c}${v?`<small class="v">${v}</small>`:''}</div>${s(m[5])}</span>`};
+const Match=n=>{const m=by(n);return `<button class="m" data-m="${n}">${Vs(n,0,m[3])}${TV[n]&&!RESULT[n]?`<span class="mt"><span class="air">${tvi}${TV[n]}</span></span>`:''}</button>`};
 const Slots=g=>[...new Set(g.map(m=>m[2]))].map(t=>{const l=g.filter(m=>m[2]===t);return `<div class="slot"><h3>${t}<small>キックオフ</small><small>${l.length}試合</small></h3><div>${l.map(m=>Match(m[0])).join('')}</div></div>`}).join('');
 const School=t=>{const [n,s,f,p]=info(t),m=next(t),o=out(t);
  return `<article class="tm"><div class="tl">${Badge(t)}<div><h3><button data-t="${t}">${t}</button></h3><p class="s">${n}${o?`　<span class="tag gray">${round(o[0])}で敗退</span>`:''}</p></div></div>
