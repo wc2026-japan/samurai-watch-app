@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:15:07.021Z",
+  "updatedAt": "2026-12-31T06:00:42.444Z",
   "competitions": [
     {
       "code": "PL",
@@ -49,17 +49,17 @@
         },
         {
           "position": 4,
-          "teamId": 58,
-          "team": "アストン・ヴィラ",
-          "crest": "https://crests.football-data.org/58.png",
+          "teamId": 64,
+          "team": "リヴァプール",
+          "crest": "https://crests.football-data.org/64.png",
           "playedGames": 18,
-          "won": 8,
-          "draw": 7,
+          "won": 9,
+          "draw": 6,
           "lost": 3,
-          "goalDifference": 9,
-          "points": 31,
+          "goalDifference": 10,
+          "points": 33,
           "jpPlayers": [
-            "鈴木 彩艶"
+            "遠藤 航"
           ]
         },
         {
@@ -79,21 +79,6 @@
         },
         {
           "position": 6,
-          "teamId": 64,
-          "team": "リヴァプール",
-          "crest": "https://crests.football-data.org/64.png",
-          "playedGames": 18,
-          "won": 8,
-          "draw": 6,
-          "lost": 4,
-          "goalDifference": 6,
-          "points": 30,
-          "jpPlayers": [
-            "遠藤 航"
-          ]
-        },
-        {
-          "position": 7,
           "teamId": 402,
           "team": "ブレントフォード",
           "crest": "https://crests.football-data.org/402.png",
@@ -101,12 +86,12 @@
           "won": 7,
           "draw": 8,
           "lost": 3,
-          "goalDifference": 13,
+          "goalDifference": 14,
           "points": 29,
           "jpPlayers": []
         },
         {
-          "position": 8,
+          "position": 7,
           "teamId": 61,
           "team": "チェルシー",
           "crest": "https://crests.football-data.org/61.png",
@@ -114,9 +99,24 @@
           "won": 9,
           "draw": 2,
           "lost": 7,
-          "goalDifference": 4,
+          "goalDifference": 7,
           "points": 29,
           "jpPlayers": []
+        },
+        {
+          "position": 8,
+          "teamId": 58,
+          "team": "アストン・ヴィラ",
+          "crest": "https://crests.football-data.org/58.png",
+          "playedGames": 18,
+          "won": 7,
+          "draw": 7,
+          "lost": 4,
+          "goalDifference": 5,
+          "points": 28,
+          "jpPlayers": [
+            "鈴木 彩艶"
+          ]
         },
         {
           "position": 9,
@@ -140,7 +140,7 @@
           "won": 7,
           "draw": 5,
           "lost": 6,
-          "goalDifference": 0,
+          "goalDifference": 1,
           "points": 26,
           "jpPlayers": []
         },
@@ -233,7 +233,7 @@
           "won": 5,
           "draw": 1,
           "lost": 12,
-          "goalDifference": -20,
+          "goalDifference": -21,
           "points": 16,
           "jpPlayers": []
         },
@@ -259,7 +259,7 @@
           "won": 3,
           "draw": 4,
           "lost": 11,
-          "goalDifference": -17,
+          "goalDifference": -18,
           "points": 13,
           "jpPlayers": [
             "冨安 健洋",
@@ -275,7 +275,7 @@
           "won": 3,
           "draw": 4,
           "lost": 11,
-          "goalDifference": -18,
+          "goalDifference": -21,
           "points": 13,
           "jpPlayers": [
             "前田 大然"
@@ -714,7 +714,7 @@
           "position": 13,
           "teamId": 535,
           "team": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "playedGames": 14,
           "won": 3,
           "draw": 6,
