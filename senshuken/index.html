@@ -33,9 +33,9 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .bd{flex:none;display:grid;place-items:center;width:52px;height:50px;padding-bottom:10px;color:#fff;font-size:13px;font-weight:900;line-height:1;letter-spacing:-.03em;background:var(--c);clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
 .bd.no{background:#C9D0E0;color:var(--navy);font-size:17px}
 /* 試合カード */
-.slot>h3{display:flex;align-items:baseline;gap:8px;margin:0 2px 5px;font:700 28px/1.1 var(--num)}
+.slot>h3{display:flex;align-items:baseline;gap:8px;margin:0 2px 7px;font:700 30px/1.1 var(--num)}
 .slot>h3 small{font:700 13px/1.4 "Noto Sans JP",sans-serif}.slot>h3 small+small{margin-left:auto;font-weight:400;color:var(--sub)}
-.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:6px}
+.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:8px}
 .m{display:flex;flex-direction:column;width:100%;padding:0;border:1px solid var(--border);border-radius:var(--r-card);background:var(--white);color:var(--navy);overflow:hidden}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) 82px minmax(0,1fr);align-items:center;width:100%;padding:8px 6px 6px;flex:1}.vs .bd{width:58px;height:25px;padding-bottom:4px;font-size:12px;clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%)}
 .vs>div{display:flex;flex-direction:column;align-items:center;gap:1px}
@@ -46,13 +46,6 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .vs .c small{font:700 12px/1.4 "Noto Sans JP",sans-serif;color:var(--sub)}
 .mt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;width:100%;padding:3px 10px 4px;border-top:1px solid var(--border);font-size:12px;line-height:1.6}
 .air{display:flex;align-items:center;gap:5px;font-weight:700}.air svg{width:16px;height:16px;color:var(--blue)}
-/* 一覧は8試合が1画面に収まる高さにする（県名と校名を横並び） */
-.m{container-type:inline-size}.m .vs{grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr);padding:5px 4px 0}
-.m .vs>div{flex-direction:row;justify-content:center;gap:4px}.m .vs>div:first-child{justify-content:flex-start}.m .vs>div:last-child{flex-direction:row-reverse;justify-content:flex-start}
-.m .vs>div:not(.c) b{flex:1;text-align:center;font-size:clamp(14px,calc((50cqw - 79px)/6),17px)}.m .vs b.q{font-size:12px!important}.m .vs .bd{width:36px;height:24px;font-size:11px}.m .vs .bd.no{display:none}
-.m .sc i{min-width:32px;padding:0 3px;font-size:26px;line-height:30px}
-.m .mt{align-items:center;gap:0 10px;padding:1px 8px 4px;border-top:0;line-height:1.5}.m .mt .tag{padding:0 8px;line-height:1.5}
-@media(max-width:359px){.m .vs>div:not(.c){flex-direction:column!important;gap:0}.m .vs .bd{height:18px;padding-bottom:3px}.m .vs>div:not(.c) b{line-height:1.3}}
 .m:active{background:var(--tint)}@media(hover:hover){.m:hover{border-color:var(--blue)}}
 a{color:var(--blue)}button,input{font:inherit;color:inherit;letter-spacing:inherit}
 button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -211,7 +204,7 @@ dialog::backdrop{background:#17203f99}
 <p>第105回・2026年度｜非公式ガイド・試作版</p>
 <p>本サイトは個人が制作する非公式ガイドです。大会主催者・各学校とは関係ありません。最新の試合結果・情報は公式サイトでご確認ください。</p>
 <a class="btn" href="https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/">JFA公式の日程・結果</a>
-<p><b>更新日時：2026年12月31日 15:01</b><br>試合結果は12月31日の第1試合（12:05開始の8試合）終了時点</p>
+<p><b>更新日時：2026年12月31日 16:25</b><br>試合結果は12月31日の2回戦（全16試合）終了時点</p>
 <p>戦い方と注目選手は、報道で確認できた内容だけを短くまとめています。確認できていない項目は「確認中」としています。</p>
 <p>テレビの放送予定は変わることがあります。最新の番組表もご確認ください。</p>
 <p>参照：<a href="https://www.soccer-king.jp/news/japan/highschool/fixed/2222590.html">サッカーキング</a>、<a href="https://koko-soccer.com/score/4424">高校サッカードットコム</a>、<a href="https://web.gekisaka.jp/live/detail/?4965-4965-lv=">ゲキサカ</a>、<a href="https://soccermama.jp/footies75_06-07_zenpen/">footies!</a>、<a href="https://www.nagasaki-np.co.jp/kijis/?kijiid=cb9f74e8ff434ca49f998952c54f01a5">長崎新聞</a>、<a href="https://newji.jp/match-previews/hs-national-2026-m30-toyamadaiichi-sagahigashi/">NEWDIH</a>、<a href="https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/all-japan-high-school-soccer-tournament-2026-broadcast/bltf7e83afc0282940b">GOAL</a>、<a href="https://spocale.com/blog/koukou-soccer/">スポカレ</a>ほか</p></div></footer>
@@ -221,7 +214,7 @@ dialog::backdrop{background:#17203f99}
 {
 // ===== 結果の更新はここだけ： 試合番号:[左の得点, 右の得点, 左PK, 右PK] =====
 const RESULT={1:[0,0,1,4],2:[2,1],3:[1,0],4:[3,2],5:[1,1,5,6],6:[10,0],7:[6,2],8:[0,2],9:[0,1],10:[4,1],11:[2,2,4,2],12:[0,2],13:[2,0],14:[0,3],15:[1,0],16:[0,1],
-18:[1,6],20:[2,2,4,1],22:[0,2],24:[0,2],25:[6,1],28:[0,2],29:[4,1],31:[0,2]};
+17:[2,0],18:[1,6],19:[0,1],20:[2,2,4,1],21:[4,1],22:[0,2],23:[1,1,2,4],24:[0,2],25:[6,1],26:[3,1],27:[1,1,1,3],28:[0,2],29:[4,1],30:[1,1,2,4],31:[0,2],32:[3,3,1,3]};
 // 試合番号,日付,時刻,会場,左,右（数字は「その試合の勝者」）
 const TD='等々力',MZ='三ツ沢',FA='フクダ電子アリーナ',KH='柏の葉',ST='埼玉スタジアム',NK='NACK5大宮',NG='西が丘',KM='駒沢',KR='国立競技場';
 const M=[[1,'12/28','14:30',KR,'堀越','三重'],[2,'12/29','14:10',TD,'日大藤沢','生駒'],[3,'12/29','12:05',TD,'明桜','大手前高松'],[4,'12/29','12:05',NG,'聖和学園','高知'],[5,'12/29','14:10',FA,'専大北上','徳島市立'],[6,'12/29','12:05',FA,'静岡学園','興南'],[7,'12/29','12:05',KH,'山梨学院','柳ヶ浦'],[8,'12/29','14:10',KH,'豊川','長崎総科大附'],[9,'12/29','14:10',NK,'前橋育英','岡山学芸館'],[10,'12/29','12:05',NK,'西武台','済美'],[11,'12/29','14:10',ST,'星稜','近江'],[12,'12/29','12:05',ST,'羽黒','AIE国際'],[13,'12/29','14:10',MZ,'富山第一','初芝橋本'],[14,'12/29','12:05',MZ,'市立長野','佐賀東'],[15,'12/29','14:10',KM,'帝京','飯塚'],[16,'12/29','12:05',KM,'佐野日大','米子北'],
@@ -290,13 +283,21 @@ const GOALS={
 28:[['金光大阪','OG'],['金光大阪','姉川琥珀']],
 29:[['帝京長岡','児山雅稀','平松永宇'],['日章学園','矢野瑛大','重松虎之介'],['帝京長岡','児山雅稀','沼口晶哉'],['帝京長岡','和食陽向'],['帝京長岡','児山雅稀','和食陽向']],
 31:[['米子北','熊野俊典','三浦海羅'],['米子北','洞琉斗','大原暁']],
+17:[['神村学園','大空星那'],['神村学園','岡野綱人']],
+19:[['三重','郭原優輝']],
+21:[['立正大淞南','小原弦己','*村崎斗士輝'],['青森山田','藤原優人','*斉藤雅人'],['青森山田','照後大翔','*石井珂那汰'],['青森山田','木村魁心','*杉本倫澄'],['青森山田','木村魁心','*石井珂那汰']],
+23:[['山梨学院','近藤悠貴'],['長崎総科大附','森勇心']],
+26:[['岡山学芸館','吉岡大和','徳村保成'],['岡山学芸館','山田琉斗','本村悠斗'],['岡山学芸館','山田琉斗','辻琥白'],['西武台','阿部貴史','小俣琥志']],
+27:[['AIE国際','西村朋倭','平野快'],['星稜','山下智也']],
+30:[['富山第一','岩田将英'],['佐賀東','稗田幹太','岩下蒼甫']],
+32:[['鹿島学園','山田恒輝','中原瀬那'],['鹿島学園','稗田葵允','清本貴仁'],['東山','上田直史','岡本明己'],['鹿島学園','内海心太郎','稗田葵允'],['東山','宮﨑結士'],['東山','岡本明己']],
 };
 
 // 試合中の表示。確認できた情報があるときだけ書く。例 17:{score:[1,0],time:'後半20分'}
 const LIVE={};
 // テレビ放送。試合番号:'局名・局名'（地域の局で放送。変更あり）
 const TV={17:'鹿児島読売テレビ・札幌テレビ',18:'テレビ神奈川・秋田放送',19:'ミヤギテレビ・三重テレビ',20:'ぎふチャン・くまもと県民テレビ',21:'青森放送・日本海テレビ',22:'四国放送・静岡第一テレビ',23:'山梨放送・長崎国際テレビ',24:'山口放送・チバテレ',25:'福島中央テレビ・広島テレビ',26:'テレ玉',27:'テレビ金沢',28:'福井放送・読売テレビ',29:'テレビ新潟・宮崎放送',30:'北日本放送・FBS福岡放送',31:'日本海テレビ',32:'日本テレビ系',45:'日本テレビ系',46:'日本テレビ系',47:'日本テレビ系'};
-const TVDAY={'12/31':'テレビは出場校の地元局が中心です。各試合に局名を載せています。','1/2':'テレビは日本テレビ系で14:05から1試合を生中継。カードと地方局の放送は未定です。','1/4':'テレビは日本テレビ系で12:00と14:05から生中継。カードは未定です。','1/9':'テレビは日本テレビ系で12:00から生中継。','1/11':'テレビは日本テレビ系で14:00から生中継。'};
+const TVDAY={'12/31':'2回戦は全16試合が終了しました。','1/2':'テレビは日本テレビ系で14:05から1試合を生中継。中継するカードと地方局の放送は確認中です。','1/4':'テレビは日本テレビ系で12:00と14:05から生中継。カードは未定です。','1/9':'テレビは日本テレビ系で12:00から生中継。','1/11':'テレビは日本テレビ系で14:00から生中継。'};
 const tvi='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="m8 2 4 5 4-5"/></svg>';
 
 // ----- データの読み取り -----
@@ -326,12 +327,11 @@ const Badge=t=>t?`<span class="bd" style="--c:${Col(t)}">${PREF[t]}</span>`:'<sp
 const flat=x=>label(x).replace('<br>','');
 const pts=(n,i)=>{const r=RESULT[n]||LIVE[n]?.score;return r?`<i>${r[2]!=null?`<small>PK${r[i+2]}</small>`:''}${r[i]}</i>`:''};
 const cls=(n,x)=>{const w=win(n),t=side(x);return w?(t===w?'win':'lose'):''};
-const Vs=(n,big)=>{ // big=詳細画面。一覧では状態とPKを下の行に出して、1試合の高さをそろえる
- const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
+const Vs=(n,big)=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
  const s=x=>{const t=side(x);return `<div class="${cls(n,x)}">${Badge(t)}<b class="${t?'':'q'}">${label(x)}</b>${big&&t?`<small>${info(t)[0]}</small>`:''}</div>`};
- const c=(!big?'':st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${big&&r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:big&&st==='wait'?'':'VS');
+ const c=(st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:st==='wait'?'':'VS');
  return `<span class="vs">${s(m[4])}<div class="c">${c}</div>${s(m[5])}</span>`};
-const Match=n=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;return `<button class="m" data-m="${n}">${Vs(n)}<span class="mt">${st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':''}${r&&r[2]!=null?`<b>PK ${r[2]}-${r[3]}</b>`:''}<span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
+const Match=n=>{const m=by(n);return `<button class="m" data-m="${n}">${Vs(n)}<span class="mt"><span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
 const Slots=g=>[...new Set(g.map(m=>m[2]))].map(t=>{const l=g.filter(m=>m[2]===t);return `<div class="slot"><h3>${t}<small>キックオフ</small><small>${l.length}試合</small></h3><div>${l.map(m=>Match(m[0])).join('')}</div></div>`}).join('');
 const School=t=>{const [n,s,f,p]=info(t),m=next(t),o=out(t);
  return `<article class="tm"><div class="tl">${Badge(t)}<div><h3><button data-t="${t}">${t}</button></h3><p class="s">${n}${o?`　<span class="tag gray">${round(o[0])}で敗退</span>`:''}</p></div></div>
@@ -425,7 +425,7 @@ const stats=()=>{const c={};let own=false;for(const g of Object.values(GOALS))fo
  $('rt').innerHTML=['','得点','アシスト'].map((n,i)=>i?`<button data-r="${i}" aria-pressed="${rkey===i}">${n}</button>`:'').join('');
  $('rk').innerHTML=sh.map(([t,n,v])=>{const p=l.findIndex(x=>x[2]===v)+1;return `<button class="rk${p===1?' top':''}" data-t="${t}"><i>${p}</i><span><b>${n}</b><small><span class="pf" style="--c:${Col(t)}">${PREF[t]}</span>${t}${out(t)?'<span class="tag gray">敗退</span>':''}</small></span><em>${v}<span>${rkey===1?'点':'回'}</span></em></button>`}).join('');
  $('rmore').hidden=!few;$('rmore').textContent=rall?`1${u}の選手を閉じる`:`1${u}の選手も見る（${few}人）`;
- $('rn').innerHTML=(rkey===1?['PKでの得点を含みます。PK戦の得点とオウンゴールは含みません。']:['JFAの公式記録にあるアシストを数えています。',...(own?['フクダ電子アリーナの試合は公式記録のアシスト欄が空欄のため、得点経過の最後のパスから独自に数えました。大会公式の表彰の集計とは異なる場合があります。']:[])]).concat('選手を押すと、学校の情報が開きます。').map(x=>`<li>${x}</li>`).join('')};
+ $('rn').innerHTML=(rkey===1?['PKでの得点を含みます。PK戦の得点とオウンゴールは含みません。']:['JFAの公式記録にあるアシストを数えています。',...(own?['フクダ電子アリーナの試合は公式記録のアシスト欄が空欄のため、得点経過の最後のパスから独自に数えました。大会公式の表彰の集計とは異なる場合があります。']:[]),'2回戦の神村学園 対 札幌大谷、山梨学院 対 長崎総科大附のアシストは、公式記録の公開後に追加します。']).concat('選手を押すと、学校の情報が開きます。').map(x=>`<li>${x}</li>`).join('')};
 const VIEWS=['games','bracket','teams','stats'];
 const route=first=>{const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'games';
  for(const x of VIEWS)$('v-'+x).hidden=x!==v;
