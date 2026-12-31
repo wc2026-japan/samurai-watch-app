@@ -77,14 +77,14 @@ h1{font-size:min(16px,4.3vw);font-weight:900;line-height:1.35;white-space:nowrap
 #ct{flex:none;margin-left:auto;margin-right:-10px;min-height:44px;padding:0 10px;border:0;background:none;color:#fff;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:5;max-width:420px;margin:auto;padding:4px;border-radius:10px;background:var(--navy);box-shadow:0 6px 20px #11182740}
 nav div{display:flex}
-nav a{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:5px;height:48px;padding:0 4px;border-radius:7px;color:#fff;text-decoration:none;font-size:min(14px,3.7vw);font-weight:700;white-space:nowrap}
-nav a svg.i{width:18px;height:18px}nav a[aria-current]{background:var(--yellow);color:var(--navy);font-weight:900}
+nav a{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:54px;border-radius:7px;color:#fff;text-decoration:none;font-size:12px;font-weight:700;line-height:1.35;white-space:nowrap}
+nav a svg.i{width:21px;height:21px}nav a[aria-current]{background:var(--yellow);color:var(--navy);font-weight:900}
 nav a:focus-visible{outline-color:#fff;outline-offset:-4px}
 main{padding-block:0 36px}
 .no5{font-size:12px;color:var(--sub);margin-top:20px}
 </style>
 <header id="top"><div class="w"><span class="lg" aria-hidden="true"><svg viewBox="0 0 48 52"><defs><clipPath id="bc"><circle cx="24" cy="22.5" r="12.6"/></clipPath></defs><path d="M24 1.5c6 3 13 4 20.5 4v20C44.500 37.500 36 46 24 50.500 12 46 3.500 37.500 3.500 25.500v-20c7.500 0 14.500-1 20.500-4z" fill="#253ED0"/><path d="M4.200 30.500C6.500 40 13.500 46.500 24 50.500c10.500-4 17.500-10.500 19.800-20L24 40.500z" fill="#F9D94A"/><circle cx="24" cy="22.5" r="13.6" fill="#111827"/><circle cx="24" cy="22.5" r="12.6" fill="#fff"/><g clip-path="url(#bc)"><path d="M24.00 17.60L28.66 20.99L26.88 26.46L21.12 26.46L19.34 20.99ZM24.00 14.10L27.66 12.45L27.62 8.98L20.38 8.98L20.34 12.45ZM31.99 19.90L34.69 22.87L37.98 21.77L35.74 14.88L32.43 15.91ZM28.94 29.30L26.95 32.79L29.02 35.57L34.88 31.31L32.87 28.48ZM19.06 29.30L15.13 28.48L13.12 31.31L18.98 35.57L21.05 32.79ZM16.01 19.90L15.57 15.91L12.26 14.88L10.02 21.77L13.31 22.87Z" fill="#111827"/><path d="M24.00 17.60L24.00 13.90M27.45 12.48L32.47 16.12M28.66 20.99L32.18 19.84M34.60 22.68L32.68 28.58M26.88 26.46L29.05 29.46M27.10 32.64L20.90 32.64M21.12 26.46L18.95 29.46M15.32 28.58L13.40 22.68M19.34 20.99L15.82 19.84M15.53 16.12L20.55 12.48" stroke="#111827" stroke-width="1.100" fill="none"/></g></svg></span><h1>全国高校サッカー選手権大会</h1><button id="ct">問い合わせ</button></div></header>
-<nav aria-label="メイン"><div><a href="#games"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="16.500" rx="3"/><path d="M3 9.500h18M8 2.500v4M16 2.500v4M8 14h3M14 14h2M8 17.500h3"/></svg>試合日程</a><a href="#bracket"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H3.500V7A3.500 3.500 0 0 0 7 10.500M17 5.500h3.500V7a3.500 3.500 0 0 1-3.500 3.500M12 14v4M8 21h8M9.500 18h5V21h-5z"/></svg>トーナメント</a><a href="#teams"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-4.500L19 10v11M12 5.500V2h4v2h-4M10 21v-5h4v5M8.500 12.500h1M14.500 12.500h1"/></svg>学校を探す</a></div></nav>
+<nav aria-label="メイン"><div><a href="#games"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="16.500" rx="3"/><path d="M3 9.500h18M8 2.500v4M16 2.500v4M8 14h3M14 14h2M8 17.500h3"/></svg>日程</a><a href="#bracket"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5.500H3.500V7A3.500 3.500 0 0 0 7 10.500M17 5.500h3.500V7a3.500 3.500 0 0 1-3.500 3.500M12 14v4M8 21h8M9.500 18h5V21h-5z"/></svg>トーナメント</a><a href="#teams"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-4.500L19 10v11M12 5.500V2h4v2h-4M10 21v-5h4v5M8.500 12.500h1M14.500 12.500h1"/></svg>学校</a><a href="#stats"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21V4h6v17M9 21V11H3v10M15 21v-7h6v7M2 21h20"/></svg>ランキング</a></div></nav>
 
 <main class="w">
 <style>
@@ -159,6 +159,7 @@ main{padding-block:0 36px}
 .nx{position:relative;z-index:1;margin-top:auto;width:100%;min-height:48px;border:0;border-radius:var(--r-btn);background:var(--tint);color:var(--blue);font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px}.nx svg{width:17px;height:17px}
 .wait{color:var(--sub)}
 </style>
+<section id="v-stats" aria-label="ランキング" hidden><div class="hd"><div class="ttl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21V4h6v17M9 21V11H3v10M15 21v-7h6v7M2 21h20"/></svg><h2>ランキング</h2><p class="s" id="rs"></p></div><div class="seg" id="rt"></div></div><div id="rk"></div><button class="btn" id="rmore"></button><ul class="rn" id="rn"></ul></section>
 <section id="v-teams" aria-label="学校を探す" hidden><div class="hd"><div class="ttl"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-4.500L19 10v11M12 5.500V2h4v2h-4M10 21v-5h4v5M8.500 12.500h1M14.500 12.500h1"/></svg><h2>学校を探す</h2></div>
 <div class="find"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" autocomplete="off" enterkeyhint="search" aria-label="学校名・都道府県・選手名で検索" placeholder="学校名・都道府県・選手名"><button id="qx" aria-label="検索をクリア" hidden><svg class="i" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
 <div class="seg" id="filt"></div></div><p class="s" id="cnt" aria-live="polite"></p><div id="tl"></div></section>
@@ -183,6 +184,13 @@ dialog::backdrop{background:#17203f99}
 .sb{overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px 16px max(24px,env(safe-area-inset-bottom))}
 .r{padding:20px 0 0}
 .r h3{font-size:18px;font-weight:900;line-height:1.4;margin-bottom:10px}.r{font-size:16px}
+/* ランキング */
+#rk{margin-top:12px;border:1px solid var(--border);border-radius:var(--r-card);background:var(--white);overflow:hidden}
+.rk{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;gap:4px 10px;width:100%;min-height:62px;padding:8px 16px 8px 10px;border:0;background:none;color:var(--navy);text-align:left}
+.rk+.rk{border-top:1px solid var(--border)}.rk>i{font:700 26px/1 var(--num);text-align:center;color:var(--sub)}.rk.top>i{display:grid;place-items:center;height:34px;border-radius:5px;background:var(--yellow);color:var(--navy)}
+.rk b{display:block;font-size:17px;font-weight:900;line-height:1.4}.rk small{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-size:13px;line-height:1.5;color:var(--sub)}
+.rk .pf{padding:0 7px;border-radius:4px;background:var(--c);color:#fff;font-size:12px;font-weight:700}.rk em{font:700 32px/1 var(--num);color:var(--blue)}.rk em span{margin-left:3px;font:700 13px/1 "Noto Sans JP",sans-serif;color:var(--navy)}
+.rk:active{background:var(--tint)}#rmore{width:100%;margin-top:12px}.rn{margin-top:14px;font-size:13px;line-height:1.75;color:var(--sub)}.rn li+li{margin-top:4px}
 .sd{padding:12px 14px 14px;border-radius:var(--r-card);background:var(--bg);line-height:1.75}.sd+.sd{margin-top:8px}
 .sd .nm{display:block;width:fit-content;margin-bottom:7px;padding:2px 10px 3px;border-radius:5px;background:var(--c);color:#fff;font-size:13px;font-weight:900;line-height:1.5}
 .sd .pl li+li{margin-top:4px}.tvr{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;padding:10px 14px;border-radius:var(--r-card);background:var(--tint)}.tvr svg{color:var(--blue)}.tvr b{font-size:15px}.tvr .s{width:100%}
@@ -196,7 +204,7 @@ dialog::backdrop{background:#17203f99}
 <p>第105回・2026年度｜非公式ガイド・試作版</p>
 <p>本サイトは個人が制作する非公式ガイドです。大会主催者・各学校とは関係ありません。最新の試合結果・情報は公式サイトでご確認ください。</p>
 <a class="btn" href="https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/">JFA公式の日程・結果</a>
-<p><b>更新日時：2026年12月31日 14:27</b><br>試合結果は12月31日の第1試合（12:05開始の8試合）終了時点</p>
+<p><b>更新日時：2026年12月31日 15:01</b><br>試合結果は12月31日の第1試合（12:05開始の8試合）終了時点</p>
 <p>戦い方と注目選手は、報道で確認できた内容だけを短くまとめています。確認できていない項目は「確認中」としています。</p>
 <p>テレビの放送予定は変わることがあります。最新の番組表もご確認ください。</p>
 <p>参照：<a href="https://www.soccer-king.jp/news/japan/highschool/fixed/2222590.html">サッカーキング</a>、<a href="https://koko-soccer.com/score/4424">高校サッカードットコム</a>、<a href="https://web.gekisaka.jp/live/detail/?4965-4965-lv=">ゲキサカ</a>、<a href="https://soccermama.jp/footies75_06-07_zenpen/">footies!</a>、<a href="https://www.nagasaki-np.co.jp/kijis/?kijiid=cb9f74e8ff434ca49f998952c54f01a5">長崎新聞</a>、<a href="https://newji.jp/match-previews/hs-national-2026-m30-toyamadaiichi-sagahigashi/">NEWDIH</a>、<a href="https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/all-japan-high-school-soccer-tournament-2026-broadcast/bltf7e83afc0282940b">GOAL</a>、<a href="https://spocale.com/blog/koukou-soccer/">スポカレ</a>ほか</p></div></footer>
@@ -250,6 +258,33 @@ AIE国際:['初出場','4-4-2で2トップへ長いボールを入れる。ロ�
 鹿島学園:['2年連続13回目','安定した守備を土台に、長いボールと背後への抜け出しで縦に速く攻める。','前回大会準優勝。インターハイ16強、プリンスリーグ関東2部9位。長崎内定のGKプムラピーは負傷でメンバー外と報じられている。','FW内海心太郎（3年・主将・U-17日本高校選抜）、MF渡辺尚生（3年・県決勝で決勝点）']};
 // 敗退した学校の出場回数
 const OUT={堀越:'8回目',生駒:'初出場',大手前高松:'4回目',高知:'21回目',専大北上:'3年連続5回目',興南:'初出場',柳ヶ浦:'3回目',豊川:'初出場',前橋育英:'6年連続29回目',済美:'5回目',近江:'3年ぶり4回目',羽黒:'4年ぶり10回目',初芝橋本:'2年連続19回目',市立長野:'2回目',飯塚:'3回目',佐野日大:'10回目'};
+// 得点記録（JFA公式記録）。試合番号:[[学校,得点者,アシスト]] 得点者OG=オウンゴール。アシストの*は公式の欄が空欄のため得点経過から数えたもの
+const GOALS={
+2:[['日大藤沢','徳能大智'],['日大藤沢','徳能大智'],['生駒','杉田創介']],
+3:[['明桜','山本比優']],
+4:[['聖和学園','鈴木宗'],['高知','森本大夢','渡邉凌'],['聖和学園','深澤友希','髙瀬優風'],['聖和学園','竹内成一郎','髙瀬優風'],['高知','安岡佑真','森本大夢']],
+5:[['専大北上','藤原春弥','*千葉悠雅'],['徳島市立','東海林蓮']],
+6:[['静岡学園','高丘泰昂','*松永悠輝'],['静岡学園','松永悠輝','*保延昭良'],['静岡学園','半田怜也'],['静岡学園','OG'],['静岡学園','坂本健悟','*高丘泰昂'],['静岡学園','安永龍生'],['静岡学園','泉新'],['静岡学園','足立羽琉','*渡邉怜央'],['静岡学園','坂本健悟','*加集啓太'],['静岡学園','渡邉怜央','*泉新']],
+7:[['柳ヶ浦','天野俊','大場正成'],['山梨学院','近藤悠貴','冠野良太'],['山梨学院','近藤悠貴','藤井サリュー'],['山梨学院','杉山琉碧','藤井サリュー'],['柳ヶ浦','岩崎海翔'],['山梨学院','市川大登','杉山琉碧'],['山梨学院','藤井亮成'],['山梨学院','メアス・ソムナン','冨井悠真']],
+8:[['長崎総科大附','竹嶋優','一宮優聖'],['長崎総科大附','一宮優聖']],
+9:[['岡山学芸館','廣瀬虎乃佑']],
+10:[['済美','永野蓮人','谷本理駆'],['西武台','山﨑暖大','小俣琥志'],['西武台','山﨑暖大'],['西武台','山﨑暖大','唐﨑将'],['西武台','小俣琥志']],
+11:[['星稜','室田悠馬','河合瑛翔'],['近江','岡田英大','古荘隆太'],['星稜','籠居弘夢','高見澤煌'],['近江','細田遵乃']],
+12:[['AIE国際','森下鈴斗','柳原康祐'],['AIE国際','西村朋倭','森下鈴斗']],
+13:[['富山第一','井澤哲平','浅田迅'],['富山第一','岩田将英']],
+14:[['佐賀東','結城礼空','上原洸'],['佐賀東','梶原宏聖','岩下蒼甫'],['佐賀東','藤木琉衣','岩下蒼甫']],
+15:[['帝京','木嶋翔海','名執悠仁']],
+16:[['米子北','大原暁','奈良碧士']],
+18:[['明桜','遠藤拓斗','石垣倖成'],['明桜','中神悠之介','大串陸'],['明桜','石垣倖成','中神悠之介'],['日大藤沢','徳能大智','中村龍剛'],['明桜','山本比優','髙野蒼空'],['明桜','大串陸','石井泉利'],['明桜','髙野蒼空','山本比優']],
+20:[['大津','山本翼','薮田尚大'],['大津','山本翼','西川和樹'],['帝京大可児','坂口聖七'],['帝京大可児','加藤奏心']],
+22:[['静岡学園','沢井翼','*加藤煌清'],['静岡学園','坂本健悟']],
+24:[['流通経済大柏','岡崎皇我','古川蒼真'],['流通経済大柏','メンディーサイモン友']],
+25:[['尚志','京増倫泰'],['尚志','若林衣武希','奥村玲央'],['尚志','小林環','寺田悠真'],['尚志','小林環','大熊瑠空'],['尚志','齋藤真希人','木村瑠海'],['尚志','齋藤真希人','木村瑠海'],['如水館','OG']],
+28:[['金光大阪','OG'],['金光大阪','姉川琥珀']],
+29:[['帝京長岡','児山雅稀','平松永宇'],['日章学園','矢野瑛大','重松虎之介'],['帝京長岡','児山雅稀','沼口晶哉'],['帝京長岡','和食陽向'],['帝京長岡','児山雅稀','和食陽向']],
+31:[['米子北','熊野俊典','三浦海羅'],['米子北','洞琉斗','大原暁']],
+};
+
 // 試合中の表示。確認できた情報があるときだけ書く。例 17:{score:[1,0],time:'後半20分'}
 const LIVE={};
 // テレビ放送。試合番号:'局名・局名'（地域の局で放送。変更あり）
@@ -368,18 +403,27 @@ for(const v of ['pointerup','pointercancel'])dlg.addEventListener(v,e=>{if(y0==n
 document.addEventListener('click',e=>{
  if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientY<r.top||e.clientX<r.left||e.clientX>r.right||e.clientY>r.bottom)dlg.close();return}
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if('x' in d)dlg.close();else if(d.d){day=d.d;games()}else if(d.z){zone=+d.z;bracket();zoom(Math.max(size,10));now()}else if(d.f){filt=d.f;teams()}
+ if('x' in d)dlg.close();else if(d.d){day=d.d;games()}else if(d.z){zone=+d.z;bracket();zoom(Math.max(size,10));now()}else if(d.f){filt=d.f;teams()}else if(d.r){rkey=+d.r;rall=false;stats()}else if(b.id==='rmore'){rall=!rall;stats()}
  else if(d.m)compare(+d.m);else if(d.t)detail(d.t);
  else if(b.id==='ct'){$('contact').scrollIntoView();$('contact').focus({preventScroll:true})}else if(b.id==='zi')zoom(size+2);else if(b.id==='zo')zoom(size-2);else if(b.id==='zf')zoom(fit());
  else if(b.id==='qx'){$('q').value='';teams();$('q').focus()}
  else if(b.className==='more'){const o=b.previousElementSibling.querySelector('.cl').classList.toggle('open');b.textContent=o?'閉じる':'続きを読む';b.setAttribute('aria-expanded',o)}});
 $('q').addEventListener('input',teams);
-const VIEWS=['games','bracket','teams'];
+let rkey=1,rall=false;
+const stats=()=>{const c={};let own=false;for(const g of Object.values(GOALS))for(const x of g){let n=x[rkey];if(!n||n==='OG')continue;if(n[0]==='*'){n=n.slice(1);own=true}const k=x[0]+'/'+n;c[k]=(c[k]||0)+1}
+ const l=Object.entries(c).map(([k,v])=>[...k.split('/'),v]).sort((a,b)=>b[2]-a[2]||!!out(a[0])-!!out(b[0]));const u=rkey===1?'得点':'アシスト',few=l.filter(x=>x[2]===1).length,sh=rall?l:l.filter(x=>x[2]>1);
+ const done=M.filter(m=>RESULT[m[0]]&&(GOALS[m[0]]||RESULT[m[0]][0]+RESULT[m[0]][1]===0)).length;
+ $('rs').textContent=done+'試合終了時点';
+ $('rt').innerHTML=['','得点','アシスト'].map((n,i)=>i?`<button data-r="${i}" aria-pressed="${rkey===i}">${n}</button>`:'').join('');
+ $('rk').innerHTML=sh.map(([t,n,v])=>{const p=l.findIndex(x=>x[2]===v)+1;return `<button class="rk${p===1?' top':''}" data-t="${t}"><i>${p}</i><span><b>${n}</b><small><span class="pf" style="--c:${Col(t)}">${PREF[t]}</span>${t}${out(t)?'<span class="tag gray">敗退</span>':''}</small></span><em>${v}<span>${rkey===1?'点':'回'}</span></em></button>`}).join('');
+ $('rmore').hidden=!few;$('rmore').textContent=rall?`1${u}の選手を閉じる`:`1${u}の選手も見る（${few}人）`;
+ $('rn').innerHTML=(rkey===1?['PKでの得点を含みます。PK戦の得点とオウンゴールは含みません。']:['JFAの公式記録にあるアシストを数えています。',...(own?['フクダ電子アリーナの試合は公式記録のアシスト欄が空欄のため、得点経過の最後のパスから独自に数えました。大会公式の表彰の集計とは異なる場合があります。']:[])]).concat('選手を押すと、学校の情報が開きます。').map(x=>`<li>${x}</li>`).join('')};
+const VIEWS=['games','bracket','teams','stats'];
 const route=first=>{const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'games';
  for(const x of VIEWS)$('v-'+x).hidden=x!==v;
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  if(first!==true)scrollTo(0,0);
- if(v==='bracket')now();if(v==='teams')clamp();if(v==='games')games()};
+ if(v==='bracket')now();if(v==='teams')clamp();if(v==='games')games();if(v==='stats')stats()};
 addEventListener('hashchange',route);addEventListener('resize',clamp);document.fonts?.ready.then(clamp);
 bracket();teams();route(true);
 window.claude?.hot?.snapshot?.(()=>({q:$('q').value,day,zone,filt}));
