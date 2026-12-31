@@ -33,9 +33,9 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .bd{flex:none;display:grid;place-items:center;width:52px;height:50px;padding-bottom:10px;color:#fff;font-size:13px;font-weight:900;line-height:1;letter-spacing:-.03em;background:var(--c);clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
 .bd.no{background:#C9D0E0;color:var(--navy);font-size:17px}
 /* 試合カード */
-.slot>h3{display:flex;align-items:baseline;gap:8px;margin:0 2px 7px;font:700 30px/1.1 var(--num)}
+.slot>h3{display:flex;align-items:baseline;gap:8px;margin:0 2px 5px;font:700 28px/1.1 var(--num)}
 .slot>h3 small{font:700 13px/1.4 "Noto Sans JP",sans-serif}.slot>h3 small+small{margin-left:auto;font-weight:400;color:var(--sub)}
-.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:8px}
+.slot>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:6px}
 .m{display:flex;flex-direction:column;width:100%;padding:0;border:1px solid var(--border);border-radius:var(--r-card);background:var(--white);color:var(--navy);overflow:hidden}
 .vs{display:grid;grid-template-columns:minmax(0,1fr) 82px minmax(0,1fr);align-items:center;width:100%;padding:8px 6px 6px;flex:1}.vs .bd{width:58px;height:25px;padding-bottom:4px;font-size:12px;clip-path:polygon(0 0,100% 0,100% 74%,50% 100%,0 74%)}
 .vs>div{display:flex;flex-direction:column;align-items:center;gap:1px}
@@ -46,6 +46,13 @@ h2{font-size:21px;font-weight:900;line-height:1.35}
 .vs .c small{font:700 12px/1.4 "Noto Sans JP",sans-serif;color:var(--sub)}
 .mt{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;width:100%;padding:3px 10px 4px;border-top:1px solid var(--border);font-size:12px;line-height:1.6}
 .air{display:flex;align-items:center;gap:5px;font-weight:700}.air svg{width:16px;height:16px;color:var(--blue)}
+/* 一覧は8試合が1画面に収まる高さにする（県名と校名を横並び） */
+.m{container-type:inline-size}.m .vs{grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr);padding:5px 4px 0}
+.m .vs>div{flex-direction:row;justify-content:center;gap:4px}.m .vs>div:first-child{justify-content:flex-start}.m .vs>div:last-child{flex-direction:row-reverse;justify-content:flex-start}
+.m .vs>div:not(.c) b{flex:1;text-align:center;font-size:clamp(14px,calc((50cqw - 79px)/6),17px)}.m .vs b.q{font-size:12px!important}.m .vs .bd{width:36px;height:24px;font-size:11px}.m .vs .bd.no{display:none}
+.m .sc i{min-width:32px;padding:0 3px;font-size:26px;line-height:30px}
+.m .mt{align-items:center;gap:0 10px;padding:1px 8px 4px;border-top:0;line-height:1.5}.m .mt .tag{padding:0 8px;line-height:1.5}
+@media(max-width:359px){.m .vs>div:not(.c){flex-direction:column!important;gap:0}.m .vs .bd{height:18px;padding-bottom:3px}.m .vs>div:not(.c) b{line-height:1.3}}
 .m:active{background:var(--tint)}@media(hover:hover){.m:hover{border-color:var(--blue)}}
 a{color:var(--blue)}button,input{font:inherit;color:inherit;letter-spacing:inherit}
 button{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -319,11 +326,12 @@ const Badge=t=>t?`<span class="bd" style="--c:${Col(t)}">${PREF[t]}</span>`:'<sp
 const flat=x=>label(x).replace('<br>','');
 const pts=(n,i)=>{const r=RESULT[n]||LIVE[n]?.score;return r?`<i>${r[2]!=null?`<small>PK${r[i+2]}</small>`:''}${r[i]}</i>`:''};
 const cls=(n,x)=>{const w=win(n),t=side(x);return w?(t===w?'win':'lose'):''};
-const Vs=(n,big)=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
+const Vs=(n,big)=>{ // big=詳細画面。一覧では状態とPKを下の行に出して、1試合の高さをそろえる
+ const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;
  const s=x=>{const t=side(x);return `<div class="${cls(n,x)}">${Badge(t)}<b class="${t?'':'q'}">${label(x)}</b>${big&&t?`<small>${info(t)[0]}</small>`:''}</div>`};
- const c=(st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:st==='wait'?'':'VS');
+ const c=(!big?'':st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':'')+(r?`<span class="sc"><i class="${cls(n,m[4])}">${r[0]}</i><i class="${cls(n,m[5])}">${r[1]}</i></span>${big&&r[2]!=null?`<small>PK ${r[2]}-${r[3]}</small>`:''}`:big&&st==='wait'?'':'VS');
  return `<span class="vs">${s(m[4])}<div class="c">${c}</div>${s(m[5])}</span>`};
-const Match=n=>{const m=by(n);return `<button class="m" data-m="${n}">${Vs(n)}<span class="mt"><span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
+const Match=n=>{const m=by(n),st=state(n),r=RESULT[n]||LIVE[n]?.score;return `<button class="m" data-m="${n}">${Vs(n)}<span class="mt">${st==='live'?`<span class="tag live">${LIVE[n].time||'試合中'}</span>`:st==='wait'?'<span class="tag gray">結果待ち</span>':''}${r&&r[2]!=null?`<b>PK ${r[2]}-${r[3]}</b>`:''}<span>${m[3]}</span>${TV[n]&&!RESULT[n]?`<span class="air">${tvi}${TV[n]}</span>`:''}</span></button>`};
 const Slots=g=>[...new Set(g.map(m=>m[2]))].map(t=>{const l=g.filter(m=>m[2]===t);return `<div class="slot"><h3>${t}<small>キックオフ</small><small>${l.length}試合</small></h3><div>${l.map(m=>Match(m[0])).join('')}</div></div>`}).join('');
 const School=t=>{const [n,s,f,p]=info(t),m=next(t),o=out(t);
  return `<article class="tm"><div class="tl">${Badge(t)}<div><h3><button data-t="${t}">${t}</button></h3><p class="s">${n}${o?`　<span class="tag gray">${round(o[0])}で敗退</span>`:''}</p></div></div>
