@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:20:34.165Z",
+  "updatedAt": "2027-01-01T06:26:40.892Z",
   "schedule": [
     {
       "id": 562058,
@@ -1004,6 +1004,58 @@
             "鈴木 唯人",
             "山本 理仁",
             "後藤 啓介"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565925,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "VfBシュトゥットガルト",
+      "awayTeam": "マインツ05",
+      "homeCrest": "https://crests.football-data.org/10.png",
+      "awayCrest": "https://crests.football-data.org/15.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-15T19:30:00.000Z",
+      "clubJP": "マインツ05",
+      "players": [
+        "佐野 海舟",
+        "川崎 颯太"
+      ],
+      "groups": [
+        {
+          "club": "マインツ05",
+          "players": [
+            "佐野 海舟",
+            "川崎 颯太"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 559576,
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "homeTeam": "マルセイユ",
+      "awayTeam": "Lille OSC",
+      "homeCrest": "https://crests.football-data.org/516.png",
+      "awayCrest": "https://crests.football-data.org/521.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-15T19:45:00.000Z",
+      "clubJP": "リール",
+      "players": [
+        "上田 綺世"
+      ],
+      "groups": [
+        {
+          "club": "リール",
+          "players": [
+            "上田 綺世"
           ]
         }
       ]
