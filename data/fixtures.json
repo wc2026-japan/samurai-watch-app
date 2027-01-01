@@ -1,31 +1,6 @@
 {
-  "updatedAt": "2027-01-01T06:26:40.892Z",
+  "updatedAt": "2027-01-01T17:18:23.475Z",
   "schedule": [
-    {
-      "id": 562058,
-      "competition": "Championship",
-      "competitionCode": "ELC",
-      "homeTeam": "Wrexham AFC",
-      "awayTeam": "Bolton Wanderers FC",
-      "homeCrest": "https://crests.football-data.org/404.png",
-      "awayCrest": "https://crests.football-data.org/60.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "SCHEDULED",
-      "utcDate": "2027-01-01T15:00:00.000Z",
-      "clubJP": "ボルトン・ワンダラーズ",
-      "players": [
-        "伊藤 敦樹"
-      ],
-      "groups": [
-        {
-          "club": "ボルトン・ワンダラーズ",
-          "players": [
-            "伊藤 敦樹"
-          ]
-        }
-      ]
-    },
     {
       "id": 562052,
       "competition": "Championship",
@@ -1062,6 +1037,31 @@
     }
   ],
   "results": [
+    {
+      "id": 562058,
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "homeTeam": "Wrexham AFC",
+      "awayTeam": "Bolton Wanderers FC",
+      "homeCrest": "https://crests.football-data.org/404.png",
+      "awayCrest": "https://crests.football-data.org/60.png",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FINISHED",
+      "utcDate": "2027-01-01T15:00:00.000Z",
+      "clubJP": "ボルトン・ワンダラーズ",
+      "players": [
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
+      ]
+    },
     {
       "id": 560714,
       "competition": "Premier League",
