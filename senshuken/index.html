@@ -221,7 +221,7 @@ dialog::backdrop{background:#17203f99}
 <section class="ct" id="hs"><h2>ホーム画面に追加</h2><p>アプリのように、アイコンからすぐ開けます。</p><button class="btn on" data-home>ホーム画面に追加する</button></section><p>第105回・2026年度｜非公式ガイド・試作版</p>
 <p>本サイトは個人が制作する非公式ガイドです。大会主催者・各学校とは関係ありません。最新の試合結果・情報は公式サイトでご確認ください。</p>
 <a class="btn" href="https://www.jfa.jp/match/alljapan_highschool_2026/schedule_result/">JFA公式の日程・結果</a>
-<p><b>更新日時：2027年1月2日 13:49</b><br>試合結果は1月2日の第1試合（12:05開始の4試合）終了時点</p>
+<p><b>更新日時：2027年1月2日 15:01</b><br>試合結果は1月2日の第1試合（12:05開始の4試合）終了時点</p>
 <p>戦い方と注目選手は、報道で確認できた内容だけを短くまとめています。確認できていない項目は「確認中」としています。</p>
 <p>テレビの放送予定は変わることがあります。最新の番組表もご確認ください。</p>
 <p>参照：<a href="https://www.soccer-king.jp/news/japan/highschool/fixed/2222590.html">サッカーキング</a>、<a href="https://koko-soccer.com/score/4424">高校サッカードットコム</a>、<a href="https://web.gekisaka.jp/live/detail/?4965-4965-lv=">ゲキサカ</a>、<a href="https://soccermama.jp/footies75_06-07_zenpen/">footies!</a>、<a href="https://www.nagasaki-np.co.jp/kijis/?kijiid=cb9f74e8ff434ca49f998952c54f01a5">長崎新聞</a>、<a href="https://newji.jp/match-previews/hs-national-2026-m30-toyamadaiichi-sagahigashi/">NEWDIH</a>、<a href="https://www.goal.com/jp/%E3%83%AA%E3%82%B9%E3%83%88/all-japan-high-school-soccer-tournament-2026-broadcast/bltf7e83afc0282940b">GOAL</a>、<a href="https://spocale.com/blog/koukou-soccer/">スポカレ</a>ほか</p></div></footer>
@@ -308,9 +308,9 @@ const GOALS={
 27:[['AIE国際','西村朋倭','平野快'],['星稜','山下智也']],
 30:[['富山第一','岩田将英'],['佐賀東','稗田幹太','岩下蒼甫']],
 32:[['鹿島学園','山田恒輝','中原瀬那'],['鹿島学園','稗田葵允','清本貴仁'],['東山','上田直史','岡本明己'],['鹿島学園','内海心太郎','稗田葵允'],['東山','宮﨑結士'],['東山','岡本明己']],
-34:[['帝京大可児','髙田憲慎'],['帝京大可児','今鷹叶']],
-35:[['静岡学園','沢井翼'],['静岡学園','林奏汰'],['青森山田','木村魁心'],['静岡学園','半田怜也'],['静岡学園','沢井翼']],
-37:[['尚志','京増倫泰'],['尚志','京増倫泰'],['岡山学芸館','濱口颯羽'],['尚志','齋藤真希人']],
+34:[['帝京大可児','髙田憲慎','加藤充士郎'],['帝京大可児','今鷹叶','加藤奏心']],
+35:[['静岡学園','沢井翼'],['静岡学園','林奏汰','*松永悠輝'],['青森山田','木村魁心'],['静岡学園','半田怜也','*小田切颯佑'],['静岡学園','沢井翼','*坂本健悟']],
+37:[['尚志','京増倫泰','奥村玲央'],['尚志','京増倫泰','奥村玲央'],['岡山学芸館','濱口颯羽'],['尚志','齋藤浩司','大熊瑠空']],
 39:[['佐賀東','稗田幹太']],
 };
 
@@ -470,7 +470,7 @@ const stats=()=>{const c={};let own=false;for(const g of Object.values(GOALS))fo
  $('rt').innerHTML=['','得点','アシスト'].map((n,i)=>i?`<button data-r="${i}" aria-pressed="${rkey===i}">${n}</button>`:'').join('');
  $('rk').innerHTML=sh.map(([t,n,v])=>{const p=l.findIndex(x=>x[2]===v)+1;return `<button class="rk${p===1?' top':''}" data-t="${t}"><i>${p}</i><span><b>${n}</b><small><span class="pf" style="--c:${Col(t)}">${PREF[t]}</span>${t}${out(t)?'<span class="tag gray">敗退</span>':''}</small></span><em>${v}<span>${rkey===1?'点':'回'}</span></em></button>`}).join('');
  $('rmore').hidden=!few;$('rmore').textContent=rall?`1${u}の選手を閉じる`:`1${u}の選手も見る（${few}人）`;
- $('rn').innerHTML=(rkey===1?['PKでの得点を含みます。PK戦の得点とオウンゴールは含みません。']:['JFAの公式記録にあるアシストを数えています。',...(own?['フクダ電子アリーナの試合は公式記録のアシスト欄が空欄のため、得点経過の最後のパスから独自に数えました。大会公式の表彰の集計とは異なる場合があります。','3回戦のアシストは、公式記録の公開後に追加します。']:[])]).concat('選手を押すと、学校の情報が開きます。').map(x=>`<li>${x}</li>`).join('')};
+ $('rn').innerHTML=(rkey===1?['PKでの得点を含みます。PK戦の得点とオウンゴールは含みません。']:['JFAの公式記録にあるアシストを数えています。',...(own?['フクダ電子アリーナの試合は公式記録のアシスト欄が空欄のため、得点経過の最後のパスから独自に数えました。大会公式の表彰の集計とは異なる場合があります。','帝京長岡 対 佐賀東のアシストは、公式記録の公開後に追加します。']:[])]).concat('選手を押すと、学校の情報が開きます。').map(x=>`<li>${x}</li>`).join('')};
 const VIEWS=['games','bracket','teams','stats'];
 const route=first=>{const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'games';
  for(const x of VIEWS)$('v-'+x).hidden=x!==v;
