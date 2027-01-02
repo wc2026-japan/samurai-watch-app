@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2027-01-02T05:50:22.237Z",
+  "updatedAt": "2027-01-02T13:29:51.569Z",
   "schedule": [
-    {
-      "id": 558473,
-      "competition": "Serie A",
-      "competitionCode": "SA",
-      "homeTeam": "カリアリ",
-      "awayTeam": "ジェノア",
-      "homeCrest": "https://crests.football-data.org/104.png",
-      "awayCrest": "https://crests.football-data.org/107.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2027-01-02T11:30:00.000Z",
-      "clubJP": "カリアリ",
-      "players": [
-        "菅原 由勢"
-      ],
-      "groups": [
-        {
-          "club": "カリアリ",
-          "players": [
-            "菅原 由勢"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 560730,
-      "competition": "Premier League",
-      "competitionCode": "PL",
-      "homeTeam": "ブライトン",
-      "awayTeam": "マンチェスター・ユナイテッド",
-      "homeCrest": "https://crests.football-data.org/397.png",
-      "awayCrest": "https://crests.football-data.org/66.png",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "TIMED",
-      "utcDate": "2027-01-02T12:30:00.000Z",
-      "clubJP": "ブライトン",
-      "players": [
-        "三笘 薫"
-      ],
-      "groups": [
-        {
-          "club": "ブライトン",
-          "players": [
-            "三笘 薫"
-          ]
-        }
-      ]
-    },
     {
       "id": 560723,
       "competition": "Premier League",
@@ -1369,6 +1319,31 @@
     }
   ],
   "results": [
+    {
+      "id": 558473,
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "homeTeam": "カリアリ",
+      "awayTeam": "ジェノア",
+      "homeCrest": "https://crests.football-data.org/104.png",
+      "awayCrest": "https://crests.football-data.org/107.png",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FINISHED",
+      "utcDate": "2027-01-02T11:30:00.000Z",
+      "clubJP": "カリアリ",
+      "players": [
+        "菅原 由勢"
+      ],
+      "groups": [
+        {
+          "club": "カリアリ",
+          "players": [
+            "菅原 由勢"
+          ]
+        }
+      ]
+    },
     {
       "id": 560724,
       "competition": "Premier League",
