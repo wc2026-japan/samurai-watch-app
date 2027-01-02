@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:30:36.775Z",
+  "updatedAt": "2027-01-02T05:50:22.237Z",
   "schedule": [
     {
       "id": 558473,
@@ -981,6 +981,388 @@
           "club": "リール",
           "players": [
             "上田 綺世"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 562063,
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "homeTeam": "ウルヴァーハンプトン",
+      "awayTeam": "バーンリー",
+      "homeCrest": "https://crests.football-data.org/76.png",
+      "awayCrest": "https://crests.football-data.org/328.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "SCHEDULED",
+      "utcDate": "2027-01-16T12:30:00.000Z",
+      "clubJP": "バーンリー",
+      "players": [
+        "旗手 怜央"
+      ],
+      "groups": [
+        {
+          "club": "バーンリー",
+          "players": [
+            "旗手 怜央"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 558443,
+      "competition": "Serie A",
+      "competitionCode": "SA",
+      "homeTeam": "カリアリ",
+      "awayTeam": "コモ",
+      "homeCrest": "https://crests.football-data.org/104.png",
+      "awayCrest": "https://crests.football-data.org/7397.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T14:00:00.000Z",
+      "clubJP": "カリアリ",
+      "players": [
+        "菅原 由勢"
+      ],
+      "groups": [
+        {
+          "club": "カリアリ",
+          "players": [
+            "菅原 由勢"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565927,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "ボルシアMG",
+      "awayTeam": "ウニオン・ベルリン",
+      "homeCrest": "https://crests.football-data.org/18.png",
+      "awayCrest": "https://crests.football-data.org/28.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T14:30:00.000Z",
+      "clubJP": "ボルシアMG",
+      "players": [
+        "板倉 滉",
+        "宇野 禅斗",
+        "橋岡 大樹",
+        "町野 修斗"
+      ],
+      "groups": [
+        {
+          "club": "ボルシアMG",
+          "players": [
+            "板倉 滉",
+            "宇野 禅斗",
+            "橋岡 大樹",
+            "町野 修斗"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565923,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "ホッフェンハイム",
+      "awayTeam": "RBライプツィヒ",
+      "homeCrest": "https://crests.football-data.org/2.png",
+      "awayCrest": "https://crests.football-data.org/721.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T14:30:00.000Z",
+      "clubJP": "ホッフェンハイム",
+      "players": [
+        "町田 浩樹"
+      ],
+      "groups": [
+        {
+          "club": "ホッフェンハイム",
+          "players": [
+            "町田 浩樹"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565928,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "ボルシア・ドルトムント",
+      "awayTeam": "SC Freiburg",
+      "homeCrest": "https://crests.football-data.org/4.png",
+      "awayCrest": "https://crests.football-data.org/17.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T14:30:00.000Z",
+      "clubJP": "SCフライブルク",
+      "players": [
+        "鈴木 唯人",
+        "山本 理仁",
+        "後藤 啓介"
+      ],
+      "groups": [
+        {
+          "club": "SCフライブルク",
+          "players": [
+            "鈴木 唯人",
+            "山本 理仁",
+            "後藤 啓介"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560749,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "リヴァプール",
+      "awayTeam": "クリスタル・パレス",
+      "homeCrest": "https://crests.football-data.org/64.png",
+      "awayCrest": "https://crests.football-data.org/354.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T15:00:00.000Z",
+      "clubJP": "クリスタル・パレス",
+      "players": [
+        "冨安 健洋",
+        "鎌田 大地",
+        "遠藤 航"
+      ],
+      "groups": [
+        {
+          "club": "クリスタル・パレス",
+          "players": [
+            "冨安 健洋",
+            "鎌田 大地"
+          ]
+        },
+        {
+          "club": "リバプールFC",
+          "players": [
+            "遠藤 航"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560750,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "ハル・シティ",
+      "awayTeam": "アーセナル",
+      "homeCrest": "https://crests.football-data.org/322.png",
+      "awayCrest": "https://crests.football-data.org/57.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T15:00:00.000Z",
+      "clubJP": "ハル・シティ",
+      "players": [
+        "守田 英正"
+      ],
+      "groups": [
+        {
+          "club": "ハル・シティ",
+          "players": [
+            "守田 英正"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 562071,
+      "competition": "Championship",
+      "competitionCode": "ELC",
+      "homeTeam": "Bolton Wanderers FC",
+      "awayTeam": "Southampton FC",
+      "homeCrest": "https://crests.football-data.org/60.png",
+      "awayCrest": "https://crests.football-data.org/340.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "SCHEDULED",
+      "utcDate": "2027-01-16T15:00:00.000Z",
+      "clubJP": "ボルトン・ワンダラーズ",
+      "players": [
+        "伊藤 敦樹"
+      ],
+      "groups": [
+        {
+          "club": "ボルトン・ワンダラーズ",
+          "players": [
+            "伊藤 敦樹"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 564827,
+      "competition": "Primera Division",
+      "competitionCode": "PD",
+      "homeTeam": "アトレティコ・マドリード",
+      "awayTeam": "レアル・ソシエダード",
+      "homeCrest": "https://crests.football-data.org/78.png",
+      "awayCrest": "https://crests.football-data.org/92.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T15:15:00.000Z",
+      "clubJP": "レアル・ソシエダード",
+      "players": [
+        "久保 建英"
+      ],
+      "groups": [
+        {
+          "club": "レアル・ソシエダード",
+          "players": [
+            "久保 建英"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 560746,
+      "competition": "Premier League",
+      "competitionCode": "PL",
+      "homeTeam": "アストン・ヴィラ",
+      "awayTeam": "マンチェスター・ユナイテッド",
+      "homeCrest": "https://crests.football-data.org/58.png",
+      "awayCrest": "https://crests.football-data.org/66.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T17:30:00.000Z",
+      "clubJP": "アストン・ヴィラ",
+      "players": [
+        "鈴木 彩艶"
+      ],
+      "groups": [
+        {
+          "club": "アストン・ヴィラ",
+          "players": [
+            "鈴木 彩艶"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 565921,
+      "competition": "Bundesliga",
+      "competitionCode": "BL1",
+      "homeTeam": "アイントラハト・フランクフルト",
+      "awayTeam": "バイエルン・ミュンヘン",
+      "homeCrest": "https://crests.football-data.org/19.png",
+      "awayCrest": "https://crests.football-data.org/5.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T17:30:00.000Z",
+      "clubJP": "バイエルン・ミュンヘン",
+      "players": [
+        "伊藤 洋輝",
+        "小杉 啓太",
+        "堂安 律"
+      ],
+      "groups": [
+        {
+          "club": "バイエルン・ミュンヘン",
+          "players": [
+            "伊藤 洋輝"
+          ]
+        },
+        {
+          "club": "アイントラハト・フランクフルト",
+          "players": [
+            "小杉 啓太",
+            "堂安 律"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 558777,
+      "competition": "Eredivisie",
+      "competitionCode": "DED",
+      "homeTeam": "エクセルシオール",
+      "awayTeam": "フェイエノールト",
+      "homeCrest": "https://crests.football-data.org/670.png",
+      "awayCrest": "https://crests.football-data.org/675.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T17:45:00.000Z",
+      "clubJP": "フェイエノールト",
+      "players": [
+        "渡辺 剛"
+      ],
+      "groups": [
+        {
+          "club": "フェイエノールト",
+          "players": [
+            "渡辺 剛"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 559580,
+      "competition": "Ligue 1",
+      "competitionCode": "FL1",
+      "homeTeam": "ニース",
+      "awayTeam": "ル・アーヴルAC",
+      "homeCrest": "https://crests.football-data.org/522.png",
+      "awayCrest": "https://crests.football-data.org/533.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T19:45:00.000Z",
+      "clubJP": "ル・アーヴルAC",
+      "players": [
+        "瀬古 歩夢",
+        "水多 海斗",
+        "中村 草太"
+      ],
+      "groups": [
+        {
+          "club": "ル・アーヴルAC",
+          "players": [
+            "瀬古 歩夢",
+            "水多 海斗",
+            "中村 草太"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 558779,
+      "competition": "Eredivisie",
+      "competitionCode": "DED",
+      "homeTeam": "フォルトゥナ・シッタルド",
+      "awayTeam": "PSVアイントホーフェン",
+      "homeCrest": "https://crests.football-data.org/1920.png",
+      "awayCrest": "https://crests.football-data.org/674.png",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "TIMED",
+      "utcDate": "2027-01-16T20:00:00.000Z",
+      "clubJP": "PSVアイントホーフェン",
+      "players": [
+        "佐野 航大"
+      ],
+      "groups": [
+        {
+          "club": "PSVアイントホーフェン",
+          "players": [
+            "佐野 航大"
           ]
         }
       ]
